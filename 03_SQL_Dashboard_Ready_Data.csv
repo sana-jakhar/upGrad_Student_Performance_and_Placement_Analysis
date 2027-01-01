@@ -1,0 +1,1001 @@
+student_id,student_name,gender,age,city,qualification,course,enrollment_date,batch,attendance_pct,avg_practice_score,assignments_submitted,mock_interviews_attended,video_hours,doubt_sessions,placement_status,company,job_role,package_lpa,placement_date,is_placed,attendance_band,score_band,mock_band,at_risk_flag,days_enrol_to_placement
+UG0001,Neha Sharma,Female,22,Bengaluru,B.Com,Cybersecurity,2024-01-27,Jan-2024,84.5,65.0,16,4,78.2,5,Not Placed,,,,,0,3. 75-89%,3. 65-79,3-5 mocks,0,
+UG0002,Siddharth Iyer,Male,26,Hyderabad,B.Com,Data Science,2024-07-08,Jul-2024,78.6,54.5,14,2,58.1,2,Placed,Deloitte,Junior Data Scientist,7.7,2025-03-31,1,3. 75-89%,2. 50-64,1-2 mocks,0,266
+UG0003,Isha Patel,Female,24,Delhi,B.Tech,Full Stack Development,2024-01-11,Jan-2024,85.3,68.6,20,2,64.8,3,Placed,Tech Mahindra,Full Stack Developer,6.6,2024-10-31,1,3. 75-89%,3. 65-79,1-2 mocks,0,294
+UG0004,Neha Jain,Female,23,Hyderabad,B.Com,Full Stack Development,2024-04-21,Apr-2024,67.4,,14,0,62.7,3,Not Placed,,,,,0,2. 60-74%,Unknown,0 mocks,0,
+UG0005,Sanjay Gupta,Male,24,Mumbai,MBA,Data Science,2024-04-19,Apr-2024,88.2,90.8,17,3,91.9,6,Not Placed,,,,,0,3. 75-89%,4. 80+,3-5 mocks,0,
+UG0006,Komal Bose,Female,25,Bengaluru,B.Tech,Full Stack Development,2024-04-10,Apr-2024,70.4,49.0,14,1,59.2,5,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,0,
+UG0007,Priya Sharma,Female,26,Pune,B.Tech,Data Science,2024-07-23,Jul-2024,92.4,75.6,16,3,79.6,7,Placed,EY,Junior Data Scientist,9.1,2025-03-29,1,4. 90%+,3. 65-79,3-5 mocks,0,249
+UG0008,Sneha Nair,Female,21,Delhi,B.Tech,Digital Marketing,2024-04-09,Apr-2024,70.0,46.6,13,2,62.8,5,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,0,
+UG0009,Amit Ansari,Male,21,Chennai,B.Sc,Data Science,2024-10-27,Oct-2024,84.7,58.8,16,1,83.2,7,Placed,Genpact,BI Developer,6.1,2025-05-22,1,3. 75-89%,2. 50-64,1-2 mocks,0,207
+UG0010,Ankit Sharma,Male,27,Bengaluru,B.Com,Data Science,2024-10-10,Oct-2024,81.9,81.9,14,3,69.6,7,Placed,Accenture,Business Analyst,7.7,2025-10-24,1,3. 75-89%,4. 80+,3-5 mocks,0,379
+UG0011,Sanjay Nair,Male,23,Bengaluru,B.Sc,Full Stack Development,2024-10-16,Oct-2024,,,17,4,70.8,8,Placed,Tech Mahindra,Frontend Developer,,2025-05-18,1,Unknown,Unknown,3-5 mocks,0,214
+UG0012,Swati Bose,,20,Mumbai,BCA,Cybersecurity,2024-07-25,Jul-2024,70.3,54.3,13,3,23.5,3,Placed,TCS,Security Analyst,8.4,2025-05-01,1,2. 60-74%,2. 50-64,3-5 mocks,0,280
+UG0013,Isha Chatterjee,Female,25,Hyderabad,B.Tech,Cloud & DevOps,2024-07-18,Jul-2024,84.5,69.9,16,1,75.4,7,Placed,Infosys,Site Reliability Engineer,,2025-06-12,1,3. 75-89%,3. 65-79,1-2 mocks,0,329
+UG0014,Komal Mehta,Female,,Delhi,B.Tech,Cybersecurity,2024-07-23,Jul-2024,,81.5,17,3,102.2,9,Placed,EY,Security Analyst,8.9,2025-07-09,1,Unknown,4. 80+,3-5 mocks,0,351
+UG0015,Aarav Rao,Male,20,Gurugram,B.Tech,Digital Marketing,2024-04-22,Apr-2024,71.6,,20,1,,0,Placed,WPP,Digital Marketing Executive,3.7,2024-12-11,1,2. 60-74%,Unknown,1-2 mocks,0,233
+UG0016,Karan Kulkarni,,25,Delhi,BBA,Digital Marketing,2024-04-27,Apr-2024,81.3,60.3,15,2,61.7,6,Placed,Zomato,Performance Marketer,4.7,2024-12-04,1,3. 75-89%,2. 50-64,1-2 mocks,0,221
+UG0017,Yash Kapoor,Male,26,Hyderabad,BCA,Full Stack Development,2024-07-17,Jul-2024,70.6,58.7,10,1,34.8,4,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0018,Siddharth Patel,Male,,Pune,B.Tech,Cybersecurity,2024-01-28,Jan-2024,72.9,59.1,11,3,50.7,6,Placed,Cognizant,SOC Analyst,7.4,2025-01-20,1,2. 60-74%,2. 50-64,3-5 mocks,0,358
+UG0019,Riya Rao,Female,26,Bengaluru,B.Com,Full Stack Development,2024-01-18,Jan-2024,91.4,78.4,20,4,82.8,6,Placed,Amazon,Software Developer,12.8,2024-12-20,1,4. 90%+,3. 65-79,3-5 mocks,0,337
+UG0020,Meera Singh,Female,20,Hyderabad,B.Tech,Full Stack Development,2024-10-25,Oct-2024,67.8,48.8,16,1,39.1,3,Placed,Cognizant,Full Stack Developer,5.4,2025-09-20,1,2. 60-74%,1. Below 50,1-2 mocks,0,330
+UG0021,Sneha Das,Female,25,Delhi,B.Tech,Digital Marketing,2024-01-23,Jan-2024,72.0,54.4,13,3,36.1,1,Not Placed,,,,,0,2. 60-74%,2. 50-64,3-5 mocks,0,
+UG0022,Arjun Malhotra,Male,23,Delhi,B.Tech,Full Stack Development,2024-07-10,Jul-2024,94.7,74.9,20,4,80.3,9,Placed,HCLTech,Software Developer,7.8,2025-03-14,1,4. 90%+,3. 65-79,3-5 mocks,0,247
+UG0023,Aditi Pandey,Female,23,Bengaluru,M.Tech,Data Science,2024-07-21,Jul-2024,85.0,72.6,18,3,65.9,3,Placed,Genpact,Data Analyst,7.5,2025-06-11,1,3. 75-89%,3. 65-79,3-5 mocks,0,325
+UG0024,Divya Menon,Female,26,Gurugram,B.Com,Full Stack Development,2024-01-26,Jan-2024,99.6,83.5,20,3,93.1,7,Placed,Amazon,Backend Developer,12.9,2025-01-27,1,4. 90%+,4. 80+,3-5 mocks,0,367
+UG0025,Priya Desai,Female,28,Jaipur,BCA,Full Stack Development,2024-10-09,Oct-2024,66.0,58.8,13,1,37.9,5,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0026,Pranav Yadav,Male,29,Bengaluru,B.Tech,Cloud & DevOps,2024-01-25,Jan-2024,73.8,72.7,15,2,73.4,4,Placed,HCLTech,Systems Engineer,8.7,2024-10-30,1,2. 60-74%,3. 65-79,1-2 mocks,0,279
+UG0027,Arjun Thakur,Male,27,Pune,B.Tech,Full Stack Development,2024-10-09,Oct-2024,68.6,54.7,15,4,43.2,2,Placed,Infosys,Backend Developer,7.8,2025-05-08,1,2. 60-74%,2. 50-64,3-5 mocks,0,211
+UG0028,Varun Gupta,Male,24,Kolkata,BCA,Cloud & DevOps,2024-07-26,Jul-2024,74.5,,16,3,40.8,7,Placed,HCLTech,Cloud Engineer,7.9,2025-06-07,1,2. 60-74%,Unknown,3-5 mocks,0,316
+UG0029,Sanjay Joshi,Male,25,Mumbai,B.Tech,Full Stack Development,2024-01-24,Jan-2024,54.0,32.7,9,1,18.3,4,Not Placed,,,,,0,1. Below 60%,1. Below 50,1-2 mocks,1,
+UG0030,Ritika Saxena,Female,26,Gurugram,MBA,Cloud & DevOps,2024-01-11,Jan-2024,75.4,67.7,15,2,82.8,8,Not Placed,,,,,0,3. 75-89%,3. 65-79,1-2 mocks,0,
+UG0031,Aditi Mishra,Female,24,Pune,B.Com,Data Science,2024-04-23,Apr-2024,73.8,66.7,19,3,58.9,7,Placed,Mu Sigma,Data Analyst,7.7,2025-02-24,1,2. 60-74%,3. 65-79,3-5 mocks,0,307
+UG0032,Riya Kulkarni,Female,24,Jaipur,B.Sc,Cybersecurity,2024-04-10,Apr-2024,74.4,73.9,15,1,73.8,4,Placed,Accenture,SOC Analyst,6.8,2024-11-24,1,2. 60-74%,3. 65-79,1-2 mocks,0,228
+UG0033,Aditya Verma,Male,26,Lucknow,B.Com,Full Stack Development,2024-01-19,Jan-2024,71.8,46.9,16,0,43.6,4,Not Placed,,,,,0,2. 60-74%,1. Below 50,0 mocks,0,
+UG0034,Amit Rao,Male,24,Bengaluru,M.Tech,Data Science,2024-10-26,Oct-2024,63.9,52.6,,1,47.1,2,Placed,Accenture,Data Analyst,5.4,2025-07-30,1,2. 60-74%,2. 50-64,1-2 mocks,1,277
+UG0035,Nikhil Gupta,Male,22,Hyderabad,B.Sc,Data Science,2024-01-12,Jan-2024,83.6,79.7,,5,84.9,7,Placed,Fractal Analytics,BI Developer,12.3,2024-09-24,1,3. 75-89%,3. 65-79,3-5 mocks,0,256
+UG0036,Amit Bansal,Male,23,Pune,BCA,Data Science,2024-10-10,Oct-2024,,45.4,13,3,41.1,2,Placed,Accenture,BI Developer,7.8,2025-10-26,1,Unknown,1. Below 50,3-5 mocks,0,381
+UG0037,Arjun Das,Male,26,Bengaluru,MBA,Full Stack Development,2024-01-16,Jan-2024,85.5,67.4,19,2,,5,Placed,Flipkart,Software Developer,12.5,2024-08-27,1,3. 75-89%,3. 65-79,1-2 mocks,0,224
+UG0038,Siddharth Chatterjee,Male,24,Delhi,B.Tech,Digital Marketing,2024-10-14,Oct-2024,96.1,87.8,20,3,92.1,10,Placed,Dentsu,Digital Marketing Executive,7.2,2025-09-05,1,4. 90%+,4. 80+,3-5 mocks,0,326
+UG0039,Manish Reddy,Male,25,Lucknow,MBA,Cybersecurity,2024-01-09,Jan-2024,93.6,80.4,19,2,101.4,10,Placed,TCS,SOC Analyst,8.5,2024-08-21,1,4. 90%+,4. 80+,1-2 mocks,0,225
+UG0040,Aditi Malhotra,Female,26,Bengaluru,B.Tech,Digital Marketing,2024-04-17,Apr-2024,61.8,55.8,11,1,21.9,3,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,1,
+UG0041,Rahul Jain,Male,,Hyderabad,BCA,Full Stack Development,2024-07-13,Jul-2024,65.0,59.8,14,2,59.0,8,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0042,Divya Kulkarni,Female,26,Noida,B.Com,Full Stack Development,2024-01-10,Jan-2024,79.9,75.6,16,3,64.1,4,Not Placed,,,,,0,3. 75-89%,3. 65-79,3-5 mocks,0,
+UG0043,Sneha Pandey,Female,25,Delhi,BCA,Cloud & DevOps,2024-10-12,Oct-2024,70.4,60.1,13,3,60.0,1,Placed,Wipro,Systems Engineer,7.4,2025-08-19,1,2. 60-74%,2. 50-64,3-5 mocks,0,311
+UG0044,Karan Yadav,Male,21,Hyderabad,B.Sc,Cloud & DevOps,2024-04-08,Apr-2024,61.6,43.2,,1,18.2,4,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,1,
+UG0045,Isha Reddy,Female,28,Lucknow,BCA,Data Science,2024-07-27,Jul-2024,76.9,,12,3,61.6,4,Placed,Infosys,Junior Data Scientist,6.1,2025-05-15,1,3. 75-89%,Unknown,3-5 mocks,0,292
+UG0046,Sakshi Das,Female,23,Hyderabad,B.Tech,Cybersecurity,2024-07-28,Jul-2024,77.4,56.0,17,2,51.0,4,Not Placed,,,,,0,3. 75-89%,2. 50-64,1-2 mocks,0,
+UG0047,Siddharth Thakur,Male,,Bengaluru,B.Tech,Full Stack Development,2024-07-15,Jul-2024,89.8,,16,4,100.5,5,Placed,Cognizant,Backend Developer,8.3,2025-06-17,1,3. 75-89%,Unknown,3-5 mocks,0,337
+UG0048,Sanjay Iyer,Male,21,Bengaluru,B.Tech,Cloud & DevOps,2024-01-26,Jan-2024,73.5,57.9,15,2,55.9,3,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0049,Meera Chopra,Female,21,Jaipur,BCA,Cybersecurity,2024-01-17,Jan-2024,90.0,71.8,20,4,88.0,4,Placed,EY,Security Analyst,8.0,2024-09-27,1,4. 90%+,3. 65-79,3-5 mocks,0,254
+UG0050,Vivaan Iyer,Male,24,Mumbai,B.Sc,Digital Marketing,2024-01-27,Jan-2024,67.0,52.1,11,,29.8,2,Not Placed,,,,,0,2. 60-74%,2. 50-64,Unknown,0,
+UG0051,Vivaan Menon,Male,23,Hyderabad,B.Tech,Data Science,2024-04-11,Apr-2024,62.7,44.8,11,1,30.1,2,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,1,
+UG0052,Harsh Das,Male,23,Bengaluru,MBA,Digital Marketing,2024-01-13,Jan-2024,83.3,76.0,17,4,76.3,6,Placed,Swiggy,Content Strategist,4.4,2024-09-05,1,3. 75-89%,3. 65-79,3-5 mocks,0,236
+UG0053,Divya Gupta,Female,26,Delhi,B.Tech,Data Science,2024-10-22,Oct-2024,87.6,72.0,16,2,71.4,9,Placed,Cognizant,BI Developer,10.1,2025-09-16,1,3. 75-89%,3. 65-79,1-2 mocks,0,329
+UG0054,Riya Thakur,Female,25,Jaipur,B.Sc,Cloud & DevOps,2024-04-12,Apr-2024,72.6,59.4,16,0,51.6,5,Not Placed,,,,,0,2. 60-74%,2. 50-64,0 mocks,0,
+UG0055,Komal Saxena,Female,25,Hyderabad,B.Sc,Data Science,2024-07-25,Jul-2024,70.3,60.9,13,2,59.3,2,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0056,Meera Nair,Female,25,Lucknow,B.Tech,Digital Marketing,2024-04-16,Apr-2024,58.5,51.6,13,0,29.1,4,Not Placed,,,,,0,1. Below 60%,2. 50-64,0 mocks,1,
+UG0057,Kunal Das,Male,26,Mumbai,B.Com,Cybersecurity,2024-04-16,Apr-2024,85.4,,14,2,61.0,5,Not Placed,,,,,0,3. 75-89%,Unknown,1-2 mocks,0,
+UG0058,Pranav Patel,Male,20,Hyderabad,B.Sc,Data Science,2024-04-17,Apr-2024,83.3,76.7,13,3,76.0,6,Placed,Infosys,Data Analyst,8.6,2025-03-17,1,3. 75-89%,3. 65-79,3-5 mocks,0,334
+UG0059,Siddharth Patel,Male,23,Noida,B.Tech,Full Stack Development,2024-04-24,Apr-2024,64.1,58.9,12,3,34.7,4,Not Placed,,,,,0,2. 60-74%,2. 50-64,3-5 mocks,1,
+UG0060,Amit Desai,Male,20,Hyderabad,M.Tech,Digital Marketing,2024-04-08,Apr-2024,71.2,50.0,11,2,44.4,5,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0061,Swati Yadav,Female,24,Mumbai,BBA,Full Stack Development,2024-04-23,Apr-2024,,56.6,14,2,48.0,2,Not Placed,,,,,0,Unknown,2. 50-64,1-2 mocks,0,
+UG0062,Siddharth Desai,Male,24,Noida,B.Com,Data Science,2024-04-24,Apr-2024,70.5,55.3,11,2,47.9,3,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0063,Mohit Bose,Male,27,Delhi,BBA,Data Science,2024-10-24,Oct-2024,96.8,87.1,17,3,78.3,11,Placed,EY,Data Analyst,9.3,2025-09-22,1,4. 90%+,4. 80+,3-5 mocks,0,333
+UG0064,Komal Das,Female,27,Hyderabad,MBA,Full Stack Development,2024-01-28,Jan-2024,73.1,67.9,15,2,65.0,4,Not Placed,,,,,0,2. 60-74%,3. 65-79,1-2 mocks,0,
+UG0065,Aditi Iyer,Female,25,Lucknow,B.Tech,Digital Marketing,2024-04-24,Apr-2024,64.1,47.3,12,2,34.4,1,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,1,
+UG0066,Rohan Ansari,Male,23,Mumbai,BCA,Full Stack Development,2024-01-19,Jan-2024,76.5,,12,3,45.0,4,Placed,Razorpay,Frontend Developer,12.1,2024-12-24,1,3. 75-89%,Unknown,3-5 mocks,0,340
+UG0067,Kunal Gupta,Male,25,Mumbai,BCA,Data Science,2024-04-17,Apr-2024,53.0,49.4,15,1,16.6,0,Not Placed,,,,,0,1. Below 60%,1. Below 50,1-2 mocks,1,
+UG0068,Vivaan Bansal,Male,23,Bengaluru,B.Tech,Full Stack Development,2024-07-16,Jul-2024,60.6,50.0,10,0,49.7,0,Not Placed,,,,,0,2. 60-74%,2. 50-64,0 mocks,1,
+UG0069,Arjun Patel,Male,24,Delhi,B.Tech,Full Stack Development,2024-01-25,Jan-2024,88.7,83.6,17,2,67.6,7,Placed,Wipro,Backend Developer,4.9,2025-02-01,1,3. 75-89%,4. 80+,1-2 mocks,0,373
+UG0070,Karan Menon,Male,27,Mumbai,B.Tech,Data Science,2024-07-16,Jul-2024,71.6,60.0,,2,48.8,8,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0071,Yash Pandey,Male,23,Chennai,BCA,Digital Marketing,2024-04-20,Apr-2024,93.7,89.9,20,2,99.0,8,Placed,Genpact,Digital Marketing Executive,8.8,2025-03-23,1,4. 90%+,4. 80+,1-2 mocks,0,337
+UG0072,Aditya Das,Male,26,Mumbai,B.Com,Full Stack Development,2024-01-10,Jan-2024,70.0,64.5,15,4,73.9,5,Placed,Tech Mahindra,Backend Developer,7.2,2024-08-29,1,2. 60-74%,2. 50-64,3-5 mocks,0,232
+UG0073,Nisha Pandey,Female,26,Chennai,B.Com,Full Stack Development,2024-10-13,Oct-2024,76.5,64.3,14,3,64.8,1,Not Placed,,,,,0,3. 75-89%,2. 50-64,3-5 mocks,0,
+UG0074,Pranav Ansari,Male,22,Mumbai,B.Tech,Cybersecurity,2024-04-13,Apr-2024,,67.8,16,2,64.4,7,Placed,Wipro,GRC Analyst,6.1,2024-11-20,1,Unknown,3. 65-79,1-2 mocks,0,221
+UG0075,Siddharth Yadav,Male,27,Delhi,B.Tech,Full Stack Development,2024-10-16,Oct-2024,51.5,35.0,10,0,21.8,0,Not Placed,,,,,0,1. Below 60%,1. Below 50,0 mocks,1,
+UG0076,Aarav Jain,Male,26,Delhi,B.Sc,Digital Marketing,2024-04-18,Apr-2024,,72.4,17,3,50.5,4,Not Placed,,,,,0,Unknown,3. 65-79,3-5 mocks,0,
+UG0077,Arjun Jain,Male,24,Chennai,BCA,Data Science,2024-10-22,Oct-2024,76.3,62.1,13,1,61.7,5,Not Placed,,,,,0,3. 75-89%,2. 50-64,1-2 mocks,0,
+UG0078,Swati Rao,Female,22,Hyderabad,MBA,Data Science,2024-04-17,Apr-2024,85.1,82.5,20,3,94.6,8,Placed,Accenture,Data Analyst,8.8,2025-03-03,1,3. 75-89%,4. 80+,3-5 mocks,0,320
+UG0079,Siddharth Rao,Male,22,Delhi,BBA,Data Science,2024-04-11,Apr-2024,87.6,73.9,16,2,70.5,5,Placed,KPMG,Junior Data Scientist,,2025-03-22,1,3. 75-89%,3. 65-79,1-2 mocks,0,345
+UG0080,Meera Singh,Female,23,Noida,MBA,Cloud & DevOps,2024-07-19,Jul-2024,63.3,51.3,13,1,44.3,4,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,1,
+UG0081,Shreya Bose,Female,25,Pune,BBA,Cloud & DevOps,2024-04-09,Apr-2024,87.8,87.0,15,4,79.7,10,Placed,Capgemini,Cloud Engineer,10.9,2025-01-21,1,3. 75-89%,4. 80+,3-5 mocks,0,287
+UG0082,Karan Chatterjee,Male,22,Mumbai,M.Tech,Data Science,2024-04-25,Apr-2024,77.6,67.0,13,3,61.7,4,Not Placed,,,,,0,3. 75-89%,3. 65-79,3-5 mocks,0,
+UG0083,Ananya Desai,Female,25,Ahmedabad,B.Sc,Data Science,2024-10-23,Oct-2024,64.1,53.5,11,2,23.5,2,Placed,Genpact,BI Developer,5.9,2025-07-23,1,2. 60-74%,2. 50-64,1-2 mocks,1,273
+UG0084,Siddharth Ansari,Male,21,Delhi,B.Tech,Full Stack Development,2024-07-12,Jul-2024,83.4,66.5,15,2,67.3,5,Placed,TCS,Full Stack Developer,6.9,2025-05-17,1,3. 75-89%,3. 65-79,1-2 mocks,0,309
+UG0085,Karan Ansari,Male,23,Bengaluru,B.Tech,Digital Marketing,2024-07-13,Jul-2024,79.8,57.0,15,3,51.8,6,Not Placed,,,,,0,3. 75-89%,2. 50-64,3-5 mocks,0,
+UG0086,Arjun Bansal,Male,24,Hyderabad,B.Sc,Digital Marketing,2024-07-08,Jul-2024,94.4,79.0,17,3,102.3,5,Not Placed,,,,,0,4. 90%+,3. 65-79,3-5 mocks,0,
+UG0087,Shreya Chopra,Female,30,Bengaluru,B.Tech,Digital Marketing,2024-10-14,Oct-2024,75.5,68.6,16,1,66.4,7,Not Placed,,,,,0,3. 75-89%,3. 65-79,1-2 mocks,0,
+UG0088,Deepak Pandey,Male,20,Mumbai,B.Tech,Cybersecurity,2024-10-07,Oct-2024,69.3,70.4,12,2,76.6,4,Placed,Accenture,Network Security Engineer,7.1,2025-06-11,1,2. 60-74%,3. 65-79,1-2 mocks,0,247
+UG0089,Rahul Patel,Male,28,Kolkata,M.Tech,Data Science,2024-07-27,Jul-2024,89.3,77.4,16,2,83.1,7,Placed,TCS,Junior Data Scientist,6.7,2025-05-18,1,3. 75-89%,3. 65-79,1-2 mocks,0,295
+UG0090,Manish Rao,Male,24,Bengaluru,B.Tech,Digital Marketing,2024-04-10,Apr-2024,87.4,68.4,17,3,80.6,6,Placed,Dentsu,Performance Marketer,5.6,2025-03-11,1,3. 75-89%,3. 65-79,3-5 mocks,0,335
+UG0091,Karan Yadav,Male,25,Gurugram,M.Tech,Full Stack Development,2024-01-21,Jan-2024,80.9,77.5,18,,83.5,5,Placed,Cognizant,Software Developer,6.5,2024-10-06,1,3. 75-89%,3. 65-79,Unknown,0,259
+UG0092,Anjali Thakur,Female,24,Jaipur,B.Com,Full Stack Development,2024-07-19,Jul-2024,94.9,78.1,19,3,96.3,11,Placed,Tech Mahindra,Backend Developer,6.9,2025-07-12,1,4. 90%+,3. 65-79,3-5 mocks,0,358
+UG0093,Aarav Pandey,Male,25,Pune,BCA,Cybersecurity,2024-10-11,Oct-2024,78.6,63.8,16,3,76.9,3,Placed,KPMG,Security Analyst,6.3,2025-10-08,1,3. 75-89%,2. 50-64,3-5 mocks,0,362
+UG0094,Harsh Khan,Male,24,Chennai,BCA,Data Science,2024-04-24,Apr-2024,,72.9,12,4,40.4,6,Placed,Mu Sigma,Junior Data Scientist,8.5,2025-03-05,1,Unknown,3. 65-79,3-5 mocks,0,315
+UG0095,Aarav Singh,Male,28,Chennai,B.Tech,Digital Marketing,2024-01-10,Jan-2024,90.5,,16,2,75.0,11,Placed,Zomato,Content Strategist,5.6,2024-09-26,1,4. 90%+,Unknown,1-2 mocks,0,260
+UG0096,Aditi Saxena,Female,23,Lucknow,BCA,Digital Marketing,2024-04-26,Apr-2024,,63.6,12,1,72.0,6,Not Placed,,,,,0,Unknown,2. 50-64,1-2 mocks,0,
+UG0097,Nikhil Iyer,,27,Delhi,B.Tech,Cybersecurity,2024-04-23,Apr-2024,75.9,67.6,18,,48.1,2,Placed,Cognizant,SOC Analyst,6.0,2025-02-05,1,3. 75-89%,3. 65-79,Unknown,0,288
+UG0098,Vivaan Iyer,Male,22,Bengaluru,MBA,Full Stack Development,2024-10-20,Oct-2024,97.6,86.0,20,4,,6,Placed,Wipro,Software Developer,8.4,2025-09-29,1,4. 90%+,4. 80+,3-5 mocks,0,344
+UG0099,Mohit Gupta,Male,24,Hyderabad,B.Tech,Full Stack Development,2024-01-26,Jan-2024,93.1,89.2,17,3,99.5,6,Placed,Flipkart,Software Developer,11.3,2024-11-21,1,4. 90%+,4. 80+,3-5 mocks,0,300
+UG0100,Sneha Desai,Female,21,Hyderabad,B.Tech,Cloud & DevOps,2024-07-16,Jul-2024,80.9,67.3,15,2,,5,Not Placed,,,,,0,3. 75-89%,3. 65-79,1-2 mocks,0,
+UG0101,Simran Chopra,Female,25,Mumbai,B.Com,Cloud & DevOps,2024-07-13,Jul-2024,76.0,50.0,14,2,31.0,5,Placed,Amazon,DevOps Engineer,11.0,2025-01-25,1,3. 75-89%,2. 50-64,1-2 mocks,0,196
+UG0102,Sneha Rao,Female,28,Pune,BCA,Full Stack Development,2024-10-10,Oct-2024,90.7,91.2,16,4,83.6,5,Placed,TCS,Frontend Developer,8.8,2025-10-05,1,4. 90%+,4. 80+,3-5 mocks,0,360
+UG0103,Sanjay Rao,Male,24,Bengaluru,B.Sc,Cloud & DevOps,2024-01-27,Jan-2024,74.7,78.2,16,3,96.8,5,Placed,Accenture,Site Reliability Engineer,9.3,2024-11-15,1,2. 60-74%,3. 65-79,3-5 mocks,0,293
+UG0104,Pooja Patel,Female,23,Jaipur,BCA,Data Science,2024-10-15,Oct-2024,74.7,63.0,14,2,57.7,4,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0105,Simran Yadav,Female,21,Mumbai,B.Tech,Digital Marketing,2024-07-25,Jul-2024,75.8,53.3,19,2,45.6,4,Placed,WPP,Content Strategist,6.3,2025-06-10,1,3. 75-89%,2. 50-64,1-2 mocks,0,320
+UG0106,Kavya Mehta,Female,23,Bengaluru,BCA,Cloud & DevOps,2024-07-14,Jul-2024,73.1,69.7,17,2,56.7,10,Placed,Infosys,Site Reliability Engineer,9.2,2025-02-28,1,2. 60-74%,3. 65-79,1-2 mocks,0,229
+UG0107,Deepak Bansal,Male,20,Bengaluru,B.Tech,Full Stack Development,2024-01-28,Jan-2024,74.5,,18,2,71.7,3,Not Placed,,,,,0,2. 60-74%,Unknown,1-2 mocks,0,
+UG0108,Ankit Bose,Male,22,Mumbai,B.Tech,Full Stack Development,2024-04-26,Apr-2024,70.7,57.7,15,1,44.3,2,Placed,TCS,Frontend Developer,6.5,2025-03-23,1,2. 60-74%,2. 50-64,1-2 mocks,0,331
+UG0109,Rahul Thakur,Male,25,Mumbai,B.Tech,Cybersecurity,2024-07-14,Jul-2024,83.2,,16,3,56.3,3,Placed,TCS,Network Security Engineer,8.9,2025-02-25,1,3. 75-89%,Unknown,3-5 mocks,0,226
+UG0110,Swati Rao,Female,27,Bengaluru,B.Tech,Cloud & DevOps,2024-04-18,Apr-2024,,62.5,16,3,79.4,7,Placed,Accenture,Site Reliability Engineer,8.3,2025-04-22,1,Unknown,2. 50-64,3-5 mocks,0,369
+UG0111,Rahul Kulkarni,Male,31,Mumbai,B.Tech,Cloud & DevOps,2024-04-24,Apr-2024,69.7,52.0,13,3,58.3,4,Not Placed,,,,,0,2. 60-74%,2. 50-64,3-5 mocks,0,
+UG0112,Nikhil Das,Male,22,Mumbai,B.Sc,Full Stack Development,2024-07-12,Jul-2024,84.8,75.0,20,4,68.9,5,Placed,Capgemini,Software Developer,7.7,2025-06-03,1,3. 75-89%,3. 65-79,3-5 mocks,0,326
+UG0113,Manish Chatterjee,Male,28,Delhi,B.Tech,Cybersecurity,2024-07-08,Jul-2024,,74.0,19,4,73.5,7,Placed,Accenture,GRC Analyst,7.1,2025-06-15,1,Unknown,3. 65-79,3-5 mocks,0,342
+UG0114,Deepak Chatterjee,Male,25,Delhi,B.Tech,Data Science,2024-01-14,Jan-2024,85.1,74.5,18,3,91.0,5,Placed,Genpact,BI Developer,8.9,2024-12-29,1,3. 75-89%,3. 65-79,3-5 mocks,0,350
+UG0115,Arjun Iyer,Male,24,Delhi,BCA,Full Stack Development,2024-04-20,Apr-2024,77.4,51.9,16,3,54.6,5,Not Placed,,,,,0,3. 75-89%,2. 50-64,3-5 mocks,0,
+UG0116,Isha Gupta,Female,25,Delhi,B.Tech,Full Stack Development,2024-01-10,Jan-2024,80.4,70.0,20,3,59.6,12,Placed,Amazon,Backend Developer,10.7,2024-09-25,1,3. 75-89%,3. 65-79,3-5 mocks,0,259
+UG0117,Meera Sharma,Female,24,Bengaluru,B.Com,Cloud & DevOps,2024-10-14,Oct-2024,77.3,68.1,13,5,43.7,6,Placed,Wipro,Systems Engineer,7.8,2025-06-08,1,3. 75-89%,3. 65-79,3-5 mocks,0,237
+UG0118,Komal Yadav,Female,,Bengaluru,MBA,Cybersecurity,2024-10-26,Oct-2024,65.4,53.0,17,1,24.1,3,Placed,Cognizant,Network Security Engineer,6.3,2025-10-13,1,2. 60-74%,2. 50-64,1-2 mocks,0,352
+UG0119,Amit Mishra,Male,23,Mumbai,B.Sc,Digital Marketing,2024-04-09,Apr-2024,81.1,65.7,16,3,61.1,5,Placed,WPP,Digital Marketing Executive,3.0,2025-01-31,1,3. 75-89%,3. 65-79,3-5 mocks,0,297
+UG0120,Isha Sharma,Female,20,Kolkata,MBA,Digital Marketing,2024-01-09,Jan-2024,80.8,57.6,13,3,42.5,3,Placed,Genpact,Digital Marketing Executive,3.0,2024-12-05,1,3. 75-89%,2. 50-64,3-5 mocks,0,331
+UG0121,Sneha Kulkarni,Female,20,Lucknow,B.Tech,Full Stack Development,2024-01-16,Jan-2024,100.0,91.6,18,4,100.9,11,Placed,Amazon,Frontend Developer,10.8,2024-12-28,1,4. 90%+,4. 80+,3-5 mocks,0,347
+UG0122,Priya Iyer,Female,26,Jaipur,B.Tech,Full Stack Development,2024-04-08,Apr-2024,93.7,82.4,15,3,80.0,9,Placed,Razorpay,Backend Developer,,2025-01-14,1,4. 90%+,4. 80+,3-5 mocks,0,281
+UG0123,Aditya Saxena,Male,23,Hyderabad,B.Com,Full Stack Development,2024-10-07,Oct-2024,83.9,73.3,18,3,69.6,5,Placed,HCLTech,Software Developer,7.5,2025-09-28,1,3. 75-89%,3. 65-79,3-5 mocks,0,356
+UG0124,Vivaan Bansal,Male,22,Hyderabad,B.Com,Data Science,2024-04-11,Apr-2024,80.0,62.7,14,3,81.9,8,Placed,Infosys,Junior Data Scientist,9.1,2025-01-07,1,3. 75-89%,2. 50-64,3-5 mocks,0,271
+UG0125,Harsh Gupta,Male,24,Delhi,BBA,Full Stack Development,2024-01-10,Jan-2024,75.1,66.6,15,3,60.6,5,Placed,Capgemini,Backend Developer,7.2,2024-11-02,1,3. 75-89%,3. 65-79,3-5 mocks,0,297
+UG0126,Deepak Iyer,Male,26,Kolkata,B.Tech,Cloud & DevOps,2024-01-25,Jan-2024,63.4,61.0,15,2,38.3,5,Placed,Infosys,Systems Engineer,7.7,2025-02-06,1,2. 60-74%,2. 50-64,1-2 mocks,0,378
+UG0127,Siddharth Jain,Male,24,Kolkata,B.Com,Digital Marketing,2024-01-10,Jan-2024,63.5,45.1,11,0,30.3,2,Not Placed,,,,,0,2. 60-74%,1. Below 50,0 mocks,1,
+UG0128,Kunal Nair,Male,22,Noida,B.Tech,Cloud & DevOps,2024-10-17,Oct-2024,69.8,43.6,13,1,40.2,3,Placed,Wipro,Systems Engineer,6.8,2025-10-04,1,2. 60-74%,1. Below 50,1-2 mocks,0,352
+UG0129,Sanjay Patel,Male,27,Ahmedabad,B.Tech,Full Stack Development,2024-07-22,Jul-2024,71.4,,12,1,63.0,3,Not Placed,,,,,0,2. 60-74%,Unknown,1-2 mocks,0,
+UG0130,Komal Mishra,Female,28,Hyderabad,B.Tech,Full Stack Development,2024-07-21,Jul-2024,55.7,52.1,10,2,20.7,1,Not Placed,,,,,0,1. Below 60%,2. 50-64,1-2 mocks,1,
+UG0131,Kunal Iyer,Male,25,Kolkata,M.Tech,Data Science,2024-04-21,Apr-2024,,49.3,17,1,50.3,6,Not Placed,,,,,0,Unknown,1. Below 50,1-2 mocks,0,
+UG0132,Simran Menon,Female,27,Gurugram,B.Tech,Full Stack Development,2024-10-14,Oct-2024,71.2,60.5,16,3,82.7,4,Placed,HCLTech,Full Stack Developer,7.2,2025-09-21,1,2. 60-74%,2. 50-64,3-5 mocks,0,342
+UG0133,Tanvi Nair,Female,27,Mumbai,BBA,Full Stack Development,2024-04-26,Apr-2024,77.7,59.3,15,2,64.8,5,Placed,TCS,Backend Developer,,2025-02-03,1,3. 75-89%,2. 50-64,1-2 mocks,0,283
+UG0134,Arjun Singh,Male,27,Jaipur,BCA,Data Science,2024-10-08,Oct-2024,68.9,56.3,13,2,35.9,2,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0135,Tanvi Malhotra,Female,26,Bengaluru,B.Com,Data Science,2024-10-09,Oct-2024,73.1,60.4,15,2,56.9,6,Placed,Cognizant,BI Developer,8.4,2025-10-24,1,2. 60-74%,2. 50-64,1-2 mocks,0,380
+UG0136,Yash Bose,Male,26,Lucknow,B.Com,Digital Marketing,2024-04-25,Apr-2024,81.2,88.8,17,3,86.6,9,Placed,WPP,Digital Marketing Executive,7.5,2025-02-25,1,3. 75-89%,4. 80+,3-5 mocks,0,306
+UG0137,Sakshi Bansal,Female,25,Kolkata,BBA,Full Stack Development,2024-10-08,Oct-2024,81.1,70.8,15,2,77.7,4,Placed,Infosys,Full Stack Developer,7.8,2025-08-17,1,3. 75-89%,3. 65-79,1-2 mocks,0,313
+UG0138,Vivaan Jain,Male,21,Bengaluru,B.Tech,Full Stack Development,2024-04-12,Apr-2024,71.8,64.0,15,3,35.0,4,Placed,HCLTech,Frontend Developer,6.3,2024-12-12,1,2. 60-74%,2. 50-64,3-5 mocks,0,244
+UG0139,Neha Verma,Female,26,Chennai,B.Tech,Data Science,2024-07-11,Jul-2024,77.2,61.5,14,2,47.6,7,Not Placed,,,,,0,3. 75-89%,2. 50-64,1-2 mocks,0,
+UG0140,Varun Desai,Male,20,Bengaluru,BCA,Full Stack Development,2024-01-08,Jan-2024,79.6,60.6,14,,62.9,2,Placed,TCS,Frontend Developer,9.1,2024-09-18,1,3. 75-89%,2. 50-64,Unknown,0,254
+UG0141,Harsh Menon,Male,22,Kolkata,B.Tech,Full Stack Development,2024-04-10,Apr-2024,67.5,50.5,14,3,54.6,1,Not Placed,,,,,0,2. 60-74%,2. 50-64,3-5 mocks,0,
+UG0142,Arjun Iyer,Male,27,Gurugram,B.Tech,Full Stack Development,2024-01-20,Jan-2024,,43.6,11,1,49.6,3,Not Placed,,,,,0,Unknown,1. Below 50,1-2 mocks,0,
+UG0143,Riya Nair,Female,26,Pune,B.Tech,Digital Marketing,2024-01-21,Jan-2024,80.8,75.8,18,3,88.8,11,Placed,Cognizant,Digital Marketing Executive,5.3,2024-12-17,1,3. 75-89%,3. 65-79,3-5 mocks,0,331
+UG0144,Sanjay Chatterjee,Male,28,Noida,B.Tech,Data Science,2024-01-09,Jan-2024,71.0,70.7,14,2,55.3,3,Placed,Accenture,Data Analyst,7.8,2024-12-17,1,2. 60-74%,3. 65-79,1-2 mocks,0,343
+UG0145,Rohan Bose,Male,23,Bengaluru,B.Tech,Cybersecurity,2024-04-27,Apr-2024,60.0,53.7,8,0,39.8,4,Not Placed,,,,,0,2. 60-74%,2. 50-64,0 mocks,1,
+UG0146,Karan Mehta,Male,,Mumbai,B.Tech,Data Science,2024-07-10,Jul-2024,68.2,,14,2,54.1,5,Placed,Deloitte,Junior Data Scientist,7.6,2025-05-07,1,2. 60-74%,Unknown,1-2 mocks,0,301
+UG0147,Pranav Iyer,Male,,Delhi,MBA,Full Stack Development,2024-04-22,Apr-2024,72.8,,11,3,70.5,4,Not Placed,,,,,0,2. 60-74%,Unknown,3-5 mocks,0,
+UG0148,Aditya Chatterjee,Male,24,Bengaluru,B.Tech,Data Science,2024-04-24,Apr-2024,62.3,39.8,14,0,30.8,2,Not Placed,,,,,0,2. 60-74%,1. Below 50,0 mocks,1,
+UG0149,Sanjay Singh,Male,24,Hyderabad,M.Tech,Full Stack Development,2024-10-17,Oct-2024,74.5,68.0,14,2,58.6,4,Not Placed,,,,,0,2. 60-74%,3. 65-79,1-2 mocks,0,
+UG0150,Vivaan Agarwal,Male,27,Mumbai,M.Tech,Data Science,2024-10-17,Oct-2024,85.6,84.6,20,3,76.2,6,Not Placed,,,,,0,3. 75-89%,4. 80+,3-5 mocks,0,
+UG0151,Swati Chopra,Female,23,Delhi,B.Tech,Cloud & DevOps,2024-01-10,Jan-2024,78.5,76.9,18,5,84.9,2,Placed,Tech Mahindra,Systems Engineer,8.6,2024-10-18,1,3. 75-89%,3. 65-79,3-5 mocks,0,282
+UG0152,Ananya Gupta,Female,25,Delhi,B.Com,Full Stack Development,2024-04-13,Apr-2024,91.1,92.4,16,3,104.4,9,Placed,Tech Mahindra,Software Developer,10.6,2024-12-10,1,4. 90%+,4. 80+,3-5 mocks,0,241
+UG0153,Amit Reddy,Male,21,Noida,BCA,Digital Marketing,2024-07-25,Jul-2024,92.3,77.0,14,4,85.8,9,Placed,Zomato,Content Strategist,5.6,2025-03-09,1,4. 90%+,3. 65-79,3-5 mocks,0,227
+UG0154,Yash Khan,Male,25,Mumbai,B.Com,Data Science,2024-07-15,Jul-2024,81.8,80.0,15,3,93.8,8,Placed,Mu Sigma,Junior Data Scientist,6.9,2025-02-08,1,3. 75-89%,4. 80+,3-5 mocks,0,208
+UG0155,Kunal Nair,Male,24,Ahmedabad,B.Tech,Data Science,2024-04-08,Apr-2024,100.0,89.3,18,4,115.0,12,Placed,EY,Data Analyst,,2024-11-05,1,4. 90%+,4. 80+,3-5 mocks,0,211
+UG0156,Nisha Saxena,Female,22,Delhi,B.Tech,Full Stack Development,2024-07-23,Jul-2024,,62.7,20,3,67.0,8,Placed,Tech Mahindra,Frontend Developer,7.4,2025-07-29,1,Unknown,2. 50-64,3-5 mocks,0,371
+UG0157,Vivaan Reddy,Male,23,Delhi,B.Tech,Full Stack Development,2024-01-22,Jan-2024,78.6,58.0,16,3,67.0,5,Placed,Razorpay,Backend Developer,8.1,2025-01-06,1,3. 75-89%,2. 50-64,3-5 mocks,0,350
+UG0158,Nisha Sharma,Female,24,Hyderabad,BCA,Full Stack Development,2024-04-09,Apr-2024,82.8,74.0,18,4,79.1,5,Placed,Amazon,Backend Developer,9.8,2024-10-24,1,3. 75-89%,3. 65-79,3-5 mocks,0,198
+UG0159,Nisha Mehta,Female,23,Delhi,M.Tech,Cybersecurity,2024-07-09,Jul-2024,63.1,55.1,12,2,67.2,3,Placed,TCS,SOC Analyst,6.8,2025-03-28,1,2. 60-74%,2. 50-64,1-2 mocks,1,262
+UG0160,Sakshi Joshi,Female,29,Mumbai,BCA,Digital Marketing,2024-07-10,Jul-2024,73.9,55.4,14,3,70.0,2,Placed,Dentsu,Digital Marketing Executive,6.3,2025-07-10,1,2. 60-74%,2. 50-64,3-5 mocks,0,365
+UG0161,Yash Kulkarni,Male,24,Hyderabad,B.Com,Cybersecurity,2024-10-08,Oct-2024,66.5,55.7,13,3,41.1,3,Placed,KPMG,GRC Analyst,7.2,2025-09-18,1,2. 60-74%,2. 50-64,3-5 mocks,0,345
+UG0162,Swati Jain,Female,23,Bengaluru,M.Tech,Data Science,2024-01-20,Jan-2024,76.9,65.5,18,3,75.3,6,Placed,KPMG,BI Developer,8.3,2025-01-07,1,3. 75-89%,3. 65-79,3-5 mocks,0,353
+UG0163,Kunal Patel,Male,20,Delhi,BCA,Cloud & DevOps,2024-01-10,Jan-2024,73.4,48.8,15,1,50.0,7,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,0,
+UG0164,Rahul Joshi,Male,22,Pune,B.Tech,Full Stack Development,2024-01-20,Jan-2024,,53.2,11,2,59.4,5,Not Placed,,,,,0,Unknown,2. 50-64,1-2 mocks,0,
+UG0165,Rahul Verma,Male,23,Delhi,BBA,Digital Marketing,2024-01-11,Jan-2024,81.3,,20,3,63.0,4,Placed,Dentsu,Performance Marketer,6.4,2024-07-31,1,3. 75-89%,Unknown,3-5 mocks,0,202
+UG0166,Mohit Desai,Male,22,Gurugram,B.Tech,Cybersecurity,2024-01-28,Jan-2024,75.3,57.8,14,1,59.1,2,Not Placed,,,,,0,3. 75-89%,2. 50-64,1-2 mocks,0,
+UG0167,Swati Verma,Female,,Mumbai,B.Tech,Digital Marketing,2024-04-23,Apr-2024,60.6,47.0,11,0,20.5,1,Not Placed,,,,,0,2. 60-74%,1. Below 50,0 mocks,1,
+UG0168,Meera Verma,Female,24,Lucknow,B.Sc,Cloud & DevOps,2024-07-15,Jul-2024,60.9,35.6,7,0,31.5,4,Not Placed,,,,,0,2. 60-74%,1. Below 50,0 mocks,1,
+UG0169,Vivaan Mishra,Male,27,Gurugram,MBA,Digital Marketing,2024-07-17,Jul-2024,67.7,38.5,15,1,28.2,2,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,0,
+UG0170,Simran Ansari,Female,24,Lucknow,B.Tech,Data Science,2024-04-09,Apr-2024,66.5,53.3,14,2,48.1,4,Placed,Fractal Analytics,BI Developer,10.2,2025-04-06,1,2. 60-74%,2. 50-64,1-2 mocks,0,362
+UG0171,Deepak Reddy,Male,24,Noida,B.Sc,Digital Marketing,2024-01-09,Jan-2024,81.9,68.1,17,2,72.5,5,Placed,Swiggy,Performance Marketer,6.1,2024-11-20,1,3. 75-89%,3. 65-79,1-2 mocks,0,316
+UG0172,Vivaan Ansari,Male,24,Bengaluru,B.Tech,Full Stack Development,2024-07-19,Jul-2024,72.2,67.8,14,3,77.2,7,Placed,Flipkart,Frontend Developer,11.0,2025-07-12,1,2. 60-74%,3. 65-79,3-5 mocks,0,358
+UG0173,Aditya Bansal,Male,24,Hyderabad,B.Tech,Cybersecurity,2024-01-08,Jan-2024,76.1,72.0,14,,81.2,4,Placed,EY,SOC Analyst,7.4,2024-11-07,1,3. 75-89%,3. 65-79,Unknown,0,304
+UG0174,Kavya Gupta,Female,28,Bengaluru,B.Tech,Cloud & DevOps,2024-10-20,Oct-2024,85.0,,16,4,70.9,10,Placed,Capgemini,Systems Engineer,9.8,2025-07-13,1,3. 75-89%,Unknown,3-5 mocks,0,266
+UG0175,Ankit Gupta,Male,20,Gurugram,B.Com,Data Science,2024-01-16,Jan-2024,88.4,74.7,19,3,89.3,5,Placed,Accenture,BI Developer,9.6,2025-02-01,1,3. 75-89%,3. 65-79,3-5 mocks,0,382
+UG0176,Amit Das,Male,20,Pune,BBA,Data Science,2024-07-10,Jul-2024,84.0,67.0,18,2,64.2,8,Placed,Infosys,Junior Data Scientist,6.7,2025-04-27,1,3. 75-89%,3. 65-79,1-2 mocks,0,291
+UG0177,Arjun Saxena,Male,23,Mumbai,B.Tech,Data Science,2024-10-18,Oct-2024,,74.6,15,3,75.0,5,Placed,Mu Sigma,Data Analyst,7.1,2025-07-17,1,Unknown,3. 65-79,3-5 mocks,0,272
+UG0178,Komal Iyer,Female,24,Jaipur,B.Tech,Full Stack Development,2024-07-19,Jul-2024,93.0,73.1,20,4,92.8,7,Placed,Razorpay,Backend Developer,9.9,2025-04-15,1,4. 90%+,3. 65-79,3-5 mocks,0,270
+UG0179,Komal Pandey,Female,26,Bengaluru,B.Tech,Data Science,2024-07-23,Jul-2024,83.4,72.8,17,3,91.0,6,Placed,Fractal Analytics,Business Analyst,11.9,2025-06-01,1,3. 75-89%,3. 65-79,3-5 mocks,0,313
+UG0180,Priya Pandey,Female,25,Pune,B.Tech,Digital Marketing,2024-07-12,Jul-2024,81.4,82.0,15,1,71.3,6,Placed,Zomato,Performance Marketer,4.6,2025-01-25,1,3. 75-89%,4. 80+,1-2 mocks,0,197
+UG0181,Sneha Bose,Female,23,Kolkata,BCA,Full Stack Development,2024-01-19,Jan-2024,91.1,75.8,19,3,80.6,8,Placed,Razorpay,Frontend Developer,12.5,2025-02-03,1,4. 90%+,3. 65-79,3-5 mocks,0,381
+UG0182,Komal Mishra,Female,27,Bengaluru,B.Com,Cloud & DevOps,2024-07-25,Jul-2024,59.4,40.5,9,0,14.2,3,Not Placed,,,,,0,1. Below 60%,1. Below 50,0 mocks,1,
+UG0183,Deepak Kapoor,Male,27,Pune,BCA,Data Science,2024-10-12,Oct-2024,71.8,63.7,15,3,58.0,7,Placed,Infosys,Business Analyst,9.4,2025-07-14,1,2. 60-74%,2. 50-64,3-5 mocks,0,275
+UG0184,Siddharth Nair,Male,24,Gurugram,B.Sc,Full Stack Development,2024-10-24,Oct-2024,,64.0,11,2,48.3,5,Placed,Wipro,Frontend Developer,7.3,2025-10-12,1,Unknown,2. 50-64,1-2 mocks,0,353
+UG0185,Meera Iyer,Female,27,Bengaluru,BCA,Data Science,2024-04-23,Apr-2024,81.5,,14,5,96.4,11,Placed,EY,Data Analyst,10.5,2025-02-22,1,3. 75-89%,Unknown,3-5 mocks,0,305
+UG0186,Divya Das,Female,25,Hyderabad,B.Tech,Cloud & DevOps,2024-04-17,Apr-2024,97.9,81.4,16,2,97.2,8,Placed,Tech Mahindra,Site Reliability Engineer,9.9,2025-03-29,1,4. 90%+,4. 80+,1-2 mocks,0,346
+UG0187,Rohan Jain,Male,23,Mumbai,B.Tech,Data Science,2024-07-26,Jul-2024,63.2,47.7,12,1,22.1,5,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,1,
+UG0188,Nikhil Chatterjee,Male,26,Chennai,MBA,Data Science,2024-07-28,Jul-2024,91.9,75.0,,5,107.1,8,Placed,EY,Business Analyst,7.6,2025-03-28,1,4. 90%+,3. 65-79,3-5 mocks,0,243
+UG0189,Meera Thakur,Female,24,Bengaluru,B.Com,Data Science,2024-01-12,Jan-2024,76.8,52.0,15,0,37.5,2,Not Placed,,,,,0,3. 75-89%,2. 50-64,0 mocks,0,
+UG0190,Aditya Sharma,Male,24,Jaipur,MBA,Cloud & DevOps,2024-01-28,Jan-2024,65.9,62.6,14,1,26.2,3,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0191,Sakshi Pandey,Female,28,Ahmedabad,MBA,Data Science,2024-01-08,Jan-2024,68.4,67.7,18,2,47.0,6,Not Placed,,,,,0,2. 60-74%,3. 65-79,1-2 mocks,0,
+UG0192,Mohit Singh,Male,20,Mumbai,BCA,Digital Marketing,2024-04-10,Apr-2024,72.0,61.3,15,1,68.5,4,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0193,Aditya Yadav,Male,20,Delhi,MBA,Digital Marketing,2024-01-08,Jan-2024,56.5,51.0,10,1,47.1,3,Not Placed,,,,,0,1. Below 60%,2. 50-64,1-2 mocks,1,
+UG0194,Riya Ansari,Female,21,Pune,B.Sc,Cloud & DevOps,2024-01-15,Jan-2024,80.9,64.9,15,2,83.1,8,Placed,Capgemini,Cloud Engineer,6.3,2024-12-18,1,3. 75-89%,2. 50-64,1-2 mocks,0,338
+UG0195,Siddharth Patel,Male,23,Chennai,B.Tech,Data Science,2024-01-27,Jan-2024,81.2,68.9,16,3,86.8,6,Placed,Fractal Analytics,BI Developer,9.8,2024-11-30,1,3. 75-89%,3. 65-79,3-5 mocks,0,308
+UG0196,Manish Saxena,Male,23,Hyderabad,B.Tech,Data Science,2024-10-19,Oct-2024,84.2,80.3,16,4,93.2,1,Placed,EY,BI Developer,7.3,2025-09-02,1,3. 75-89%,4. 80+,3-5 mocks,0,318
+UG0197,Sneha Saxena,Female,20,Bengaluru,B.Tech,Full Stack Development,2024-01-20,Jan-2024,66.1,67.2,12,2,56.9,8,Not Placed,,,,,0,2. 60-74%,3. 65-79,1-2 mocks,0,
+UG0198,Isha Malhotra,Female,21,Bengaluru,B.Tech,Data Science,2024-01-09,Jan-2024,82.0,57.9,18,1,62.5,4,Placed,Genpact,Data Analyst,5.0,2024-10-16,1,3. 75-89%,2. 50-64,1-2 mocks,0,281
+UG0199,Nikhil Reddy,Male,22,Lucknow,B.Tech,Digital Marketing,2024-04-18,Apr-2024,76.9,59.8,17,3,64.8,3,Not Placed,,,,,0,3. 75-89%,2. 50-64,3-5 mocks,0,
+UG0200,Pranav Chopra,Male,30,Hyderabad,B.Com,Full Stack Development,2024-01-16,Jan-2024,92.0,94.7,15,4,101.1,6,Placed,Wipro,Backend Developer,7.9,2024-08-26,1,4. 90%+,4. 80+,3-5 mocks,0,223
+UG0201,Swati Kulkarni,Female,29,Noida,B.Com,Full Stack Development,2024-10-17,Oct-2024,50.7,32.4,,0,8.0,0,Not Placed,,,,,0,1. Below 60%,1. Below 50,0 mocks,1,
+UG0202,Shreya Pandey,Female,23,Hyderabad,BCA,Data Science,2024-10-12,Oct-2024,68.3,63.4,13,0,48.2,2,Not Placed,,,,,0,2. 60-74%,2. 50-64,0 mocks,0,
+UG0203,Deepak Sharma,Male,23,Jaipur,B.Tech,Full Stack Development,2024-04-12,Apr-2024,77.2,64.3,17,1,74.7,4,Not Placed,,,,,0,3. 75-89%,2. 50-64,1-2 mocks,0,
+UG0204,Sanjay Joshi,Male,21,Bengaluru,B.Com,Data Science,2024-04-27,Apr-2024,67.9,52.5,16,2,36.2,2,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0205,Arjun Saxena,Male,20,Bengaluru,B.Tech,Digital Marketing,2024-04-19,Apr-2024,74.0,58.3,20,2,51.7,6,Placed,Dentsu,Content Strategist,4.8,2024-12-24,1,2. 60-74%,2. 50-64,1-2 mocks,0,249
+UG0206,Rohan Mehta,Male,24,Jaipur,B.Tech,Data Science,2024-01-16,Jan-2024,77.4,67.3,15,3,62.2,9,Placed,EY,Junior Data Scientist,,2024-12-07,1,3. 75-89%,3. 65-79,3-5 mocks,0,326
+UG0207,Arjun Saxena,Male,21,Jaipur,B.Tech,Cybersecurity,2024-04-09,Apr-2024,72.4,63.9,14,1,40.3,5,Placed,KPMG,SOC Analyst,6.4,2024-11-09,1,2. 60-74%,2. 50-64,1-2 mocks,0,214
+UG0208,Neha Desai,Female,24,Delhi,B.Tech,Digital Marketing,2024-01-24,Jan-2024,77.3,57.5,17,1,48.1,7,Not Placed,,,,,0,3. 75-89%,2. 50-64,1-2 mocks,0,
+UG0209,Sanjay Patel,Male,20,Delhi,B.Tech,Data Science,2024-01-17,Jan-2024,81.4,67.8,15,4,84.0,5,Placed,Accenture,BI Developer,8.0,2024-11-01,1,3. 75-89%,3. 65-79,3-5 mocks,0,289
+UG0210,Siddharth Joshi,Male,22,Hyderabad,BBA,Data Science,2024-07-16,Jul-2024,79.8,65.9,16,1,50.8,5,Not Placed,,,,,0,3. 75-89%,3. 65-79,1-2 mocks,0,
+UG0211,Ritika Nair,Female,24,Delhi,B.Com,Full Stack Development,2024-01-22,Jan-2024,69.6,57.2,13,2,51.1,5,Placed,Razorpay,Software Developer,9.0,2024-11-11,1,2. 60-74%,2. 50-64,1-2 mocks,0,294
+UG0212,Meera Nair,Female,25,Mumbai,B.Com,Data Science,2024-01-10,Jan-2024,75.9,58.2,10,1,50.6,3,Not Placed,,,,,0,3. 75-89%,2. 50-64,1-2 mocks,0,
+UG0213,Siddharth Ansari,Male,25,Ahmedabad,B.Tech,Data Science,2024-04-19,Apr-2024,77.6,69.0,16,2,72.6,4,Placed,Infosys,Business Analyst,6.9,2025-02-14,1,3. 75-89%,3. 65-79,1-2 mocks,0,301
+UG0214,Simran Mehta,Female,21,Mumbai,BBA,Cloud & DevOps,2024-04-26,Apr-2024,56.2,50.5,11,2,33.7,4,Not Placed,,,,,0,1. Below 60%,2. 50-64,1-2 mocks,1,
+UG0215,Priya Gupta,Female,26,Chennai,BCA,Digital Marketing,2024-01-17,Jan-2024,77.4,65.4,18,2,66.8,8,Placed,WPP,SEO Analyst,5.8,2025-01-21,1,3. 75-89%,3. 65-79,1-2 mocks,0,370
+UG0216,Tanvi Chopra,Female,22,Bengaluru,B.Tech,Data Science,2024-01-08,Jan-2024,70.1,59.0,14,3,39.2,4,Not Placed,,,,,0,2. 60-74%,2. 50-64,3-5 mocks,0,
+UG0217,Siddharth Verma,Male,26,Bengaluru,BCA,Full Stack Development,2024-01-12,Jan-2024,86.6,69.6,15,1,81.8,5,Not Placed,,,,,0,3. 75-89%,3. 65-79,1-2 mocks,0,
+UG0218,Aarav Kapoor,Male,24,Chennai,B.Sc,Data Science,2024-01-09,Jan-2024,76.1,64.1,15,2,77.5,5,Not Placed,,,,,0,3. 75-89%,2. 50-64,1-2 mocks,0,
+UG0219,Pooja Agarwal,Female,20,Delhi,B.Sc,Cybersecurity,2024-10-17,Oct-2024,85.1,76.6,13,3,85.3,4,Placed,KPMG,Network Security Engineer,8.9,2025-06-04,1,3. 75-89%,3. 65-79,3-5 mocks,0,230
+UG0220,Siddharth Reddy,Male,23,Chennai,B.Tech,Data Science,2024-10-14,Oct-2024,67.0,52.1,11,3,40.9,3,Not Placed,,,,,0,2. 60-74%,2. 50-64,3-5 mocks,0,
+UG0221,Pranav Yadav,Male,25,Bengaluru,B.Sc,Digital Marketing,2024-04-10,Apr-2024,77.3,53.1,17,1,54.7,5,Not Placed,,,,,0,3. 75-89%,2. 50-64,1-2 mocks,0,
+UG0222,Yash Yadav,Male,26,Jaipur,B.Tech,Cloud & DevOps,2024-04-22,Apr-2024,65.8,45.0,13,2,42.7,2,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,0,
+UG0223,Ananya Singh,Female,24,Kolkata,B.Tech,Data Science,2024-07-11,Jul-2024,58.5,,14,3,45.5,4,Not Placed,,,,,0,1. Below 60%,Unknown,3-5 mocks,0,
+UG0224,Sneha Saxena,Female,28,Noida,B.Tech,Data Science,2024-07-15,Jul-2024,91.1,79.5,14,3,89.5,8,Placed,Deloitte,Junior Data Scientist,7.1,2025-04-11,1,4. 90%+,3. 65-79,3-5 mocks,0,270
+UG0225,Rohan Yadav,Male,27,Bengaluru,M.Tech,Full Stack Development,2024-01-28,Jan-2024,88.6,67.6,17,3,79.9,8,Placed,Razorpay,Backend Developer,10.2,2024-12-09,1,3. 75-89%,3. 65-79,3-5 mocks,0,316
+UG0226,Priya Chopra,Female,23,Delhi,B.Tech,Cloud & DevOps,2024-01-09,Jan-2024,66.3,44.3,12,1,62.6,1,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,0,
+UG0227,Manish Mishra,Male,26,Delhi,B.Tech,Full Stack Development,2024-04-13,Apr-2024,71.4,46.8,16,0,48.0,4,Not Placed,,,,,0,2. 60-74%,1. Below 50,0 mocks,0,
+UG0228,Sanjay Patel,Male,29,Hyderabad,B.Tech,Digital Marketing,2024-07-14,Jul-2024,74.5,64.7,16,2,60.5,6,Placed,Dentsu,Performance Marketer,3.5,2025-04-24,1,2. 60-74%,2. 50-64,1-2 mocks,0,284
+UG0229,Tanvi Patel,Female,29,Mumbai,MBA,Cloud & DevOps,2024-01-18,Jan-2024,81.4,59.0,18,4,77.4,9,Placed,HCLTech,Site Reliability Engineer,8.0,2024-09-15,1,3. 75-89%,2. 50-64,3-5 mocks,0,241
+UG0230,Vivaan Joshi,Male,21,Bengaluru,BCA,Cloud & DevOps,2024-04-13,Apr-2024,58.3,43.8,15,1,20.7,1,Not Placed,,,,,0,1. Below 60%,1. Below 50,1-2 mocks,1,
+UG0231,Manish Saxena,Male,22,Delhi,MBA,Full Stack Development,2024-04-28,Apr-2024,65.3,55.2,12,1,28.0,3,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0232,Vivaan Saxena,Male,28,Mumbai,B.Tech,Full Stack Development,2024-01-08,Jan-2024,80.8,78.4,19,3,69.7,8,Placed,Wipro,Backend Developer,7.8,2024-07-18,1,3. 75-89%,3. 65-79,3-5 mocks,0,192
+UG0233,Aditi Nair,Female,21,Delhi,B.Tech,Digital Marketing,2024-04-27,Apr-2024,60.9,30.7,10,1,11.9,1,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,1,
+UG0234,Isha Jain,Female,21,Mumbai,BCA,Data Science,2024-07-19,Jul-2024,75.3,59.9,13,2,55.4,6,Placed,Cognizant,Data Analyst,6.6,2025-02-16,1,3. 75-89%,2. 50-64,1-2 mocks,0,212
+UG0235,Neha Malhotra,Female,23,Mumbai,B.Tech,Cloud & DevOps,2024-04-08,Apr-2024,80.3,58.8,18,2,46.7,8,Not Placed,,,,,0,3. 75-89%,2. 50-64,1-2 mocks,0,
+UG0236,Swati Saxena,Female,25,Pune,BBA,Data Science,2024-01-10,Jan-2024,73.0,60.4,12,4,85.8,9,Placed,KPMG,Business Analyst,8.2,2024-08-07,1,2. 60-74%,2. 50-64,3-5 mocks,0,210
+UG0237,Yash Pandey,Male,24,Delhi,BBA,Data Science,2024-01-10,Jan-2024,79.0,60.8,17,3,65.1,6,Placed,Cognizant,Business Analyst,8.4,2024-07-22,1,3. 75-89%,2. 50-64,3-5 mocks,0,194
+UG0238,Pooja Thakur,Female,22,Delhi,B.Sc,Cloud & DevOps,2024-10-13,Oct-2024,70.5,66.3,14,2,59.1,9,Placed,Wipro,Site Reliability Engineer,9.0,2025-08-07,1,2. 60-74%,3. 65-79,1-2 mocks,0,298
+UG0239,Amit Bansal,Male,22,Hyderabad,M.Tech,Full Stack Development,2024-04-14,Apr-2024,87.3,75.9,20,2,59.5,5,Placed,Tech Mahindra,Software Developer,9.3,2025-02-06,1,3. 75-89%,3. 65-79,1-2 mocks,0,298
+UG0240,Karan Menon,Male,22,Kolkata,BCA,Data Science,2024-01-21,Jan-2024,75.0,62.0,15,2,57.8,10,Not Placed,,,,,0,3. 75-89%,2. 50-64,1-2 mocks,0,
+UG0241,Kavya Saxena,Female,22,Delhi,B.Tech,Data Science,2024-01-14,Jan-2024,,60.0,13,1,61.0,5,Placed,TCS,Data Analyst,9.5,2024-10-18,1,Unknown,2. 50-64,1-2 mocks,0,278
+UG0242,Tanvi Sharma,Female,30,Pune,B.Sc,Full Stack Development,2024-10-22,Oct-2024,84.3,50.0,18,2,102.3,8,Not Placed,,,,,0,3. 75-89%,2. 50-64,1-2 mocks,0,
+UG0243,Karan Desai,Male,25,Lucknow,B.Tech,Cloud & DevOps,2024-07-14,Jul-2024,76.0,62.7,14,1,79.6,5,Placed,Accenture,Site Reliability Engineer,9.0,2025-05-24,1,3. 75-89%,2. 50-64,1-2 mocks,0,314
+UG0244,Harsh Menon,Male,26,Hyderabad,BBA,Data Science,2024-10-12,Oct-2024,97.8,77.0,18,4,104.7,10,Not Placed,,,,,0,4. 90%+,3. 65-79,3-5 mocks,0,
+UG0245,Tanvi Menon,Female,23,Ahmedabad,B.Tech,Data Science,2024-07-13,Jul-2024,84.3,72.1,18,4,81.0,9,Placed,Deloitte,BI Developer,9.2,2025-02-21,1,3. 75-89%,3. 65-79,3-5 mocks,0,223
+UG0246,Isha Mehta,Female,24,Gurugram,B.Tech,Full Stack Development,2024-04-14,Apr-2024,86.5,75.1,17,4,75.8,5,Placed,Tech Mahindra,Software Developer,8.8,2025-01-04,1,3. 75-89%,3. 65-79,3-5 mocks,0,265
+UG0247,Kavya Menon,Female,22,Bengaluru,BCA,Cybersecurity,2024-04-25,Apr-2024,69.7,55.4,13,1,57.7,4,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0248,Arjun Das,,20,Delhi,B.Tech,Data Science,2024-01-13,Jan-2024,65.6,56.2,13,1,38.5,0,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0249,Vivaan Bansal,Male,20,Chennai,B.Tech,Cybersecurity,2024-07-13,Jul-2024,73.6,60.5,18,2,43.2,4,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0250,Kunal Iyer,Male,20,Lucknow,B.Com,Cloud & DevOps,2024-07-28,Jul-2024,70.2,64.7,13,2,44.4,3,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0251,Riya Chopra,Female,20,Hyderabad,B.Tech,Data Science,2024-01-21,Jan-2024,64.3,52.8,12,2,49.6,3,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,1,
+UG0252,Sakshi Malhotra,Female,21,Bengaluru,B.Sc,Cloud & DevOps,2024-10-11,Oct-2024,92.4,75.2,15,4,84.7,13,Placed,Infosys,Site Reliability Engineer,8.5,2025-10-04,1,4. 90%+,3. 65-79,3-5 mocks,0,358
+UG0253,Nikhil Chopra,Male,27,Pune,B.Tech,Digital Marketing,2024-04-26,Apr-2024,85.9,,17,4,78.7,10,Not Placed,,,,,0,3. 75-89%,Unknown,3-5 mocks,0,
+UG0254,Amit Iyer,Male,24,Bengaluru,B.Tech,Full Stack Development,2024-01-11,Jan-2024,67.0,64.6,15,1,53.7,2,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0255,Aarav Jain,Male,27,Kolkata,B.Tech,Full Stack Development,2024-04-11,Apr-2024,85.8,66.7,19,3,,7,Placed,Capgemini,Full Stack Developer,6.3,2025-04-05,1,3. 75-89%,3. 65-79,3-5 mocks,0,359
+UG0256,Riya Das,Female,25,Hyderabad,B.Com,Cloud & DevOps,2024-10-16,Oct-2024,78.2,65.1,16,2,57.8,7,Placed,HCLTech,Systems Engineer,7.3,2025-05-01,1,3. 75-89%,3. 65-79,1-2 mocks,0,197
+UG0257,Meera Mehta,Female,26,Kolkata,M.Tech,Cloud & DevOps,2024-10-21,Oct-2024,81.0,,18,3,68.2,6,Placed,Amazon,Systems Engineer,12.5,2025-11-04,1,3. 75-89%,Unknown,3-5 mocks,0,379
+UG0258,Aditya Rao,Male,22,Noida,B.Tech,Cloud & DevOps,2024-04-11,Apr-2024,65.5,42.0,15,2,19.1,3,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,0,
+UG0259,Siddharth Malhotra,Male,25,Pune,M.Tech,Cybersecurity,2024-10-22,Oct-2024,73.9,,17,3,52.0,5,Placed,EY,Security Analyst,8.3,2025-07-16,1,2. 60-74%,Unknown,3-5 mocks,0,267
+UG0260,Anjali Das,Female,26,Pune,BCA,Full Stack Development,2024-10-10,Oct-2024,,54.3,16,3,48.0,2,Not Placed,,,,,0,Unknown,2. 50-64,3-5 mocks,0,
+UG0261,Sanjay Kapoor,Male,23,Kolkata,BCA,Cloud & DevOps,2024-10-23,Oct-2024,89.6,67.8,20,3,78.2,4,Placed,Wipro,Systems Engineer,6.8,2025-10-21,1,3. 75-89%,3. 65-79,3-5 mocks,0,363
+UG0262,Ananya Singh,Female,25,Noida,B.Com,Cloud & DevOps,2024-10-09,Oct-2024,69.6,50.4,14,2,54.0,4,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0263,Siddharth Reddy,Male,25,Noida,B.Com,Data Science,2024-04-17,Apr-2024,50.7,48.6,7,0,8.0,1,Not Placed,,,,,0,1. Below 60%,1. Below 50,0 mocks,1,
+UG0264,Mohit Mehta,Male,23,Bengaluru,BBA,Data Science,2024-07-21,Jul-2024,63.6,48.1,14,0,35.4,2,Not Placed,,,,,0,2. 60-74%,1. Below 50,0 mocks,1,
+UG0265,Priya Singh,Female,21,Pune,B.Sc,Full Stack Development,2024-07-13,Jul-2024,80.1,59.3,18,3,77.3,3,Placed,Amazon,Full Stack Developer,10.2,2025-03-27,1,3. 75-89%,2. 50-64,3-5 mocks,0,257
+UG0266,Ankit Bose,Male,21,Mumbai,B.Sc,Cloud & DevOps,2024-07-20,Jul-2024,74.5,62.0,18,2,51.5,5,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0267,Manish Desai,Male,24,Noida,B.Tech,Data Science,2024-01-22,Jan-2024,86.7,82.0,20,4,97.9,10,Placed,EY,Business Analyst,8.9,2024-09-27,1,3. 75-89%,4. 80+,3-5 mocks,0,249
+UG0268,Harsh Bose,Male,25,Chennai,B.Tech,Digital Marketing,2024-07-21,Jul-2024,79.1,67.4,20,3,72.7,6,Placed,Publicis,SEO Analyst,4.5,2025-02-15,1,3. 75-89%,3. 65-79,3-5 mocks,0,209
+UG0269,Ankit Ansari,Male,22,Delhi,BCA,Data Science,2024-10-15,Oct-2024,82.1,63.1,18,1,72.6,8,Not Placed,,,,,0,3. 75-89%,2. 50-64,1-2 mocks,0,
+UG0270,Arjun Das,Male,24,Mumbai,B.Tech,Full Stack Development,2024-04-24,Apr-2024,79.0,41.5,16,1,62.3,4,Not Placed,,,,,0,3. 75-89%,1. Below 50,1-2 mocks,0,
+UG0271,Mohit Nair,Male,25,Delhi,B.Tech,Digital Marketing,2024-10-22,Oct-2024,86.0,75.5,14,5,77.8,7,Placed,Publicis,Performance Marketer,6.3,2025-09-07,1,3. 75-89%,3. 65-79,3-5 mocks,0,320
+UG0272,Siddharth Verma,Male,26,Chennai,B.Tech,Data Science,2024-04-14,Apr-2024,75.6,56.6,16,2,48.9,3,Not Placed,,,,,0,3. 75-89%,2. 50-64,1-2 mocks,0,
+UG0273,Yash Sharma,Male,,Mumbai,B.Tech,Cloud & DevOps,2024-01-23,Jan-2024,77.6,67.7,14,2,58.0,6,Placed,Tech Mahindra,Systems Engineer,8.4,2024-09-18,1,3. 75-89%,3. 65-79,1-2 mocks,0,239
+UG0274,Anjali Thakur,Female,27,Bengaluru,BCA,Data Science,2024-01-27,Jan-2024,64.0,59.0,13,1,37.3,1,Placed,Accenture,Junior Data Scientist,9.3,2024-10-13,1,2. 60-74%,2. 50-64,1-2 mocks,1,260
+UG0275,Swati Jain,Female,21,Ahmedabad,BCA,Cybersecurity,2024-10-24,Oct-2024,89.5,77.5,18,4,75.2,11,Placed,EY,Network Security Engineer,7.7,2025-07-18,1,3. 75-89%,3. 65-79,3-5 mocks,0,267
+UG0276,Rahul Malhotra,Male,28,Kolkata,B.Sc,Data Science,2024-07-23,Jul-2024,81.2,72.0,17,3,80.3,2,Placed,Deloitte,BI Developer,10.1,2025-06-09,1,3. 75-89%,3. 65-79,3-5 mocks,0,321
+UG0277,Yash Gupta,Male,23,Mumbai,B.Tech,Cybersecurity,2024-04-24,Apr-2024,65.6,48.6,13,0,56.5,7,Placed,EY,Network Security Engineer,4.1,2025-03-29,1,2. 60-74%,1. Below 50,0 mocks,0,339
+UG0278,Harsh Pandey,Male,27,Mumbai,B.Sc,Digital Marketing,2024-07-24,Jul-2024,74.9,66.3,17,4,47.3,5,Not Placed,,,,,0,2. 60-74%,3. 65-79,3-5 mocks,0,
+UG0279,Meera Jain,Female,24,Lucknow,B.Tech,Data Science,2024-04-14,Apr-2024,82.3,65.0,11,4,67.2,7,Placed,EY,Business Analyst,7.1,2025-02-20,1,3. 75-89%,3. 65-79,3-5 mocks,0,312
+UG0280,Neha Desai,Female,23,Chennai,B.Com,Data Science,2024-04-23,Apr-2024,66.7,53.1,14,2,52.7,7,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0281,Nikhil Ansari,Male,20,Pune,BCA,Data Science,2024-10-11,Oct-2024,69.9,56.0,16,1,37.7,6,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0282,Nikhil Jain,Male,24,Mumbai,B.Sc,Digital Marketing,2024-07-15,Jul-2024,68.2,64.2,17,3,28.2,2,Not Placed,,,,,0,2. 60-74%,2. 50-64,3-5 mocks,0,
+UG0283,Yash Kapoor,Male,20,Mumbai,B.Sc,Cloud & DevOps,2024-07-27,Jul-2024,83.5,67.8,18,3,60.1,7,Placed,Wipro,Cloud Engineer,6.4,2025-05-03,1,3. 75-89%,3. 65-79,3-5 mocks,0,280
+UG0284,Varun Kulkarni,Male,27,Bengaluru,M.Tech,Full Stack Development,2024-07-13,Jul-2024,65.0,68.0,16,1,49.3,8,Not Placed,,,,,0,2. 60-74%,3. 65-79,1-2 mocks,0,
+UG0285,Nikhil Yadav,Male,28,Kolkata,B.Com,Full Stack Development,2024-10-24,Oct-2024,69.9,53.5,14,2,36.5,2,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0286,Rohan Nair,Male,,Bengaluru,B.Sc,Digital Marketing,2024-01-16,Jan-2024,60.7,54.6,12,4,35.0,7,Placed,Ogilvy,Performance Marketer,4.2,2024-08-26,1,2. 60-74%,2. 50-64,3-5 mocks,1,223
+UG0287,Yash Jain,Male,25,Bengaluru,B.Sc,Full Stack Development,2024-01-12,Jan-2024,80.6,,17,2,73.2,6,Placed,Amazon,Full Stack Developer,11.0,2024-10-01,1,3. 75-89%,Unknown,1-2 mocks,0,263
+UG0288,Varun Jain,Male,22,Kolkata,B.Tech,Digital Marketing,2024-01-10,Jan-2024,74.0,,15,1,64.8,4,Not Placed,,,,,0,2. 60-74%,Unknown,1-2 mocks,0,
+UG0289,Karan Pandey,Male,22,Jaipur,MBA,Full Stack Development,2024-07-19,Jul-2024,80.0,60.8,14,1,52.3,3,Placed,Cognizant,Frontend Developer,7.2,2025-01-25,1,3. 75-89%,2. 50-64,1-2 mocks,0,190
+UG0290,Mohit Joshi,Male,26,Kolkata,B.Tech,Digital Marketing,2024-07-17,Jul-2024,80.6,,15,4,45.6,5,Not Placed,,,,,0,3. 75-89%,Unknown,3-5 mocks,0,
+UG0291,Nisha Yadav,Female,24,Hyderabad,B.Tech,Cybersecurity,2024-07-18,Jul-2024,81.8,72.7,14,4,82.1,2,Placed,Accenture,Network Security Engineer,7.1,2025-06-02,1,3. 75-89%,3. 65-79,3-5 mocks,0,319
+UG0292,Aarav Joshi,Male,29,Hyderabad,M.Tech,Full Stack Development,2024-04-08,Apr-2024,84.0,66.3,18,4,75.5,5,Placed,Cognizant,Frontend Developer,8.5,2025-01-25,1,3. 75-89%,3. 65-79,3-5 mocks,0,292
+UG0293,Shreya Nair,Female,23,Hyderabad,B.Com,Data Science,2024-01-13,Jan-2024,80.1,74.0,16,,75.3,5,Placed,EY,BI Developer,8.6,2024-10-17,1,3. 75-89%,3. 65-79,Unknown,0,278
+UG0294,Yash Menon,Male,27,Delhi,B.Tech,Data Science,2024-07-08,Jul-2024,77.0,70.7,15,3,74.5,2,Not Placed,,,,,0,3. 75-89%,3. 65-79,3-5 mocks,0,
+UG0295,Komal Pandey,Female,24,Hyderabad,B.Tech,Full Stack Development,2024-10-13,Oct-2024,65.0,53.3,12,1,40.4,5,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0296,Meera Chatterjee,Female,26,Hyderabad,B.Tech,Full Stack Development,2024-04-27,Apr-2024,62.3,,13,1,10.4,3,Not Placed,,,,,0,2. 60-74%,Unknown,1-2 mocks,0,
+UG0297,Sakshi Chatterjee,Female,23,Pune,BCA,Cybersecurity,2024-01-11,Jan-2024,71.9,59.5,16,2,37.6,3,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0298,Riya Ansari,Female,24,Ahmedabad,B.Tech,Digital Marketing,2024-04-22,Apr-2024,81.1,61.2,14,3,65.3,4,Placed,Cognizant,Performance Marketer,5.1,2024-12-04,1,3. 75-89%,2. 50-64,3-5 mocks,0,226
+UG0299,Simran Menon,Female,24,Lucknow,MBA,Full Stack Development,2024-04-08,Apr-2024,,54.0,9,2,44.5,4,Not Placed,,,,,0,Unknown,2. 50-64,1-2 mocks,0,
+UG0300,Kavya Jain,Female,22,Bengaluru,MBA,Cloud & DevOps,2024-01-19,Jan-2024,82.5,67.4,18,2,49.8,5,Placed,Infosys,Cloud Engineer,9.3,2024-09-03,1,3. 75-89%,3. 65-79,1-2 mocks,0,228
+UG0301,Sneha Joshi,Female,26,Delhi,BCA,Data Science,2024-04-27,Apr-2024,65.8,49.6,10,1,26.5,2,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,0,
+UG0302,Deepak Jain,Male,26,Mumbai,BCA,Cloud & DevOps,2024-07-15,Jul-2024,51.9,43.1,11,0,23.2,2,Placed,Capgemini,Systems Engineer,8.4,2025-05-18,1,1. Below 60%,1. Below 50,0 mocks,1,307
+UG0303,Ankit Kapoor,Male,26,Delhi,B.Tech,Data Science,2024-04-12,Apr-2024,72.2,71.4,18,1,63.9,6,Placed,KPMG,BI Developer,6.8,2025-04-11,1,2. 60-74%,3. 65-79,1-2 mocks,0,364
+UG0304,Aditya Chopra,Male,28,Mumbai,B.Tech,Digital Marketing,2024-04-19,Apr-2024,65.1,66.6,16,3,55.7,2,Placed,Swiggy,SEO Analyst,4.8,2025-04-10,1,2. 60-74%,3. 65-79,3-5 mocks,0,356
+UG0305,Isha Jain,Female,28,Mumbai,B.Com,Cybersecurity,2024-01-13,Jan-2024,67.6,,15,1,39.1,3,Not Placed,,,,,0,2. 60-74%,Unknown,1-2 mocks,0,
+UG0306,Nikhil Iyer,Male,23,Kolkata,B.Tech,Cloud & DevOps,2024-10-25,Oct-2024,64.8,,14,1,31.9,4,Not Placed,,,,,0,2. 60-74%,Unknown,1-2 mocks,0,
+UG0307,Rahul Patel,Male,25,Hyderabad,B.Tech,Cloud & DevOps,2024-04-25,Apr-2024,,60.0,20,3,60.9,7,Not Placed,,,,,0,Unknown,2. 50-64,3-5 mocks,0,
+UG0308,Ananya Verma,Female,22,Ahmedabad,B.Tech,Full Stack Development,2024-04-21,Apr-2024,,79.0,13,5,90.1,7,Not Placed,,,,,0,Unknown,3. 65-79,3-5 mocks,0,
+UG0309,Amit Khan,Male,24,Bengaluru,B.Tech,Cloud & DevOps,2024-01-21,Jan-2024,67.5,51.8,13,2,52.4,6,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0310,Ankit Bansal,Male,22,Bengaluru,B.Sc,Full Stack Development,2024-07-20,Jul-2024,72.2,51.3,16,4,57.7,3,Placed,Tech Mahindra,Backend Developer,6.4,2025-02-06,1,2. 60-74%,2. 50-64,3-5 mocks,0,201
+UG0311,Aditya Chatterjee,Male,28,Delhi,B.Com,Digital Marketing,2024-10-22,Oct-2024,86.9,78.6,17,4,83.2,5,Placed,Ogilvy,Digital Marketing Executive,6.5,2025-04-30,1,3. 75-89%,3. 65-79,3-5 mocks,0,190
+UG0312,Yash Saxena,Male,25,Bengaluru,BBA,Data Science,2024-01-17,Jan-2024,58.8,47.2,14,1,23.1,1,Not Placed,,,,,0,1. Below 60%,1. Below 50,1-2 mocks,1,
+UG0313,Mohit Nair,Male,23,Mumbai,BCA,Data Science,2024-01-28,Jan-2024,92.5,82.0,18,4,89.0,12,Placed,Fractal Analytics,BI Developer,12.9,2024-11-22,1,4. 90%+,4. 80+,3-5 mocks,0,299
+UG0314,Varun Khan,Male,27,Lucknow,BBA,Full Stack Development,2024-01-15,Jan-2024,100.0,92.0,20,3,101.6,10,Placed,Tech Mahindra,Full Stack Developer,9.0,2024-12-21,1,4. 90%+,4. 80+,3-5 mocks,0,341
+UG0315,Varun Iyer,Male,20,Mumbai,B.Sc,Data Science,2024-07-08,Jul-2024,46.5,34.4,9,1,8.0,0,Not Placed,,,,,0,1. Below 60%,1. Below 50,1-2 mocks,1,
+UG0316,Rohan Agarwal,Male,20,Mumbai,BBA,Digital Marketing,2024-10-21,Oct-2024,71.5,65.5,13,0,78.7,8,Placed,WPP,Digital Marketing Executive,3.6,2025-06-02,1,2. 60-74%,3. 65-79,0 mocks,0,224
+UG0317,Aarav Saxena,Male,26,Pune,B.Sc,Cloud & DevOps,2024-04-21,Apr-2024,66.6,59.0,12,1,32.1,3,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0318,Neha Rao,Female,24,Hyderabad,B.Tech,Cybersecurity,2024-04-28,Apr-2024,77.7,44.5,16,2,50.5,9,Not Placed,,,,,0,3. 75-89%,1. Below 50,1-2 mocks,0,
+UG0319,Yash Iyer,Male,25,Pune,MBA,Data Science,2024-07-16,Jul-2024,71.3,57.0,13,1,52.6,3,Placed,Infosys,BI Developer,6.1,2025-03-11,1,2. 60-74%,2. 50-64,1-2 mocks,0,238
+UG0320,Kavya Menon,Female,21,Delhi,B.Tech,Cybersecurity,2024-07-16,Jul-2024,81.3,75.0,18,3,73.2,4,Placed,KPMG,Network Security Engineer,9.9,2025-01-24,1,3. 75-89%,3. 65-79,3-5 mocks,0,192
+UG0321,Anjali Chatterjee,Female,24,Gurugram,B.Tech,Data Science,2024-01-19,Jan-2024,78.6,59.3,17,4,68.5,4,Placed,Mu Sigma,BI Developer,9.8,2024-08-14,1,3. 75-89%,2. 50-64,3-5 mocks,0,208
+UG0322,Vivaan Yadav,Male,29,Bengaluru,B.Tech,Full Stack Development,2024-01-16,Jan-2024,75.5,53.2,17,2,38.7,3,Placed,HCLTech,Software Developer,6.5,2024-10-14,1,3. 75-89%,2. 50-64,1-2 mocks,0,272
+UG0323,Amit Thakur,Male,26,Delhi,B.Tech,Cloud & DevOps,2024-04-24,Apr-2024,75.1,66.0,13,1,54.2,3,Placed,TCS,Cloud Engineer,6.3,2024-11-20,1,3. 75-89%,3. 65-79,1-2 mocks,0,210
+UG0324,Arjun Chatterjee,Male,24,Chennai,B.Tech,Data Science,2024-07-16,Jul-2024,86.1,,14,2,78.4,11,Placed,Cognizant,Business Analyst,,2025-04-20,1,3. 75-89%,Unknown,1-2 mocks,0,278
+UG0325,Pooja Menon,Female,23,Noida,B.Sc,Data Science,2024-07-24,Jul-2024,68.3,59.0,14,0,54.4,4,Placed,Mu Sigma,Junior Data Scientist,8.4,2025-02-14,1,2. 60-74%,2. 50-64,0 mocks,0,205
+UG0326,Sakshi Jain,Female,23,Delhi,MBA,Data Science,2024-07-16,Jul-2024,57.1,51.7,17,1,41.2,3,Not Placed,,,,,0,1. Below 60%,2. 50-64,1-2 mocks,1,
+UG0327,Anjali Yadav,Female,20,Pune,B.Tech,Full Stack Development,2024-10-11,Oct-2024,96.0,84.2,20,4,98.5,8,Placed,Infosys,Full Stack Developer,8.9,2025-06-29,1,4. 90%+,4. 80+,3-5 mocks,0,261
+UG0328,Ankit Kapoor,Male,25,Bengaluru,B.Sc,Cloud & DevOps,2024-04-28,Apr-2024,64.4,54.7,12,0,,3,Not Placed,,,,,0,2. 60-74%,2. 50-64,0 mocks,1,
+UG0329,Sakshi Pandey,Female,26,Mumbai,B.Tech,Data Science,2024-04-19,Apr-2024,73.8,44.4,16,2,57.7,7,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,0,
+UG0330,Deepak Bose,Male,,Bengaluru,BBA,Data Science,2024-01-22,Jan-2024,69.5,56.7,15,2,53.5,1,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0331,Swati Chatterjee,Female,22,Kolkata,B.Tech,Full Stack Development,2024-10-19,Oct-2024,79.9,61.0,13,4,62.5,4,Placed,Razorpay,Full Stack Developer,9.3,2025-07-28,1,3. 75-89%,2. 50-64,3-5 mocks,0,282
+UG0332,Karan Desai,Male,21,Mumbai,B.Tech,Data Science,2024-07-15,Jul-2024,90.7,83.8,20,4,104.8,8,Placed,KPMG,Junior Data Scientist,9.6,2025-07-09,1,4. 90%+,4. 80+,3-5 mocks,0,359
+UG0333,Simran Chatterjee,Female,21,Kolkata,B.Sc,Digital Marketing,2024-04-28,Apr-2024,80.7,70.3,16,2,73.7,9,Placed,Dentsu,SEO Analyst,6.0,2025-01-23,1,3. 75-89%,3. 65-79,1-2 mocks,0,270
+UG0334,Divya Rao,Female,24,Bengaluru,BCA,Cybersecurity,2024-01-15,Jan-2024,62.9,50.5,12,3,29.2,2,Placed,EY,GRC Analyst,7.6,2024-08-17,1,2. 60-74%,2. 50-64,3-5 mocks,1,215
+UG0335,Amit Chopra,Male,20,Noida,B.Com,Cloud & DevOps,2024-07-28,Jul-2024,61.7,56.2,12,1,,3,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,1,
+UG0336,Divya Rao,Female,26,Noida,BCA,Cloud & DevOps,2024-07-17,Jul-2024,64.6,58.5,15,2,52.6,4,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,1,
+UG0337,Deepak Khan,Male,26,Bengaluru,B.Com,Full Stack Development,2024-07-08,Jul-2024,70.3,73.7,,1,35.7,7,Not Placed,,,,,0,2. 60-74%,3. 65-79,1-2 mocks,0,
+UG0338,Isha Mehta,Female,23,Bengaluru,B.Sc,Cloud & DevOps,2024-01-08,Jan-2024,52.7,45.5,7,1,19.7,0,Not Placed,,,,,0,1. Below 60%,1. Below 50,1-2 mocks,1,
+UG0339,Pranav Gupta,Male,20,Bengaluru,B.Tech,Data Science,2024-10-27,Oct-2024,85.2,64.2,18,2,70.8,8,Placed,Mu Sigma,Junior Data Scientist,6.6,2025-07-08,1,3. 75-89%,2. 50-64,1-2 mocks,0,254
+UG0340,Shreya Iyer,Female,21,Noida,B.Tech,Data Science,2024-07-19,Jul-2024,67.2,48.0,9,1,41.1,3,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,0,
+UG0341,Siddharth Kapoor,Male,27,Mumbai,B.Tech,Digital Marketing,2024-07-16,Jul-2024,92.0,77.2,18,2,108.7,10,Placed,Publicis,SEO Analyst,6.3,2025-05-05,1,4. 90%+,3. 65-79,1-2 mocks,0,293
+UG0342,Meera Saxena,Female,20,Pune,B.Tech,Data Science,2024-07-25,Jul-2024,91.1,86.6,20,,102.1,7,Placed,Deloitte,BI Developer,9.1,2025-02-28,1,4. 90%+,4. 80+,Unknown,0,218
+UG0343,Swati Gupta,Female,23,Delhi,B.Sc,Cloud & DevOps,2024-10-19,Oct-2024,74.5,54.6,16,3,69.5,5,Not Placed,,,,,0,2. 60-74%,2. 50-64,3-5 mocks,0,
+UG0344,Pooja Patel,Female,21,Gurugram,B.Tech,Digital Marketing,2024-10-20,Oct-2024,78.5,66.0,18,2,75.2,6,Not Placed,,,,,0,3. 75-89%,3. 65-79,1-2 mocks,0,
+UG0345,Isha Das,Female,26,Hyderabad,BCA,Cybersecurity,2024-07-22,Jul-2024,59.1,48.5,13,2,46.6,1,Not Placed,,,,,0,1. Below 60%,1. Below 50,1-2 mocks,1,
+UG0346,Pooja Kulkarni,Female,22,Hyderabad,B.Sc,Full Stack Development,2024-04-12,Apr-2024,85.2,67.2,20,4,91.0,4,Placed,Razorpay,Software Developer,10.3,2024-12-25,1,3. 75-89%,3. 65-79,3-5 mocks,0,257
+UG0347,Riya Gupta,Female,25,Lucknow,BCA,Full Stack Development,2024-04-09,Apr-2024,74.3,62.4,14,2,42.7,3,Placed,TCS,Software Developer,8.0,2024-11-24,1,2. 60-74%,2. 50-64,1-2 mocks,0,229
+UG0348,Yash Bose,Male,25,Bengaluru,BCA,Digital Marketing,2024-10-22,Oct-2024,68.9,,15,2,30.3,3,Not Placed,,,,,0,2. 60-74%,Unknown,1-2 mocks,0,
+UG0349,Meera Yadav,Female,29,Noida,B.Tech,Data Science,2024-07-08,Jul-2024,70.7,66.8,13,2,60.9,3,Not Placed,,,,,0,2. 60-74%,3. 65-79,1-2 mocks,0,
+UG0350,Pranav Bose,Male,23,Bengaluru,B.Tech,Full Stack Development,2024-01-23,Jan-2024,76.1,55.9,17,2,50.6,4,Not Placed,,,,,0,3. 75-89%,2. 50-64,1-2 mocks,0,
+UG0351,Priya Nair,Female,25,Hyderabad,BCA,Digital Marketing,2024-01-10,Jan-2024,70.8,66.6,14,3,55.7,1,Placed,Zomato,Performance Marketer,3.9,2024-12-08,1,2. 60-74%,3. 65-79,3-5 mocks,0,333
+UG0352,Yash Das,Male,20,Ahmedabad,BCA,Cybersecurity,2024-10-12,Oct-2024,88.1,65.3,20,5,76.5,6,Placed,Cognizant,GRC Analyst,8.6,2025-09-24,1,3. 75-89%,3. 65-79,3-5 mocks,0,347
+UG0353,Mohit Kulkarni,Male,,Chennai,B.Tech,Digital Marketing,2024-10-21,Oct-2024,66.1,46.0,12,1,38.3,6,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,0,
+UG0354,Aarav Bansal,Male,22,Chennai,B.Tech,Data Science,2024-10-20,Oct-2024,92.5,74.8,20,3,110.9,10,Placed,Accenture,Business Analyst,6.5,2025-10-07,1,4. 90%+,3. 65-79,3-5 mocks,0,352
+UG0355,Mohit Das,Male,23,Mumbai,B.Com,Full Stack Development,2024-04-24,Apr-2024,53.1,48.5,12,0,22.5,2,Not Placed,,,,,0,1. Below 60%,1. Below 50,0 mocks,1,
+UG0356,Kunal Sharma,Male,24,Delhi,BCA,Digital Marketing,2024-10-19,Oct-2024,90.9,88.0,18,5,99.2,8,Placed,Publicis,Performance Marketer,8.0,2025-09-16,1,4. 90%+,4. 80+,3-5 mocks,0,332
+UG0357,Aditi Joshi,Female,20,Delhi,B.Tech,Data Science,2024-10-08,Oct-2024,66.2,48.2,14,2,44.9,2,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,0,
+UG0358,Nisha Bansal,Female,25,Hyderabad,B.Sc,Full Stack Development,2024-04-25,Apr-2024,74.3,60.1,15,2,44.2,8,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0359,Yash Yadav,Male,27,Hyderabad,MBA,Data Science,2024-01-12,Jan-2024,78.1,56.3,16,0,41.9,8,Not Placed,,,,,0,3. 75-89%,2. 50-64,0 mocks,0,
+UG0360,Swati Menon,Female,25,Delhi,B.Tech,Data Science,2024-10-09,Oct-2024,67.9,62.7,13,1,46.5,5,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0361,Ritika Saxena,Female,20,Mumbai,BBA,Full Stack Development,2024-01-26,Jan-2024,81.8,68.9,15,3,81.7,12,Placed,Wipro,Full Stack Developer,7.2,2024-11-20,1,3. 75-89%,3. 65-79,3-5 mocks,0,299
+UG0362,Amit Khan,Male,24,Mumbai,B.Tech,Data Science,2024-07-12,Jul-2024,87.4,76.3,17,3,86.3,6,Placed,Cognizant,Junior Data Scientist,7.5,2025-03-14,1,3. 75-89%,3. 65-79,3-5 mocks,0,245
+UG0363,Amit Mehta,Male,26,Delhi,B.Sc,Digital Marketing,2024-07-19,Jul-2024,85.7,68.0,14,3,83.0,5,Placed,Publicis,Content Strategist,4.0,2025-01-29,1,3. 75-89%,3. 65-79,3-5 mocks,0,194
+UG0364,Yash Khan,Male,20,Bengaluru,B.Sc,Data Science,2024-07-18,Jul-2024,,55.1,17,1,37.3,3,Not Placed,,,,,0,Unknown,2. 50-64,1-2 mocks,0,
+UG0365,Ananya Das,Female,21,Noida,B.Tech,Digital Marketing,2024-01-24,Jan-2024,83.8,72.1,14,3,86.9,5,Placed,WPP,Content Strategist,6.0,2024-12-23,1,3. 75-89%,3. 65-79,3-5 mocks,0,334
+UG0366,Harsh Jain,Male,26,Pune,MBA,Data Science,2024-07-08,Jul-2024,65.4,55.0,13,2,45.1,8,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0367,Nisha Desai,Female,25,Bengaluru,B.Sc,Cloud & DevOps,2024-01-10,Jan-2024,63.2,47.7,14,2,45.2,3,Placed,Accenture,Site Reliability Engineer,8.2,2024-11-18,1,2. 60-74%,1. Below 50,1-2 mocks,1,313
+UG0368,Kavya Chopra,Female,25,Chennai,M.Tech,Data Science,2024-10-15,Oct-2024,,57.8,14,1,31.7,1,Not Placed,,,,,0,Unknown,2. 50-64,1-2 mocks,0,
+UG0369,Pranav Thakur,Male,29,Noida,B.Tech,Full Stack Development,2024-01-17,Jan-2024,76.8,54.7,12,2,44.7,2,Placed,HCLTech,Software Developer,5.8,2024-12-09,1,3. 75-89%,2. 50-64,1-2 mocks,0,327
+UG0370,Pooja Pandey,Female,25,Mumbai,BBA,Full Stack Development,2024-07-24,Jul-2024,83.0,74.3,16,3,84.1,8,Placed,Amazon,Backend Developer,8.6,2025-07-15,1,3. 75-89%,3. 65-79,3-5 mocks,0,356
+UG0371,Swati Sharma,Female,26,Bengaluru,MBA,Data Science,2024-10-19,Oct-2024,,50.4,12,0,8.0,4,Not Placed,,,,,0,Unknown,2. 50-64,0 mocks,0,
+UG0372,Varun Mishra,Male,31,Bengaluru,BCA,Full Stack Development,2024-01-11,Jan-2024,70.0,62.8,14,2,61.9,4,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0373,Mohit Jain,Male,23,Bengaluru,B.Tech,Cloud & DevOps,2024-01-28,Jan-2024,85.9,70.7,20,4,78.2,4,Placed,Accenture,Systems Engineer,7.0,2024-08-07,1,3. 75-89%,3. 65-79,3-5 mocks,0,192
+UG0374,Aarav Gupta,Male,22,Kolkata,B.Com,Cybersecurity,2024-07-17,Jul-2024,87.9,,16,4,78.4,5,Placed,TCS,SOC Analyst,9.4,2025-07-05,1,3. 75-89%,Unknown,3-5 mocks,0,353
+UG0375,Yash Patel,Male,25,Lucknow,BCA,Full Stack Development,2024-01-28,Jan-2024,72.3,58.9,10,2,41.9,7,Placed,TCS,Full Stack Developer,7.1,2024-11-11,1,2. 60-74%,2. 50-64,1-2 mocks,0,288
+UG0376,Pranav Reddy,Male,25,Bengaluru,MBA,Data Science,2024-01-28,Jan-2024,53.8,45.7,12,0,22.2,4,Not Placed,,,,,0,1. Below 60%,1. Below 50,0 mocks,1,
+UG0377,Priya Mehta,Female,23,Kolkata,B.Sc,Digital Marketing,2024-04-09,Apr-2024,79.3,73.8,15,2,69.6,6,Not Placed,,,,,0,3. 75-89%,3. 65-79,1-2 mocks,0,
+UG0378,Varun Kapoor,Male,21,Bengaluru,B.Tech,Digital Marketing,2024-10-17,Oct-2024,59.3,41.7,8,0,8.0,5,Not Placed,,,,,0,1. Below 60%,1. Below 50,0 mocks,1,
+UG0379,Rahul Chatterjee,Male,30,Pune,B.Tech,Data Science,2024-07-16,Jul-2024,86.2,83.1,17,3,79.0,11,Placed,Accenture,BI Developer,9.2,2025-02-26,1,3. 75-89%,4. 80+,3-5 mocks,0,225
+UG0380,Meera Kapoor,Female,25,Kolkata,B.Com,Cloud & DevOps,2024-04-18,Apr-2024,79.8,56.7,18,2,54.8,5,Placed,Wipro,DevOps Engineer,7.9,2024-11-01,1,3. 75-89%,2. 50-64,1-2 mocks,0,197
+UG0381,Varun Mehta,Male,22,Delhi,M.Tech,Full Stack Development,2024-10-13,Oct-2024,,85.1,17,3,83.0,8,Placed,TCS,Software Developer,8.9,2025-10-06,1,Unknown,4. 80+,3-5 mocks,0,358
+UG0382,Tanvi Mehta,Female,26,Bengaluru,B.Tech,Digital Marketing,2024-04-19,Apr-2024,54.4,36.9,16,0,40.6,1,Not Placed,,,,,0,1. Below 60%,1. Below 50,0 mocks,1,
+UG0383,Sneha Khan,Female,24,Pune,B.Com,Full Stack Development,2024-04-18,Apr-2024,84.0,77.1,15,1,72.4,6,Not Placed,,,,,0,3. 75-89%,3. 65-79,1-2 mocks,0,
+UG0384,Aarav Desai,Male,23,Lucknow,MBA,Full Stack Development,2024-04-11,Apr-2024,74.5,61.8,15,0,55.6,2,Placed,Cognizant,Software Developer,5.3,2025-04-14,1,2. 60-74%,2. 50-64,0 mocks,0,368
+UG0385,Sanjay Verma,Male,25,Mumbai,B.Tech,Data Science,2024-04-14,Apr-2024,68.9,61.0,11,2,47.5,1,Placed,EY,Junior Data Scientist,7.9,2024-12-18,1,2. 60-74%,2. 50-64,1-2 mocks,0,248
+UG0386,Aditi Iyer,Female,21,Mumbai,B.Tech,Cloud & DevOps,2024-04-11,Apr-2024,58.4,47.1,12,3,31.8,0,Not Placed,,,,,0,1. Below 60%,1. Below 50,3-5 mocks,1,
+UG0387,Sneha Rao,Female,25,Bengaluru,B.Com,Data Science,2024-07-25,Jul-2024,88.0,68.0,17,4,85.0,8,Placed,Genpact,Business Analyst,9.6,2025-07-16,1,3. 75-89%,3. 65-79,3-5 mocks,0,356
+UG0388,Priya Rao,Female,29,Pune,BCA,Cloud & DevOps,2024-01-22,Jan-2024,78.9,65.2,13,2,98.3,3,Placed,TCS,DevOps Engineer,8.4,2024-08-18,1,3. 75-89%,3. 65-79,1-2 mocks,0,209
+UG0389,Aarav Iyer,Male,25,Pune,B.Tech,Cloud & DevOps,2024-07-16,Jul-2024,98.2,87.4,20,4,103.2,12,Placed,TCS,Systems Engineer,8.3,2025-05-10,1,4. 90%+,4. 80+,3-5 mocks,0,298
+UG0390,Riya Chopra,Female,23,Gurugram,BBA,Digital Marketing,2024-01-16,Jan-2024,84.3,83.0,16,2,91.0,5,Placed,Ogilvy,SEO Analyst,4.4,2024-10-27,1,3. 75-89%,4. 80+,1-2 mocks,0,285
+UG0391,Ananya Pandey,Female,23,Kolkata,B.Sc,Data Science,2024-04-09,Apr-2024,70.0,53.1,13,0,65.3,7,Not Placed,,,,,0,2. 60-74%,2. 50-64,0 mocks,0,
+UG0392,Rohan Iyer,Male,23,Ahmedabad,MBA,Data Science,2024-01-14,Jan-2024,68.2,55.3,16,0,42.4,2,Not Placed,,,,,0,2. 60-74%,2. 50-64,0 mocks,0,
+UG0393,Pooja Khan,Female,23,Gurugram,BBA,Full Stack Development,2024-07-27,Jul-2024,59.9,50.5,16,1,48.3,0,Not Placed,,,,,0,1. Below 60%,2. 50-64,1-2 mocks,1,
+UG0394,Neha Mishra,Female,23,Mumbai,BBA,Digital Marketing,2024-07-08,Jul-2024,93.0,79.3,20,3,,10,Placed,Swiggy,Performance Marketer,5.9,2025-03-08,1,4. 90%+,3. 65-79,3-5 mocks,0,243
+UG0395,Rahul Chatterjee,Male,26,Pune,B.Sc,Cybersecurity,2024-04-11,Apr-2024,60.0,45.0,10,2,45.9,6,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,1,
+UG0396,Siddharth Rao,Male,20,Mumbai,B.Tech,Full Stack Development,2024-01-25,Jan-2024,92.6,71.5,19,4,93.1,6,Placed,Flipkart,Full Stack Developer,10.4,2025-02-02,1,4. 90%+,3. 65-79,3-5 mocks,0,374
+UG0397,Aditi Reddy,Female,26,Delhi,B.Sc,Cloud & DevOps,2024-01-18,Jan-2024,71.4,,11,,52.3,5,Not Placed,,,,,0,2. 60-74%,Unknown,Unknown,0,
+UG0398,Ankit Pandey,Male,23,Jaipur,B.Tech,Data Science,2024-10-07,Oct-2024,78.4,54.0,17,3,69.5,4,Placed,Mu Sigma,Business Analyst,7.9,2025-09-14,1,3. 75-89%,2. 50-64,3-5 mocks,0,342
+UG0399,Arjun Rao,Male,25,Chennai,BCA,Full Stack Development,2024-01-18,Jan-2024,76.3,68.1,12,1,38.4,4,Not Placed,,,,,0,3. 75-89%,3. 65-79,1-2 mocks,0,
+UG0400,Karan Joshi,Male,21,Lucknow,B.Tech,Data Science,2024-07-23,Jul-2024,85.1,72.0,15,2,57.0,6,Placed,EY,Junior Data Scientist,8.3,2025-02-27,1,3. 75-89%,3. 65-79,1-2 mocks,0,219
+UG0401,Arjun Mishra,Male,27,Delhi,B.Sc,Digital Marketing,2024-04-15,Apr-2024,70.7,62.7,14,1,61.6,4,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0402,Ananya Thakur,Female,27,Hyderabad,B.Tech,Data Science,2024-01-16,Jan-2024,67.6,,14,2,41.5,1,Not Placed,,,,,0,2. 60-74%,Unknown,1-2 mocks,0,
+UG0403,Shreya Mishra,Female,26,Hyderabad,B.Tech,Data Science,2024-07-21,Jul-2024,80.2,60.0,16,3,73.8,5,Placed,KPMG,Junior Data Scientist,6.5,2025-03-08,1,3. 75-89%,2. 50-64,3-5 mocks,0,230
+UG0404,Varun Das,Male,20,Bengaluru,B.Tech,Cloud & DevOps,2024-04-20,Apr-2024,,61.4,18,0,58.5,6,Placed,Amazon,Systems Engineer,9.5,2025-03-27,1,Unknown,2. 50-64,0 mocks,0,341
+UG0405,Riya Gupta,Female,26,Mumbai,BCA,Full Stack Development,2024-01-26,Jan-2024,59.9,66.0,13,1,45.9,3,Not Placed,,,,,0,1. Below 60%,3. 65-79,1-2 mocks,0,
+UG0406,Komal Kulkarni,Female,,Hyderabad,B.Com,Data Science,2024-10-12,Oct-2024,81.9,65.4,18,2,63.0,5,Placed,Deloitte,Business Analyst,7.2,2025-09-20,1,3. 75-89%,3. 65-79,1-2 mocks,0,343
+UG0407,Amit Singh,Male,20,Bengaluru,B.Tech,Data Science,2024-01-13,Jan-2024,76.6,67.5,13,,67.7,3,Placed,Fractal Analytics,Junior Data Scientist,13.1,2024-10-02,1,3. 75-89%,3. 65-79,Unknown,0,263
+UG0408,Shreya Bansal,Female,24,Jaipur,BBA,Full Stack Development,2024-04-11,Apr-2024,79.8,65.5,19,2,68.9,5,Placed,Cognizant,Backend Developer,6.7,2025-03-05,1,3. 75-89%,3. 65-79,1-2 mocks,0,328
+UG0409,Ankit Menon,Male,25,Bengaluru,BBA,Full Stack Development,2024-04-21,Apr-2024,73.6,58.3,13,2,55.3,7,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0410,Neha Menon,Female,25,Mumbai,B.Tech,Data Science,2024-04-19,Apr-2024,64.8,57.0,16,2,23.9,1,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,1,
+UG0411,Komal Menon,Female,24,Kolkata,BCA,Digital Marketing,2024-10-14,Oct-2024,91.2,80.0,20,3,92.9,10,Placed,WPP,SEO Analyst,7.1,2025-06-28,1,4. 90%+,4. 80+,3-5 mocks,0,257
+UG0412,Priya Malhotra,Female,25,Bengaluru,B.Sc,Data Science,2024-01-22,Jan-2024,83.7,75.9,18,4,101.9,8,Placed,EY,Junior Data Scientist,8.9,2025-01-29,1,3. 75-89%,3. 65-79,3-5 mocks,0,373
+UG0413,Sanjay Bose,Male,28,Ahmedabad,B.Tech,Digital Marketing,2024-10-14,Oct-2024,85.4,81.2,19,3,87.4,7,Placed,Cognizant,Performance Marketer,5.2,2025-09-14,1,3. 75-89%,4. 80+,3-5 mocks,0,335
+UG0414,Aditi Gupta,Female,27,Kolkata,B.Sc,Full Stack Development,2024-07-12,Jul-2024,68.3,59.0,7,2,44.3,3,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0415,Deepak Agarwal,Male,20,Bengaluru,B.Tech,Data Science,2024-10-18,Oct-2024,70.7,66.2,14,2,48.5,4,Placed,KPMG,Junior Data Scientist,6.4,2025-07-18,1,2. 60-74%,3. 65-79,1-2 mocks,0,273
+UG0416,Harsh Sharma,Male,23,Chennai,BBA,Data Science,2024-10-16,Oct-2024,91.7,74.1,20,2,77.8,7,Placed,Fractal Analytics,Data Analyst,10.9,2025-09-07,1,4. 90%+,3. 65-79,1-2 mocks,0,326
+UG0417,Yash Chopra,Male,24,Pune,MBA,Data Science,2024-10-15,Oct-2024,78.1,67.5,17,2,46.4,3,Placed,Cognizant,BI Developer,5.6,2025-06-05,1,3. 75-89%,3. 65-79,1-2 mocks,0,233
+UG0418,Simran Singh,Female,,Kolkata,BBA,Data Science,2024-07-17,Jul-2024,69.5,57.7,11,1,33.4,5,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0419,Yash Malhotra,Male,24,Gurugram,BCA,Full Stack Development,2024-04-27,Apr-2024,96.9,,19,4,96.1,9,Placed,Amazon,Backend Developer,12.9,2025-03-10,1,4. 90%+,Unknown,3-5 mocks,0,317
+UG0420,Sakshi Kulkarni,Female,27,Chennai,BCA,Cybersecurity,2024-04-12,Apr-2024,69.7,63.0,9,3,65.4,9,Not Placed,,,,,0,2. 60-74%,2. 50-64,3-5 mocks,0,
+UG0421,Pooja Bose,Female,21,Pune,M.Tech,Cloud & DevOps,2024-07-13,Jul-2024,94.7,79.0,20,4,87.5,9,Placed,Wipro,Site Reliability Engineer,9.4,2025-07-02,1,4. 90%+,3. 65-79,3-5 mocks,0,354
+UG0422,Karan Desai,Male,25,Delhi,B.Tech,Full Stack Development,2024-04-19,Apr-2024,61.8,47.6,,1,31.1,0,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,1,
+UG0423,Deepak Agarwal,Male,22,Chennai,B.Tech,Full Stack Development,2024-07-08,Jul-2024,,66.0,19,3,68.2,8,Placed,TCS,Backend Developer,6.2,2025-04-15,1,Unknown,3. 65-79,3-5 mocks,0,281
+UG0424,Siddharth Pandey,Male,22,Jaipur,BCA,Full Stack Development,2024-01-11,Jan-2024,94.5,91.5,20,5,112.0,8,Placed,Infosys,Backend Developer,8.1,2025-01-02,1,4. 90%+,4. 80+,3-5 mocks,0,357
+UG0425,Swati Rao,Female,28,Pune,B.Tech,Cloud & DevOps,2024-10-18,Oct-2024,75.3,62.1,14,4,54.5,9,Placed,Infosys,Site Reliability Engineer,8.3,2025-10-06,1,3. 75-89%,2. 50-64,3-5 mocks,0,353
+UG0426,Simran Chatterjee,Female,23,Chennai,B.Tech,Data Science,2024-01-18,Jan-2024,77.6,51.1,17,2,49.0,7,Not Placed,,,,,0,3. 75-89%,2. 50-64,1-2 mocks,0,
+UG0427,Yash Chopra,Male,25,Hyderabad,B.Tech,Data Science,2024-10-20,Oct-2024,64.0,40.0,12,1,28.2,2,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,1,
+UG0428,Komal Mehta,Female,20,Kolkata,BCA,Full Stack Development,2024-01-10,Jan-2024,82.4,64.0,17,4,70.3,8,Not Placed,,,,,0,3. 75-89%,2. 50-64,3-5 mocks,0,
+UG0429,Harsh Bansal,Male,,Lucknow,B.Tech,Data Science,2024-01-25,Jan-2024,78.5,58.0,13,,,2,Not Placed,,,,,0,3. 75-89%,2. 50-64,Unknown,0,
+UG0430,Isha Chopra,Female,26,Bengaluru,B.Tech,Full Stack Development,2024-10-17,Oct-2024,70.7,55.0,15,1,56.8,5,Placed,Flipkart,Frontend Developer,7.4,2025-09-10,1,2. 60-74%,2. 50-64,1-2 mocks,0,328
+UG0431,Sneha Mehta,Female,24,Mumbai,B.Tech,Cloud & DevOps,2024-10-10,Oct-2024,63.4,51.2,9,2,35.9,4,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,1,
+UG0432,Sakshi Iyer,Female,25,Hyderabad,B.Tech,Cybersecurity,2024-07-14,Jul-2024,93.0,80.9,15,,103.9,10,Placed,Wipro,Network Security Engineer,8.4,2025-01-30,1,4. 90%+,4. 80+,Unknown,0,200
+UG0433,Sakshi Mishra,Female,20,Hyderabad,BBA,Data Science,2024-10-11,Oct-2024,88.6,75.3,17,2,96.4,9,Not Placed,,,,,0,3. 75-89%,3. 65-79,1-2 mocks,0,
+UG0434,Ritika Jain,Female,27,Pune,B.Tech,Full Stack Development,2024-04-17,Apr-2024,74.9,65.3,15,3,42.9,5,Not Placed,,,,,0,2. 60-74%,3. 65-79,3-5 mocks,0,
+UG0435,Varun Kapoor,Male,23,Bengaluru,BCA,Full Stack Development,2024-10-16,Oct-2024,63.7,51.3,13,2,43.4,8,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,1,
+UG0436,Aarav Khan,Male,23,Delhi,B.Com,Full Stack Development,2024-04-17,Apr-2024,90.4,63.6,17,2,93.0,7,Placed,Razorpay,Backend Developer,9.4,2025-03-27,1,4. 90%+,2. 50-64,1-2 mocks,0,344
+UG0437,Harsh Reddy,Male,23,Pune,B.Tech,Full Stack Development,2024-07-17,Jul-2024,67.9,57.0,17,3,48.1,1,Placed,Wipro,Software Developer,5.7,2025-04-11,1,2. 60-74%,2. 50-64,3-5 mocks,0,268
+UG0438,Kunal Nair,Male,22,Pune,BBA,Data Science,2024-04-27,Apr-2024,73.5,53.4,15,0,41.2,0,Not Placed,,,,,0,2. 60-74%,2. 50-64,0 mocks,0,
+UG0439,Aditi Menon,Female,26,Chennai,B.Com,Cloud & DevOps,2024-01-28,Jan-2024,57.5,53.5,12,0,8.0,5,Not Placed,,,,,0,1. Below 60%,2. 50-64,0 mocks,1,
+UG0440,Divya Kapoor,Female,25,Kolkata,BCA,Cybersecurity,2024-07-18,Jul-2024,71.9,66.0,15,3,61.7,4,Not Placed,,,,,0,2. 60-74%,3. 65-79,3-5 mocks,0,
+UG0441,Divya Saxena,Female,,Chennai,B.Tech,Digital Marketing,2024-07-28,Jul-2024,60.1,38.8,14,1,36.1,3,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,1,
+UG0442,Ankit Kulkarni,Male,,Gurugram,B.Tech,Digital Marketing,2024-01-25,Jan-2024,68.4,,15,2,38.9,3,Not Placed,,,,,0,2. 60-74%,Unknown,1-2 mocks,0,
+UG0443,Divya Yadav,Female,25,Pune,M.Tech,Full Stack Development,2024-10-24,Oct-2024,81.6,61.8,17,4,69.0,5,Placed,Tech Mahindra,Frontend Developer,8.5,2025-05-13,1,3. 75-89%,2. 50-64,3-5 mocks,0,201
+UG0444,Aarav Ansari,Male,23,Hyderabad,B.Com,Full Stack Development,2024-07-12,Jul-2024,66.0,68.0,15,0,35.5,3,Not Placed,,,,,0,2. 60-74%,3. 65-79,0 mocks,0,
+UG0445,Rahul Gupta,Male,30,Pune,MBA,Data Science,2024-01-17,Jan-2024,78.9,73.0,,3,64.0,7,Placed,Deloitte,Data Analyst,8.6,2024-10-31,1,3. 75-89%,3. 65-79,3-5 mocks,0,288
+UG0446,Isha Desai,Female,20,Bengaluru,MBA,Digital Marketing,2024-07-15,Jul-2024,67.1,57.1,10,2,40.7,4,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0447,Tanvi Khan,Female,27,Mumbai,B.Tech,Data Science,2024-01-10,Jan-2024,81.3,64.7,16,4,48.1,6,Placed,KPMG,Business Analyst,8.2,2024-10-09,1,3. 75-89%,2. 50-64,3-5 mocks,0,273
+UG0448,Swati Rao,Female,28,Hyderabad,B.Com,Cloud & DevOps,2024-01-09,Jan-2024,90.4,92.4,18,3,106.2,9,Placed,HCLTech,Cloud Engineer,9.1,2024-08-04,1,4. 90%+,4. 80+,3-5 mocks,0,208
+UG0449,Amit Kulkarni,Male,22,Noida,B.Sc,Full Stack Development,2024-07-21,Jul-2024,70.2,66.4,15,2,65.8,4,Placed,Infosys,Full Stack Developer,6.8,2025-07-30,1,2. 60-74%,3. 65-79,1-2 mocks,0,374
+UG0450,Simran Agarwal,Female,,Chennai,B.Com,Full Stack Development,2024-01-16,Jan-2024,76.3,74.2,15,2,67.4,3,Placed,HCLTech,Full Stack Developer,9.0,2025-01-29,1,3. 75-89%,3. 65-79,1-2 mocks,0,379
+UG0451,Kunal Chatterjee,Male,27,Bengaluru,B.Tech,Full Stack Development,2024-01-25,Jan-2024,66.1,48.5,14,0,25.6,0,Not Placed,,,,,0,2. 60-74%,1. Below 50,0 mocks,0,
+UG0452,Ananya Gupta,Female,27,Pune,B.Tech,Cybersecurity,2024-07-22,Jul-2024,87.7,78.0,15,5,94.8,14,Placed,EY,SOC Analyst,7.2,2025-07-28,1,3. 75-89%,3. 65-79,3-5 mocks,0,371
+UG0453,Shreya Iyer,Female,24,Mumbai,B.Com,Data Science,2024-01-09,Jan-2024,73.5,62.4,15,2,50.3,7,Placed,TCS,Business Analyst,8.2,2024-10-24,1,2. 60-74%,2. 50-64,1-2 mocks,0,289
+UG0454,Varun Kulkarni,Male,23,Kolkata,B.Com,Data Science,2024-10-24,Oct-2024,90.4,80.0,15,3,70.2,10,Placed,Genpact,BI Developer,10.4,2025-09-21,1,4. 90%+,4. 80+,3-5 mocks,0,332
+UG0455,Amit Joshi,Male,23,Gurugram,BCA,Data Science,2024-10-17,Oct-2024,74.2,60.0,16,2,51.0,3,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0456,Mohit Malhotra,Male,25,Pune,B.Tech,Digital Marketing,2024-01-19,Jan-2024,76.6,67.6,12,2,69.3,6,Placed,Cognizant,SEO Analyst,3.9,2025-01-10,1,3. 75-89%,3. 65-79,1-2 mocks,0,357
+UG0457,Simran Yadav,Female,28,Pune,B.Tech,Cybersecurity,2024-04-28,Apr-2024,77.3,77.2,16,2,75.9,5,Placed,TCS,Network Security Engineer,9.2,2025-05-14,1,3. 75-89%,3. 65-79,1-2 mocks,0,381
+UG0458,Deepak Malhotra,Male,24,Delhi,M.Tech,Data Science,2024-01-21,Jan-2024,74.9,68.0,12,1,51.0,2,Not Placed,,,,,0,2. 60-74%,3. 65-79,1-2 mocks,0,
+UG0459,Tanvi Desai,Female,22,Hyderabad,B.Sc,Cybersecurity,2024-07-08,Jul-2024,81.9,70.5,16,3,83.9,6,Placed,TCS,Security Analyst,8.9,2025-07-02,1,3. 75-89%,3. 65-79,3-5 mocks,0,359
+UG0460,Swati Kapoor,Female,26,Noida,B.Sc,Data Science,2024-01-11,Jan-2024,70.0,53.1,16,1,29.6,6,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0461,Manish Kulkarni,Male,26,Kolkata,BCA,Digital Marketing,2024-10-15,Oct-2024,84.2,73.7,17,2,82.2,8,Not Placed,,,,,0,3. 75-89%,3. 65-79,1-2 mocks,0,
+UG0462,Pranav Mehta,Male,26,Hyderabad,B.Sc,Data Science,2024-01-08,Jan-2024,,61.6,11,2,52.2,2,Not Placed,,,,,0,Unknown,2. 50-64,1-2 mocks,0,
+UG0463,Shreya Mehta,Female,26,Delhi,BCA,Full Stack Development,2024-07-11,Jul-2024,81.4,63.7,15,3,92.5,5,Placed,Infosys,Frontend Developer,8.1,2025-04-26,1,3. 75-89%,2. 50-64,3-5 mocks,0,289
+UG0464,Amit Singh,Male,23,Bengaluru,B.Sc,Digital Marketing,2024-01-24,Jan-2024,67.6,69.2,11,1,46.9,6,Not Placed,,,,,0,2. 60-74%,3. 65-79,1-2 mocks,0,
+UG0465,Rahul Kapoor,Male,22,Bengaluru,BBA,Full Stack Development,2024-01-10,Jan-2024,72.6,66.1,11,2,64.2,4,Placed,Razorpay,Software Developer,10.7,2025-01-22,1,2. 60-74%,3. 65-79,1-2 mocks,0,378
+UG0466,Neha Desai,Female,22,Mumbai,MBA,Data Science,2024-04-11,Apr-2024,68.1,54.0,14,3,66.8,3,Not Placed,,,,,0,2. 60-74%,2. 50-64,3-5 mocks,0,
+UG0467,Swati Rao,Female,20,Delhi,MBA,Cloud & DevOps,2024-07-18,Jul-2024,76.0,,16,4,66.9,6,Not Placed,,,,,0,3. 75-89%,Unknown,3-5 mocks,0,
+UG0468,Kavya Nair,Female,25,Jaipur,BCA,Cybersecurity,2024-10-08,Oct-2024,65.4,60.8,14,1,60.2,6,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0469,Rahul Desai,Male,24,Hyderabad,B.Sc,Full Stack Development,2024-01-13,Jan-2024,73.2,56.0,16,1,39.3,5,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0470,Kunal Mehta,Male,23,Mumbai,B.Com,Digital Marketing,2024-01-27,Jan-2024,71.3,54.9,14,1,74.2,4,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0471,Mohit Rao,Male,20,Bengaluru,BBA,Cloud & DevOps,2024-04-21,Apr-2024,,63.4,15,3,51.1,4,Placed,Wipro,Systems Engineer,9.3,2025-03-04,1,Unknown,2. 50-64,3-5 mocks,0,317
+UG0472,Deepak Pandey,Male,21,Delhi,BCA,Data Science,2024-04-28,Apr-2024,,47.3,13,1,51.9,2,Not Placed,,,,,0,Unknown,1. Below 50,1-2 mocks,0,
+UG0473,Nikhil Singh,Male,27,Gurugram,B.Com,Cloud & DevOps,2024-10-14,Oct-2024,74.8,66.1,14,2,52.7,2,Not Placed,,,,,0,2. 60-74%,3. 65-79,1-2 mocks,0,
+UG0474,Rahul Joshi,Male,22,Delhi,B.Com,Data Science,2024-10-19,Oct-2024,69.9,54.5,11,3,38.0,3,Not Placed,,,,,0,2. 60-74%,2. 50-64,3-5 mocks,0,
+UG0475,Amit Malhotra,Male,25,Kolkata,BCA,Cloud & DevOps,2024-10-12,Oct-2024,100.0,,,4,92.7,11,Placed,Wipro,Cloud Engineer,9.3,2025-07-26,1,4. 90%+,Unknown,3-5 mocks,0,287
+UG0476,Karan Joshi,Male,20,Gurugram,B.Com,Data Science,2024-01-15,Jan-2024,92.9,74.0,19,4,94.6,4,Placed,Genpact,BI Developer,6.6,2025-01-01,1,4. 90%+,3. 65-79,3-5 mocks,0,352
+UG0477,Aarav Kulkarni,Male,28,Bengaluru,B.Tech,Data Science,2024-04-11,Apr-2024,74.5,70.6,15,3,62.7,6,Not Placed,,,,,0,2. 60-74%,3. 65-79,3-5 mocks,0,
+UG0478,Swati Patel,Female,24,Pune,B.Sc,Full Stack Development,2024-07-25,Jul-2024,87.7,69.1,20,3,71.3,9,Placed,Wipro,Backend Developer,7.7,2025-07-06,1,3. 75-89%,3. 65-79,3-5 mocks,0,346
+UG0479,Divya Verma,Female,25,Jaipur,BCA,Full Stack Development,2024-04-11,Apr-2024,58.9,42.5,9,,32.9,0,Not Placed,,,,,0,1. Below 60%,1. Below 50,Unknown,1,
+UG0480,Vivaan Yadav,Male,30,Delhi,B.Tech,Cloud & DevOps,2024-07-12,Jul-2024,49.7,39.1,10,0,8.0,0,Not Placed,,,,,0,1. Below 60%,1. Below 50,0 mocks,1,
+UG0481,Nikhil Kulkarni,Male,28,Bengaluru,BBA,Cybersecurity,2024-01-17,Jan-2024,76.6,47.9,12,3,55.4,8,Not Placed,,,,,0,3. 75-89%,1. Below 50,3-5 mocks,0,
+UG0482,Rohan Agarwal,Male,23,Jaipur,BCA,Data Science,2024-04-17,Apr-2024,60.5,51.9,11,0,40.8,4,Not Placed,,,,,0,2. 60-74%,2. 50-64,0 mocks,1,
+UG0483,Simran Singh,Female,22,Ahmedabad,B.Tech,Data Science,2024-10-13,Oct-2024,81.9,50.0,16,2,,1,Placed,TCS,Data Analyst,5.7,2025-08-21,1,3. 75-89%,2. 50-64,1-2 mocks,0,312
+UG0484,Aarav Mishra,Male,23,Hyderabad,BBA,Full Stack Development,2024-01-15,Jan-2024,86.5,64.6,19,1,42.1,7,Placed,Capgemini,Software Developer,6.9,2024-07-26,1,3. 75-89%,2. 50-64,1-2 mocks,0,193
+UG0485,Nikhil Khan,Male,25,Pune,B.Com,Full Stack Development,2024-10-13,Oct-2024,86.3,66.1,16,,,5,Not Placed,,,,,0,3. 75-89%,3. 65-79,Unknown,0,
+UG0486,Kunal Chatterjee,Male,24,Mumbai,B.Com,Full Stack Development,2024-04-27,Apr-2024,66.8,59.1,13,1,36.2,4,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0487,Harsh Reddy,Male,23,Gurugram,B.Sc,Cloud & DevOps,2024-01-20,Jan-2024,84.8,60.5,16,0,64.7,4,Not Placed,,,,,0,3. 75-89%,2. 50-64,0 mocks,0,
+UG0488,Vivaan Mehta,Male,,Hyderabad,BBA,Cloud & DevOps,2024-01-27,Jan-2024,71.4,53.3,11,2,59.2,5,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0489,Kunal Singh,Male,24,Bengaluru,B.Sc,Data Science,2024-01-28,Jan-2024,74.2,67.6,14,2,50.8,5,Not Placed,,,,,0,2. 60-74%,3. 65-79,1-2 mocks,0,
+UG0490,Aditya Das,Male,30,Chennai,BCA,Full Stack Development,2024-04-21,Apr-2024,75.8,54.8,14,2,51.5,4,Placed,HCLTech,Backend Developer,5.9,2025-04-08,1,3. 75-89%,2. 50-64,1-2 mocks,0,352
+UG0491,Simran Gupta,Female,24,Jaipur,B.Tech,Digital Marketing,2024-01-25,Jan-2024,90.9,69.2,18,4,74.0,6,Placed,Cognizant,Content Strategist,6.2,2024-11-30,1,4. 90%+,3. 65-79,3-5 mocks,0,310
+UG0492,Komal Agarwal,Female,29,Gurugram,BCA,Full Stack Development,2024-07-10,Jul-2024,74.1,65.0,16,,55.1,4,Not Placed,,,,,0,2. 60-74%,3. 65-79,Unknown,0,
+UG0493,Priya Patel,Female,25,Mumbai,B.Com,Data Science,2024-10-26,Oct-2024,93.8,70.6,18,3,97.0,6,Placed,Accenture,BI Developer,7.9,2025-05-20,1,4. 90%+,3. 65-79,3-5 mocks,0,206
+UG0494,Rohan Menon,Male,27,Bengaluru,BCA,Full Stack Development,2024-04-18,Apr-2024,58.6,48.1,11,1,54.9,5,Placed,Capgemini,Frontend Developer,7.4,2025-02-10,1,1. Below 60%,1. Below 50,1-2 mocks,1,298
+UG0495,Komal Joshi,Female,22,Jaipur,B.Sc,Full Stack Development,2024-01-22,Jan-2024,82.7,67.7,13,4,66.7,7,Placed,Infosys,Backend Developer,7.7,2024-12-12,1,3. 75-89%,3. 65-79,3-5 mocks,0,325
+UG0496,Aditya Iyer,Male,22,Jaipur,BBA,Data Science,2024-04-13,Apr-2024,72.4,67.2,16,1,73.3,2,Not Placed,,,,,0,2. 60-74%,3. 65-79,1-2 mocks,0,
+UG0497,Arjun Yadav,Male,25,Hyderabad,B.Com,Cloud & DevOps,2024-10-09,Oct-2024,76.4,67.2,14,1,,6,Not Placed,,,,,0,3. 75-89%,3. 65-79,1-2 mocks,0,
+UG0498,Tanvi Pandey,Female,27,Chennai,B.Tech,Full Stack Development,2024-07-26,Jul-2024,86.3,76.6,,2,68.4,6,Placed,Wipro,Full Stack Developer,4.9,2025-02-18,1,3. 75-89%,3. 65-79,1-2 mocks,0,207
+UG0499,Ankit Menon,Male,24,Hyderabad,M.Tech,Digital Marketing,2024-01-17,Jan-2024,75.3,58.8,18,1,42.9,5,Not Placed,,,,,0,3. 75-89%,2. 50-64,1-2 mocks,0,
+UG0500,Ankit Iyer,Male,21,Delhi,B.Com,Full Stack Development,2024-07-10,Jul-2024,51.0,,10,0,8.0,2,Not Placed,,,,,0,1. Below 60%,Unknown,0 mocks,0,
+UG0501,Anjali Das,Female,20,Bengaluru,M.Tech,Cloud & DevOps,2024-04-21,Apr-2024,39.4,31.7,6,0,8.0,0,Not Placed,,,,,0,1. Below 60%,1. Below 50,0 mocks,1,
+UG0502,Sakshi Thakur,Female,20,Bengaluru,M.Tech,Data Science,2024-04-09,Apr-2024,91.1,85.8,18,4,78.1,10,Placed,Fractal Analytics,Business Analyst,13.1,2025-04-22,1,4. 90%+,4. 80+,3-5 mocks,0,378
+UG0503,Sakshi Joshi,Female,20,Mumbai,MBA,Data Science,2024-01-17,Jan-2024,90.8,,19,4,96.6,7,Placed,TCS,Junior Data Scientist,,2024-09-25,1,4. 90%+,Unknown,3-5 mocks,0,252
+UG0504,Mohit Bose,Male,24,Noida,B.Com,Full Stack Development,2024-10-21,Oct-2024,99.9,86.5,19,5,91.0,10,Placed,Capgemini,Frontend Developer,9.8,2025-07-04,1,4. 90%+,4. 80+,3-5 mocks,0,256
+UG0505,Nikhil Mishra,Male,27,Bengaluru,BCA,Full Stack Development,2024-01-23,Jan-2024,84.3,55.7,16,2,50.6,5,Placed,Wipro,Full Stack Developer,6.7,2025-01-06,1,3. 75-89%,2. 50-64,1-2 mocks,0,349
+UG0506,Ritika Verma,Female,24,Mumbai,B.Tech,Data Science,2024-01-17,Jan-2024,56.3,45.6,12,1,36.5,4,Not Placed,,,,,0,1. Below 60%,1. Below 50,1-2 mocks,1,
+UG0507,Ankit Desai,Male,20,Pune,BCA,Cloud & DevOps,2024-01-15,Jan-2024,70.3,70.0,15,1,44.7,5,Not Placed,,,,,0,2. 60-74%,3. 65-79,1-2 mocks,0,
+UG0508,Neha Rao,Female,24,Mumbai,B.Com,Data Science,2024-07-25,Jul-2024,73.1,54.6,14,3,60.3,8,Placed,Genpact,Junior Data Scientist,6.9,2025-02-22,1,2. 60-74%,2. 50-64,3-5 mocks,0,212
+UG0509,Rahul Agarwal,Male,,Bengaluru,B.Sc,Data Science,2024-04-11,Apr-2024,66.6,45.0,10,1,49.7,5,Placed,Infosys,BI Developer,6.6,2024-11-22,1,2. 60-74%,1. Below 50,1-2 mocks,0,225
+UG0510,Rahul Mehta,Male,29,Pune,BBA,Full Stack Development,2024-01-09,Jan-2024,92.5,86.8,19,4,94.1,7,Placed,Infosys,Frontend Developer,10.1,2024-08-12,1,4. 90%+,4. 80+,3-5 mocks,0,216
+UG0511,Aditya Reddy,Male,20,Delhi,B.Tech,Cloud & DevOps,2024-04-11,Apr-2024,97.5,85.0,18,3,106.0,8,Placed,Wipro,Systems Engineer,10.9,2025-02-18,1,4. 90%+,4. 80+,3-5 mocks,0,313
+UG0512,Isha Reddy,Female,23,Pune,B.Sc,Cloud & DevOps,2024-07-24,Jul-2024,84.9,61.2,17,3,71.6,6,Placed,Tech Mahindra,DevOps Engineer,8.5,2025-05-17,1,3. 75-89%,2. 50-64,3-5 mocks,0,297
+UG0513,Sanjay Gupta,Male,28,Ahmedabad,B.Sc,Digital Marketing,2024-04-17,Apr-2024,71.5,72.0,15,2,42.9,3,Placed,Ogilvy,Performance Marketer,7.6,2025-02-11,1,2. 60-74%,3. 65-79,1-2 mocks,0,300
+UG0514,Karan Sharma,Male,25,Bengaluru,B.Sc,Full Stack Development,2024-10-07,Oct-2024,58.9,51.5,8,1,38.0,1,Not Placed,,,,,0,1. Below 60%,2. 50-64,1-2 mocks,1,
+UG0515,Yash Chatterjee,Male,25,Ahmedabad,B.Tech,Digital Marketing,2024-04-11,Apr-2024,87.4,77.7,18,3,92.5,4,Placed,Genpact,SEO Analyst,7.3,2025-04-10,1,3. 75-89%,3. 65-79,3-5 mocks,0,364
+UG0516,Ankit Khan,Male,24,Ahmedabad,B.Tech,Digital Marketing,2024-01-08,Jan-2024,75.3,57.0,16,3,70.5,2,Placed,Cognizant,Performance Marketer,3.6,2024-11-10,1,3. 75-89%,2. 50-64,3-5 mocks,0,307
+UG0517,Nikhil Verma,Male,25,Gurugram,BBA,Data Science,2024-10-24,Oct-2024,68.2,72.1,15,4,60.3,8,Placed,Mu Sigma,Junior Data Scientist,10.7,2025-06-10,1,2. 60-74%,3. 65-79,3-5 mocks,0,229
+UG0518,Isha Joshi,Female,26,Pune,B.Sc,Full Stack Development,2024-10-16,Oct-2024,80.6,68.1,16,2,67.6,5,Placed,Tech Mahindra,Software Developer,6.9,2025-08-24,1,3. 75-89%,3. 65-79,1-2 mocks,0,312
+UG0519,Nikhil Kulkarni,Male,22,Pune,B.Tech,Cloud & DevOps,2024-04-09,Apr-2024,,,10,2,58.6,8,Not Placed,,,,,0,Unknown,Unknown,1-2 mocks,0,
+UG0520,Sakshi Gupta,Female,26,Pune,B.Tech,Full Stack Development,2024-10-11,Oct-2024,74.3,,17,0,60.0,6,Placed,Capgemini,Backend Developer,4.4,2025-07-27,1,2. 60-74%,Unknown,0 mocks,0,289
+UG0521,Isha Thakur,Female,20,Chennai,B.Sc,Digital Marketing,2024-04-20,Apr-2024,65.1,44.0,14,2,33.6,2,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,0,
+UG0522,Siddharth Menon,Male,25,Bengaluru,B.Tech,Full Stack Development,2024-04-20,Apr-2024,86.6,71.9,15,1,78.6,4,Placed,Cognizant,Software Developer,5.9,2024-10-31,1,3. 75-89%,3. 65-79,1-2 mocks,0,194
+UG0523,Mohit Jain,Male,24,Jaipur,B.Com,Full Stack Development,2024-10-24,Oct-2024,79.2,70.5,14,2,62.5,5,Not Placed,,,,,0,3. 75-89%,3. 65-79,1-2 mocks,0,
+UG0524,Riya Bose,Female,22,Pune,B.Com,Data Science,2024-07-08,Jul-2024,86.8,,18,2,79.4,11,Placed,Infosys,BI Developer,8.8,2025-03-07,1,3. 75-89%,Unknown,1-2 mocks,0,242
+UG0525,Arjun Yadav,Male,24,Gurugram,B.Tech,Digital Marketing,2024-04-09,Apr-2024,73.9,49.5,16,2,72.5,8,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,0,
+UG0526,Amit Agarwal,Male,22,Delhi,BCA,Cloud & DevOps,2024-07-08,Jul-2024,72.4,64.8,14,3,77.4,5,Placed,Amazon,DevOps Engineer,13.2,2025-04-12,1,2. 60-74%,2. 50-64,3-5 mocks,0,278
+UG0527,Pooja Thakur,Female,21,Bengaluru,B.Tech,Data Science,2024-04-16,Apr-2024,63.8,48.9,14,0,44.5,1,Not Placed,,,,,0,2. 60-74%,1. Below 50,0 mocks,1,
+UG0528,Divya Chopra,Female,23,Hyderabad,B.Tech,Full Stack Development,2024-01-23,Jan-2024,86.4,65.2,14,3,90.6,4,Not Placed,,,,,0,3. 75-89%,3. 65-79,3-5 mocks,0,
+UG0529,Pooja Gupta,Female,21,Hyderabad,MBA,Data Science,2024-10-20,Oct-2024,65.6,54.9,11,1,27.1,2,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0530,Vivaan Reddy,Male,25,Hyderabad,BCA,Data Science,2024-07-12,Jul-2024,73.2,49.6,11,3,,7,Not Placed,,,,,0,2. 60-74%,1. Below 50,3-5 mocks,0,
+UG0531,Shreya Pandey,Female,21,Delhi,MBA,Cybersecurity,2024-07-21,Jul-2024,,60.2,13,3,56.8,8,Not Placed,,,,,0,Unknown,2. 50-64,3-5 mocks,0,
+UG0532,Komal Thakur,Female,26,Mumbai,B.Tech,Full Stack Development,2024-07-21,Jul-2024,80.2,59.5,19,1,62.8,6,Not Placed,,,,,0,3. 75-89%,2. 50-64,1-2 mocks,0,
+UG0533,Nikhil Chatterjee,Male,21,Hyderabad,B.Tech,Full Stack Development,2024-07-12,Jul-2024,56.6,41.2,15,0,23.9,1,Not Placed,,,,,0,1. Below 60%,1. Below 50,0 mocks,1,
+UG0534,Neha Chatterjee,Female,23,Delhi,B.Sc,Data Science,2024-04-23,Apr-2024,77.1,60.0,16,3,39.0,8,Not Placed,,,,,0,3. 75-89%,2. 50-64,3-5 mocks,0,
+UG0535,Nikhil Kulkarni,Male,22,Lucknow,B.Sc,Cybersecurity,2024-10-15,Oct-2024,84.2,65.7,16,4,87.4,4,Placed,HCLTech,Network Security Engineer,8.3,2025-10-19,1,3. 75-89%,3. 65-79,3-5 mocks,0,369
+UG0536,Varun Mehta,Male,27,Mumbai,M.Tech,Data Science,2024-07-09,Jul-2024,78.3,68.3,15,1,74.0,4,Not Placed,,,,,0,3. 75-89%,3. 65-79,1-2 mocks,0,
+UG0537,Deepak Yadav,Male,25,Delhi,B.Tech,Digital Marketing,2024-07-16,Jul-2024,69.1,63.5,15,2,68.3,6,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0538,Kunal Chatterjee,Male,23,Mumbai,BBA,Data Science,2024-04-24,Apr-2024,71.7,75.6,11,2,74.1,4,Placed,Infosys,Junior Data Scientist,6.8,2025-04-13,1,2. 60-74%,3. 65-79,1-2 mocks,0,354
+UG0539,Aditya Pandey,Male,25,Pune,BBA,Data Science,2024-04-22,Apr-2024,72.3,60.7,13,2,59.7,4,Placed,Mu Sigma,Business Analyst,8.9,2025-04-22,1,2. 60-74%,2. 50-64,1-2 mocks,0,365
+UG0540,Priya Saxena,Female,20,Hyderabad,BCA,Digital Marketing,2024-01-13,Jan-2024,60.2,,15,0,31.0,2,Not Placed,,,,,0,2. 60-74%,Unknown,0 mocks,0,
+UG0541,Tanvi Desai,Female,24,Chennai,B.Tech,Data Science,2024-04-23,Apr-2024,70.1,73.2,12,2,60.0,8,Placed,Deloitte,Business Analyst,8.0,2025-05-09,1,2. 60-74%,3. 65-79,1-2 mocks,0,381
+UG0542,Harsh Pandey,Male,29,Jaipur,B.Sc,Digital Marketing,2024-01-16,Jan-2024,88.4,70.5,16,4,100.9,11,Placed,Cognizant,SEO Analyst,4.7,2025-01-08,1,3. 75-89%,3. 65-79,3-5 mocks,0,358
+UG0543,Divya Sharma,Female,24,Mumbai,B.Tech,Data Science,2024-07-17,Jul-2024,65.5,50.4,13,1,35.5,3,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0544,Sneha Iyer,Female,24,Chennai,B.Com,Digital Marketing,2024-10-08,Oct-2024,70.3,63.2,15,2,48.0,4,Placed,Cognizant,Performance Marketer,3.9,2025-07-27,1,2. 60-74%,2. 50-64,1-2 mocks,0,292
+UG0545,Mohit Mishra,Male,25,Bengaluru,B.Sc,Cloud & DevOps,2024-04-28,Apr-2024,60.6,40.4,11,1,43.4,1,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,1,
+UG0546,Aarav Rao,Male,26,Mumbai,MBA,Digital Marketing,2024-04-25,Apr-2024,83.0,,17,5,90.6,7,Placed,Genpact,Content Strategist,5.0,2025-03-15,1,3. 75-89%,Unknown,3-5 mocks,0,324
+UG0547,Siddharth Mishra,Male,20,Hyderabad,BCA,Data Science,2024-07-12,Jul-2024,81.7,65.5,,2,49.7,4,Placed,KPMG,Business Analyst,6.9,2025-04-13,1,3. 75-89%,3. 65-79,1-2 mocks,0,275
+UG0548,Vivaan Rao,Male,20,Bengaluru,B.Sc,Digital Marketing,2024-01-19,Jan-2024,64.6,61.3,17,2,40.4,3,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0549,Kavya Khan,Female,25,Pune,B.Com,Cybersecurity,2024-10-23,Oct-2024,71.6,69.4,14,2,56.8,6,Placed,Wipro,Security Analyst,7.5,2025-05-25,1,2. 60-74%,3. 65-79,1-2 mocks,0,214
+UG0550,Deepak Agarwal,Male,22,Chennai,B.Sc,Data Science,2024-04-18,Apr-2024,67.1,57.6,13,1,36.6,2,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0551,Pranav Thakur,Male,27,Kolkata,MBA,Data Science,2024-01-12,Jan-2024,64.8,51.0,16,1,50.4,3,Placed,KPMG,BI Developer,6.8,2024-11-06,1,2. 60-74%,2. 50-64,1-2 mocks,1,299
+UG0552,Siddharth Reddy,Male,23,Hyderabad,B.Tech,Cloud & DevOps,2024-01-28,Jan-2024,,41.8,,0,22.8,2,Not Placed,,,,,0,Unknown,1. Below 50,0 mocks,0,
+UG0553,Mohit Bose,Male,20,Pune,M.Tech,Data Science,2024-10-12,Oct-2024,63.2,63.9,10,1,49.6,2,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0554,Simran Gupta,Female,21,Delhi,BBA,Digital Marketing,2024-01-15,Jan-2024,93.0,68.8,19,4,88.2,7,Placed,Publicis,Digital Marketing Executive,6.6,2024-11-10,1,4. 90%+,3. 65-79,3-5 mocks,0,300
+UG0555,Kunal Malhotra,Male,20,Bengaluru,BBA,Cloud & DevOps,2024-07-15,Jul-2024,73.0,46.4,17,1,68.6,5,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,0,
+UG0556,Yash Kapoor,Male,23,Bengaluru,B.Sc,Data Science,2024-01-26,Jan-2024,78.6,71.5,16,3,72.5,2,Placed,Cognizant,Data Analyst,7.5,2024-11-05,1,3. 75-89%,3. 65-79,3-5 mocks,0,284
+UG0557,Harsh Jain,Male,,Chennai,BBA,Full Stack Development,2024-01-18,Jan-2024,64.7,63.6,13,2,42.3,7,Placed,TCS,Frontend Developer,7.7,2024-12-13,1,2. 60-74%,2. 50-64,1-2 mocks,0,330
+UG0558,Arjun Bansal,Male,23,Lucknow,B.Tech,Full Stack Development,2024-10-22,Oct-2024,86.6,72.5,14,2,80.9,7,Placed,Tech Mahindra,Frontend Developer,6.4,2025-06-04,1,3. 75-89%,3. 65-79,1-2 mocks,0,225
+UG0559,Kavya Kapoor,Female,27,Bengaluru,B.Com,Full Stack Development,2024-01-26,Jan-2024,68.0,57.7,,2,36.1,4,Placed,Wipro,Backend Developer,7.7,2024-10-17,1,2. 60-74%,2. 50-64,1-2 mocks,0,265
+UG0560,Yash Kulkarni,,27,Pune,B.Tech,Cloud & DevOps,2024-01-27,Jan-2024,70.7,51.5,17,2,42.8,7,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0561,Kunal Joshi,Male,24,Kolkata,B.Tech,Data Science,2024-04-25,Apr-2024,72.0,60.6,12,2,58.7,4,Placed,KPMG,BI Developer,6.3,2025-04-01,1,2. 60-74%,2. 50-64,1-2 mocks,0,341
+UG0562,Varun Chopra,Male,20,Gurugram,B.Sc,Full Stack Development,2024-10-26,Oct-2024,89.1,77.4,17,2,104.0,7,Placed,Infosys,Frontend Developer,8.2,2025-09-22,1,3. 75-89%,3. 65-79,1-2 mocks,0,331
+UG0563,Swati Verma,Female,26,Pune,B.Tech,Cloud & DevOps,2024-04-27,Apr-2024,84.7,74.6,16,2,56.7,4,Placed,Infosys,Cloud Engineer,7.9,2025-02-07,1,3. 75-89%,3. 65-79,1-2 mocks,0,286
+UG0564,Sakshi Gupta,Female,25,Pune,B.Sc,Data Science,2024-01-28,Jan-2024,69.0,47.2,12,2,47.4,3,Placed,KPMG,BI Developer,5.9,2024-12-13,1,2. 60-74%,1. Below 50,1-2 mocks,0,320
+UG0565,Meera Mehta,Female,25,Chennai,BBA,Cloud & DevOps,2024-10-20,Oct-2024,82.2,62.9,17,4,53.0,8,Placed,Accenture,Systems Engineer,8.0,2025-05-08,1,3. 75-89%,2. 50-64,3-5 mocks,0,200
+UG0566,Meera Singh,Female,27,Noida,B.Tech,Data Science,2024-07-10,Jul-2024,90.6,89.6,19,5,99.3,8,Placed,Accenture,BI Developer,,2025-05-15,1,4. 90%+,4. 80+,3-5 mocks,0,309
+UG0567,Nisha Bansal,Female,21,Bengaluru,B.Com,Full Stack Development,2024-10-09,Oct-2024,55.3,51.4,12,2,,3,Not Placed,,,,,0,1. Below 60%,2. 50-64,1-2 mocks,1,
+UG0568,Deepak Chopra,Male,29,Jaipur,B.Tech,Data Science,2024-07-24,Jul-2024,,52.8,11,0,44.1,0,Not Placed,,,,,0,Unknown,2. 50-64,0 mocks,0,
+UG0569,Aarav Jain,Male,22,Bengaluru,B.Com,Digital Marketing,2024-07-14,Jul-2024,,64.0,11,2,51.2,4,Placed,Cognizant,Digital Marketing Executive,5.6,2025-07-21,1,Unknown,2. 50-64,1-2 mocks,0,372
+UG0570,Sanjay Chatterjee,Male,26,Noida,B.Com,Cloud & DevOps,2024-04-24,Apr-2024,72.3,61.6,15,3,50.8,7,Placed,Infosys,Site Reliability Engineer,8.6,2025-01-30,1,2. 60-74%,2. 50-64,3-5 mocks,0,281
+UG0571,Yash Verma,Male,,Bengaluru,B.Sc,Cloud & DevOps,2024-04-27,Apr-2024,75.0,58.0,14,1,45.5,4,Placed,Accenture,Systems Engineer,5.6,2025-01-11,1,3. 75-89%,2. 50-64,1-2 mocks,0,259
+UG0572,Riya Ansari,Female,22,Mumbai,B.Com,Cybersecurity,2024-07-21,Jul-2024,72.0,42.0,18,2,34.0,1,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,0,
+UG0573,Manish Pandey,Male,28,Bengaluru,MBA,Digital Marketing,2024-07-24,Jul-2024,90.0,81.8,20,4,88.7,6,Placed,WPP,Digital Marketing Executive,4.9,2025-04-16,1,4. 90%+,4. 80+,3-5 mocks,0,266
+UG0574,Simran Agarwal,Female,23,Hyderabad,BBA,Cloud & DevOps,2024-10-12,Oct-2024,66.2,51.0,17,1,22.5,0,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0575,Sakshi Rao,Female,26,Delhi,B.Sc,Full Stack Development,2024-07-17,Jul-2024,70.7,66.0,12,2,58.7,3,Not Placed,,,,,0,2. 60-74%,3. 65-79,1-2 mocks,0,
+UG0576,Vivaan Nair,Male,25,Bengaluru,B.Sc,Cybersecurity,2024-04-28,Apr-2024,79.8,76.4,17,2,83.5,9,Placed,Wipro,Security Analyst,6.9,2025-05-08,1,3. 75-89%,3. 65-79,1-2 mocks,0,375
+UG0577,Divya Yadav,Female,24,Hyderabad,B.Com,Digital Marketing,2024-04-25,Apr-2024,74.3,55.7,17,4,57.7,4,Placed,Ogilvy,Content Strategist,5.7,2025-02-17,1,2. 60-74%,2. 50-64,3-5 mocks,0,298
+UG0578,Pooja Thakur,Female,28,Delhi,B.Tech,Cloud & DevOps,2024-07-12,Jul-2024,59.8,56.4,13,2,64.6,2,Placed,Tech Mahindra,Cloud Engineer,10.0,2025-01-24,1,1. Below 60%,2. 50-64,1-2 mocks,1,196
+UG0579,Shreya Chatterjee,Female,23,Kolkata,BBA,Data Science,2024-04-27,Apr-2024,62.6,48.2,12,1,31.6,0,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,1,
+UG0580,Kunal Singh,Male,20,Ahmedabad,B.Tech,Full Stack Development,2024-10-17,Oct-2024,70.6,57.6,17,2,52.6,1,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0581,Aarav Agarwal,Male,22,Chennai,BBA,Digital Marketing,2024-07-25,Jul-2024,60.6,52.9,,2,40.6,6,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,1,
+UG0582,Ankit Menon,Male,25,Bengaluru,B.Tech,Data Science,2024-01-18,Jan-2024,85.0,61.1,17,3,54.4,7,Placed,KPMG,Data Analyst,6.6,2025-01-21,1,3. 75-89%,2. 50-64,3-5 mocks,0,369
+UG0583,Amit Kulkarni,Male,25,Mumbai,B.Tech,Data Science,2024-07-20,Jul-2024,59.8,52.9,9,1,38.8,0,Placed,Infosys,BI Developer,8.3,2025-03-08,1,1. Below 60%,2. 50-64,1-2 mocks,1,231
+UG0584,Karan Joshi,Male,20,Ahmedabad,M.Tech,Cybersecurity,2024-07-11,Jul-2024,77.6,63.4,17,4,69.4,5,Not Placed,,,,,0,3. 75-89%,2. 50-64,3-5 mocks,0,
+UG0585,Swati Sharma,Female,22,Bengaluru,BBA,Full Stack Development,2024-10-14,Oct-2024,80.7,58.3,16,2,56.6,5,Not Placed,,,,,0,3. 75-89%,2. 50-64,1-2 mocks,0,
+UG0586,Swati Bose,Female,22,Delhi,MBA,Data Science,2024-04-23,Apr-2024,75.0,63.1,16,1,58.4,3,Placed,TCS,Junior Data Scientist,6.8,2024-11-10,1,3. 75-89%,2. 50-64,1-2 mocks,0,201
+UG0587,Aditya Iyer,Male,23,Jaipur,M.Tech,Full Stack Development,2024-07-25,Jul-2024,,88.5,19,4,79.0,4,Placed,Amazon,Frontend Developer,13.0,2025-04-02,1,Unknown,4. 80+,3-5 mocks,0,251
+UG0588,Arjun Chatterjee,Male,20,Jaipur,B.Sc,Full Stack Development,2024-04-09,Apr-2024,68.7,64.0,14,0,33.7,4,Not Placed,,,,,0,2. 60-74%,2. 50-64,0 mocks,0,
+UG0589,Arjun Agarwal,Male,22,Delhi,B.Tech,Digital Marketing,2024-07-09,Jul-2024,66.6,45.2,13,1,40.9,5,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,0,
+UG0590,Rohan Khan,Male,22,Chennai,B.Tech,Cybersecurity,2024-01-22,Jan-2024,71.9,65.1,16,1,57.8,5,Not Placed,,,,,0,2. 60-74%,3. 65-79,1-2 mocks,0,
+UG0591,Shreya Ansari,Female,26,Hyderabad,B.Sc,Cybersecurity,2024-10-16,Oct-2024,76.4,,15,2,58.1,6,Not Placed,,,,,0,3. 75-89%,Unknown,1-2 mocks,0,
+UG0592,Siddharth Bose,Male,26,Kolkata,B.Tech,Digital Marketing,2024-10-24,Oct-2024,78.2,55.0,13,4,73.8,2,Placed,Zomato,Content Strategist,4.5,2025-06-08,1,3. 75-89%,2. 50-64,3-5 mocks,0,227
+UG0593,Kunal Khan,Male,24,Bengaluru,MBA,Digital Marketing,2024-07-09,Jul-2024,67.3,38.7,15,0,50.9,4,Placed,Publicis,Content Strategist,3.0,2025-02-12,1,2. 60-74%,1. Below 50,0 mocks,0,218
+UG0594,Isha Chatterjee,Female,23,Bengaluru,B.Tech,Full Stack Development,2024-07-15,Jul-2024,57.9,40.3,10,2,24.8,1,Not Placed,,,,,0,1. Below 60%,1. Below 50,1-2 mocks,1,
+UG0595,Sanjay Patel,Male,24,Pune,B.Tech,Cloud & DevOps,2024-01-08,Jan-2024,73.4,63.6,12,1,67.6,4,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0596,Varun Nair,Male,22,Mumbai,B.Tech,Data Science,2024-07-22,Jul-2024,,76.0,14,3,66.2,5,Not Placed,,,,,0,Unknown,3. 65-79,3-5 mocks,0,
+UG0597,Ritika Ansari,Female,21,Chennai,B.Tech,Data Science,2024-04-26,Apr-2024,76.8,59.3,16,1,63.4,4,Not Placed,,,,,0,3. 75-89%,2. 50-64,1-2 mocks,0,
+UG0598,Pooja Bansal,Female,22,Delhi,B.Tech,Cybersecurity,2024-07-11,Jul-2024,82.2,86.7,16,4,83.9,1,Placed,Cognizant,GRC Analyst,6.2,2025-03-25,1,3. 75-89%,4. 80+,3-5 mocks,0,257
+UG0599,Sneha Mehta,Female,22,Ahmedabad,BCA,Cloud & DevOps,2024-01-14,Jan-2024,98.0,71.1,15,4,114.5,11,Placed,TCS,Cloud Engineer,8.0,2024-10-27,1,4. 90%+,3. 65-79,3-5 mocks,0,287
+UG0600,Tanvi Kapoor,Female,21,Gurugram,B.Tech,Full Stack Development,2024-07-25,Jul-2024,83.8,69.1,16,3,75.2,7,Not Placed,,,,,0,3. 75-89%,3. 65-79,3-5 mocks,0,
+UG0601,Deepak Mehta,Male,24,Hyderabad,BCA,Digital Marketing,2024-04-08,Apr-2024,88.2,75.7,20,2,81.2,5,Placed,Zomato,Performance Marketer,4.0,2024-10-25,1,3. 75-89%,3. 65-79,1-2 mocks,0,200
+UG0602,Ananya Joshi,Female,26,Kolkata,MBA,Full Stack Development,2024-07-27,Jul-2024,,78.0,17,3,81.2,7,Placed,Infosys,Frontend Developer,6.3,2025-06-07,1,Unknown,3. 65-79,3-5 mocks,0,315
+UG0603,Shreya Chopra,Female,20,Mumbai,BCA,Full Stack Development,2024-07-26,Jul-2024,,89.6,17,5,86.0,7,Not Placed,,,,,0,Unknown,4. 80+,3-5 mocks,0,
+UG0604,Komal Mishra,Female,24,Hyderabad,B.Com,Data Science,2024-01-11,Jan-2024,100.0,89.1,20,4,102.4,7,Placed,KPMG,BI Developer,,2024-09-12,1,4. 90%+,4. 80+,3-5 mocks,0,245
+UG0605,Simran Bansal,Female,,Mumbai,B.Tech,Data Science,2024-04-10,Apr-2024,85.4,65.4,19,4,,5,Placed,KPMG,Business Analyst,7.5,2025-01-02,1,3. 75-89%,3. 65-79,3-5 mocks,0,267
+UG0606,Pooja Chatterjee,Female,25,Noida,B.Tech,Full Stack Development,2024-10-21,Oct-2024,84.3,75.9,19,4,72.2,7,Placed,Cognizant,Software Developer,8.0,2025-07-31,1,3. 75-89%,3. 65-79,3-5 mocks,0,283
+UG0607,Swati Khan,Female,24,Gurugram,B.Tech,Full Stack Development,2024-07-08,Jul-2024,72.4,63.8,9,1,61.6,3,Placed,TCS,Backend Developer,,2025-06-26,1,2. 60-74%,2. 50-64,1-2 mocks,0,353
+UG0608,Manish Kapoor,Male,20,Ahmedabad,M.Tech,Full Stack Development,2024-01-18,Jan-2024,68.9,52.5,17,4,44.3,3,Placed,Flipkart,Full Stack Developer,10.1,2025-01-23,1,2. 60-74%,2. 50-64,3-5 mocks,0,371
+UG0609,Swati Rao,Female,21,Noida,BCA,Data Science,2024-04-09,Apr-2024,72.1,46.9,16,2,54.9,7,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,0,
+UG0610,Sanjay Das,Male,24,Jaipur,B.Tech,Cybersecurity,2024-04-19,Apr-2024,83.6,76.1,20,3,67.8,6,Placed,HCLTech,SOC Analyst,8.6,2024-12-16,1,3. 75-89%,3. 65-79,3-5 mocks,0,241
+UG0611,Pranav Thakur,Male,27,Mumbai,B.Sc,Digital Marketing,2024-07-15,Jul-2024,71.5,54.0,13,2,74.2,3,Placed,Swiggy,Content Strategist,3.3,2025-03-01,1,2. 60-74%,2. 50-64,1-2 mocks,0,229
+UG0612,Meera Bansal,Female,20,Jaipur,BBA,Cloud & DevOps,2024-07-22,Jul-2024,73.3,53.2,11,2,57.7,6,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0613,Riya Kulkarni,Female,25,Pune,BCA,Data Science,2024-01-26,Jan-2024,43.7,35.8,9,0,8.0,0,Not Placed,,,,,0,1. Below 60%,1. Below 50,0 mocks,1,
+UG0614,Isha Mishra,Female,27,Delhi,BCA,Digital Marketing,2024-07-18,Jul-2024,87.1,84.1,17,4,80.7,7,Placed,Publicis,SEO Analyst,7.1,2025-03-08,1,3. 75-89%,4. 80+,3-5 mocks,0,233
+UG0615,Varun Iyer,Male,24,Pune,MBA,Cloud & DevOps,2024-07-21,Jul-2024,82.0,60.1,18,1,68.6,5,Placed,Amazon,DevOps Engineer,11.3,2025-06-04,1,3. 75-89%,2. 50-64,1-2 mocks,0,318
+UG0616,Tanvi Verma,Female,25,Delhi,BCA,Full Stack Development,2024-07-20,Jul-2024,76.2,58.7,17,4,65.6,3,Placed,Infosys,Software Developer,7.6,2025-06-27,1,3. 75-89%,2. 50-64,3-5 mocks,0,342
+UG0617,Meera Desai,Female,22,Mumbai,BCA,Data Science,2024-01-28,Jan-2024,96.3,90.3,19,5,81.2,8,Placed,Genpact,Data Analyst,10.8,2024-11-22,1,4. 90%+,4. 80+,3-5 mocks,0,299
+UG0618,Kunal Kulkarni,Male,24,Mumbai,B.Tech,Data Science,2024-04-12,Apr-2024,75.3,72.3,15,3,69.4,4,Placed,Deloitte,Business Analyst,7.4,2025-01-16,1,3. 75-89%,3. 65-79,3-5 mocks,0,279
+UG0619,Varun Das,Male,20,Bengaluru,B.Tech,Data Science,2024-04-13,Apr-2024,89.7,76.9,19,3,95.4,9,Placed,Infosys,Data Analyst,6.6,2025-03-04,1,3. 75-89%,3. 65-79,3-5 mocks,0,325
+UG0620,Rohan Khan,Male,20,Hyderabad,M.Tech,Full Stack Development,2024-01-15,Jan-2024,66.1,47.6,13,0,41.5,4,Not Placed,,,,,0,2. 60-74%,1. Below 50,0 mocks,0,
+UG0621,Priya Patel,Female,26,Ahmedabad,BCA,Full Stack Development,2024-04-23,Apr-2024,96.7,,19,4,108.1,10,Placed,Tech Mahindra,Software Developer,8.5,2024-12-11,1,4. 90%+,Unknown,3-5 mocks,0,232
+UG0622,Deepak Mishra,Male,21,Pune,B.Sc,Data Science,2024-01-26,Jan-2024,93.2,,20,5,83.3,4,Placed,EY,Data Analyst,9.9,2024-09-27,1,4. 90%+,Unknown,3-5 mocks,0,245
+UG0623,Meera Bansal,Female,23,Hyderabad,BCA,Digital Marketing,2024-01-13,Jan-2024,78.4,67.2,18,2,66.5,5,Not Placed,,,,,0,3. 75-89%,3. 65-79,1-2 mocks,0,
+UG0624,Arjun Bansal,Male,20,Delhi,B.Tech,Data Science,2024-07-10,Jul-2024,92.1,70.7,20,1,91.9,5,Placed,Deloitte,Data Analyst,6.8,2025-03-20,1,4. 90%+,3. 65-79,1-2 mocks,0,253
+UG0625,Sakshi Singh,Female,20,Hyderabad,BBA,Full Stack Development,2024-01-20,Jan-2024,63.2,49.7,12,2,40.9,3,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,1,
+UG0626,Deepak Thakur,Male,24,Mumbai,B.Tech,Digital Marketing,2024-07-20,Jul-2024,75.7,52.8,,3,65.2,0,Placed,Genpact,Content Strategist,3.6,2025-05-07,1,3. 75-89%,2. 50-64,3-5 mocks,0,291
+UG0627,Sakshi Sharma,Female,22,Gurugram,BBA,Data Science,2024-01-15,Jan-2024,96.8,72.2,19,5,89.4,5,Placed,Deloitte,Business Analyst,,2024-11-14,1,4. 90%+,3. 65-79,3-5 mocks,0,304
+UG0628,Rohan Bose,Male,25,Mumbai,B.Sc,Data Science,2024-07-11,Jul-2024,56.8,52.3,10,1,14.5,4,Placed,TCS,Business Analyst,5.1,2025-02-08,1,1. Below 60%,2. 50-64,1-2 mocks,1,212
+UG0629,Rohan Gupta,Male,25,Chennai,B.Tech,Data Science,2024-04-25,Apr-2024,88.5,69.5,17,4,,7,Placed,KPMG,Junior Data Scientist,8.0,2024-11-19,1,3. 75-89%,3. 65-79,3-5 mocks,0,208
+UG0630,Simran Menon,Female,25,Kolkata,B.Tech,Data Science,2024-10-24,Oct-2024,,70.0,14,3,78.2,5,Not Placed,,,,,0,Unknown,3. 65-79,3-5 mocks,0,
+UG0631,Divya Kapoor,Female,25,Pune,BBA,Full Stack Development,2024-10-22,Oct-2024,98.7,72.6,20,2,81.5,7,Placed,Cognizant,Backend Developer,10.1,2025-06-22,1,4. 90%+,3. 65-79,1-2 mocks,0,243
+UG0632,Ritika Kulkarni,Female,28,Noida,B.Tech,Data Science,2024-04-20,Apr-2024,62.1,42.0,10,1,10.5,0,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,1,
+UG0633,Varun Agarwal,Male,21,Mumbai,B.Tech,Data Science,2024-07-13,Jul-2024,87.8,83.5,15,4,101.4,8,Placed,Cognizant,Junior Data Scientist,10.6,2025-02-06,1,3. 75-89%,4. 80+,3-5 mocks,0,208
+UG0634,Aditya Bansal,Male,24,Ahmedabad,B.Com,Cybersecurity,2024-01-16,Jan-2024,71.3,58.0,17,2,64.0,3,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0635,Harsh Bansal,Male,27,Kolkata,B.Tech,Cybersecurity,2024-07-09,Jul-2024,71.6,45.2,12,2,38.4,7,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,0,
+UG0636,Sanjay Das,Male,27,Gurugram,B.Sc,Data Science,2024-01-13,Jan-2024,60.4,51.0,12,0,36.6,2,Not Placed,,,,,0,2. 60-74%,2. 50-64,0 mocks,1,
+UG0637,Meera Agarwal,Female,20,Chennai,B.Tech,Full Stack Development,2024-04-17,Apr-2024,66.6,,15,0,,3,Not Placed,,,,,0,2. 60-74%,Unknown,0 mocks,0,
+UG0638,Simran Bansal,Female,23,Noida,BBA,Full Stack Development,2024-01-17,Jan-2024,80.6,75.1,18,4,,3,Placed,Cognizant,Backend Developer,9.5,2025-02-02,1,3. 75-89%,3. 65-79,3-5 mocks,0,382
+UG0639,Swati Verma,Female,28,Lucknow,B.Tech,Cloud & DevOps,2024-10-08,Oct-2024,64.6,46.8,15,3,40.8,2,Placed,Wipro,DevOps Engineer,6.9,2025-08-22,1,2. 60-74%,1. Below 50,3-5 mocks,1,318
+UG0640,Ritika Gupta,Female,25,Delhi,B.Tech,Cloud & DevOps,2024-04-28,Apr-2024,83.1,57.7,17,3,61.9,7,Placed,TCS,Site Reliability Engineer,6.9,2025-02-10,1,3. 75-89%,2. 50-64,3-5 mocks,0,288
+UG0641,Isha Agarwal,Female,25,Gurugram,B.Tech,Data Science,2024-07-13,Jul-2024,69.0,49.7,15,2,35.7,3,Placed,Fractal Analytics,Data Analyst,9.6,2025-03-20,1,2. 60-74%,1. Below 50,1-2 mocks,0,250
+UG0642,Shreya Iyer,Female,23,Kolkata,B.Tech,Data Science,2024-04-18,Apr-2024,62.4,43.1,15,0,32.7,2,Not Placed,,,,,0,2. 60-74%,1. Below 50,0 mocks,1,
+UG0643,Aditya Bose,Male,23,Hyderabad,B.Tech,Full Stack Development,2024-04-17,Apr-2024,71.3,61.6,15,2,48.0,5,Placed,Razorpay,Frontend Developer,9.9,2024-12-08,1,2. 60-74%,2. 50-64,1-2 mocks,0,235
+UG0644,Arjun Rao,Male,25,Jaipur,B.Tech,Cloud & DevOps,2024-01-17,Jan-2024,76.8,50.4,12,4,55.5,9,Not Placed,,,,,0,3. 75-89%,2. 50-64,3-5 mocks,0,
+UG0645,Neha Chatterjee,Female,23,Delhi,B.Tech,Cloud & DevOps,2024-10-24,Oct-2024,83.9,,16,1,62.3,5,Placed,TCS,Systems Engineer,9.9,2025-06-17,1,3. 75-89%,Unknown,1-2 mocks,0,236
+UG0646,Kavya Kulkarni,Female,24,Pune,B.Sc,Data Science,2024-10-22,Oct-2024,70.7,71.9,16,3,56.5,7,Placed,TCS,Junior Data Scientist,7.7,2025-06-28,1,2. 60-74%,3. 65-79,3-5 mocks,0,249
+UG0647,Nikhil Saxena,Male,24,Bengaluru,BBA,Full Stack Development,2024-01-26,Jan-2024,80.6,70.7,15,3,69.7,7,Placed,Amazon,Backend Developer,9.8,2024-09-24,1,3. 75-89%,3. 65-79,3-5 mocks,0,242
+UG0648,Aarav Verma,Male,22,Mumbai,B.Tech,Data Science,2024-07-15,Jul-2024,84.8,80.3,20,4,84.5,9,Placed,Genpact,BI Developer,8.4,2025-03-19,1,3. 75-89%,4. 80+,3-5 mocks,0,247
+UG0649,Meera Menon,Female,25,Noida,B.Tech,Digital Marketing,2024-04-13,Apr-2024,81.1,49.7,16,3,52.5,3,Placed,Zomato,Performance Marketer,4.1,2025-03-18,1,3. 75-89%,1. Below 50,3-5 mocks,0,339
+UG0650,Vivaan Joshi,Male,,Delhi,MBA,Cybersecurity,2024-01-16,Jan-2024,60.3,41.9,12,3,47.5,3,Not Placed,,,,,0,2. 60-74%,1. Below 50,3-5 mocks,1,
+UG0651,Manish Malhotra,Male,20,Delhi,MBA,Full Stack Development,2024-07-19,Jul-2024,78.5,72.5,18,2,52.2,5,Placed,Amazon,Frontend Developer,10.4,2025-05-15,1,3. 75-89%,3. 65-79,1-2 mocks,0,300
+UG0652,Tanvi Patel,Female,25,Mumbai,BCA,Data Science,2024-01-15,Jan-2024,81.7,68.8,16,3,55.4,7,Not Placed,,,,,0,3. 75-89%,3. 65-79,3-5 mocks,0,
+UG0653,Isha Ansari,Female,22,Hyderabad,B.Tech,Full Stack Development,2024-01-17,Jan-2024,62.7,47.6,13,1,27.7,4,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,1,
+UG0654,Yash Mishra,Male,26,Gurugram,B.Sc,Full Stack Development,2024-07-11,Jul-2024,72.0,46.5,16,1,42.8,4,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,0,
+UG0655,Kavya Reddy,Female,24,Ahmedabad,B.Tech,Cloud & DevOps,2024-01-20,Jan-2024,73.7,55.7,12,2,33.2,5,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0656,Karan Gupta,Male,26,Bengaluru,B.Tech,Full Stack Development,2024-10-21,Oct-2024,72.1,53.8,14,3,42.0,3,Placed,Razorpay,Full Stack Developer,9.9,2025-06-03,1,2. 60-74%,2. 50-64,3-5 mocks,0,225
+UG0657,Ritika Bansal,Female,27,Pune,B.Tech,Cloud & DevOps,2024-07-19,Jul-2024,69.2,61.7,15,2,46.6,5,Placed,HCLTech,DevOps Engineer,8.6,2025-08-05,1,2. 60-74%,2. 50-64,1-2 mocks,0,382
+UG0658,Varun Pandey,Male,25,Hyderabad,BCA,Data Science,2024-10-25,Oct-2024,75.6,,15,2,,8,Not Placed,,,,,0,3. 75-89%,Unknown,1-2 mocks,0,
+UG0659,Isha Khan,Female,27,Pune,B.Tech,Data Science,2024-07-28,Jul-2024,60.3,48.2,15,0,13.4,3,Not Placed,,,,,0,2. 60-74%,1. Below 50,0 mocks,1,
+UG0660,Mohit Patel,Male,20,Hyderabad,BCA,Full Stack Development,2024-10-26,Oct-2024,57.0,41.8,8,0,38.1,2,Not Placed,,,,,0,1. Below 60%,1. Below 50,0 mocks,1,
+UG0661,Amit Chatterjee,Male,28,Delhi,B.Tech,Data Science,2024-04-09,Apr-2024,71.9,44.0,11,1,47.0,6,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,0,
+UG0662,Divya Chatterjee,Female,25,Hyderabad,B.Tech,Data Science,2024-07-26,Jul-2024,67.5,51.0,15,2,68.0,3,Placed,Fractal Analytics,Business Analyst,10.0,2025-05-08,1,2. 60-74%,2. 50-64,1-2 mocks,0,286
+UG0663,Siddharth Jain,Male,27,Pune,B.Com,Digital Marketing,2024-04-15,Apr-2024,63.1,56.3,14,1,31.2,3,Placed,Cognizant,Digital Marketing Executive,3.6,2025-03-04,1,2. 60-74%,2. 50-64,1-2 mocks,1,323
+UG0664,Aarav Saxena,Male,21,Hyderabad,BBA,Data Science,2024-10-16,Oct-2024,63.1,50.2,12,3,50.8,5,Placed,KPMG,BI Developer,7.3,2025-06-23,1,2. 60-74%,2. 50-64,3-5 mocks,1,250
+UG0665,Pranav Saxena,Male,22,Hyderabad,B.Tech,Data Science,2024-01-16,Jan-2024,,56.4,15,1,49.9,2,Placed,Genpact,Business Analyst,6.5,2024-10-14,1,Unknown,2. 50-64,1-2 mocks,0,272
+UG0666,Shreya Jain,Female,24,Gurugram,BCA,Data Science,2024-07-13,Jul-2024,67.2,62.6,15,1,25.6,5,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0667,Swati Reddy,Female,,Kolkata,B.Tech,Data Science,2024-07-26,Jul-2024,74.1,73.6,13,4,51.7,3,Not Placed,,,,,0,2. 60-74%,3. 65-79,3-5 mocks,0,
+UG0668,Sneha Chatterjee,Female,25,Delhi,B.Tech,Cloud & DevOps,2024-04-21,Apr-2024,74.0,54.5,13,1,45.5,3,Placed,TCS,DevOps Engineer,7.1,2025-03-03,1,2. 60-74%,2. 50-64,1-2 mocks,0,316
+UG0669,Manish Mishra,Male,27,Gurugram,B.Com,Cybersecurity,2024-10-27,Oct-2024,93.1,76.8,19,4,93.2,8,Placed,TCS,SOC Analyst,8.3,2025-08-03,1,4. 90%+,3. 65-79,3-5 mocks,0,280
+UG0670,Nikhil Agarwal,Male,20,Noida,B.Tech,Data Science,2024-04-28,Apr-2024,85.5,68.8,19,2,51.9,4,Placed,Mu Sigma,Data Analyst,7.0,2025-02-09,1,3. 75-89%,3. 65-79,1-2 mocks,0,287
+UG0671,Yash Kulkarni,Male,27,Bengaluru,B.Sc,Cloud & DevOps,2024-01-16,Jan-2024,74.2,50.4,13,2,43.3,4,Placed,Infosys,Site Reliability Engineer,8.1,2024-11-19,1,2. 60-74%,2. 50-64,1-2 mocks,0,308
+UG0672,Siddharth Chatterjee,Male,24,Pune,B.Sc,Digital Marketing,2024-07-23,Jul-2024,73.9,60.6,14,3,50.7,5,Placed,Dentsu,SEO Analyst,6.6,2025-06-08,1,2. 60-74%,2. 50-64,3-5 mocks,0,320
+UG0673,Shreya Nair,Female,23,Mumbai,B.Tech,Cybersecurity,2024-04-18,Apr-2024,83.2,66.8,16,3,64.8,4,Placed,Deloitte,Network Security Engineer,6.9,2024-11-11,1,3. 75-89%,3. 65-79,3-5 mocks,0,207
+UG0674,Nisha Bansal,Female,20,Kolkata,B.Tech,Full Stack Development,2024-01-18,Jan-2024,82.3,77.5,17,3,84.1,8,Placed,Amazon,Software Developer,8.8,2024-09-18,1,3. 75-89%,3. 65-79,3-5 mocks,0,244
+UG0675,Simran Singh,Female,25,Mumbai,B.Tech,Data Science,2024-01-23,Jan-2024,73.0,69.2,15,,55.4,2,Placed,Infosys,Business Analyst,8.3,2024-08-02,1,2. 60-74%,3. 65-79,Unknown,0,192
+UG0676,Amit Das,Male,20,Chennai,M.Tech,Full Stack Development,2024-01-22,Jan-2024,81.7,74.1,15,5,86.0,11,Placed,Tech Mahindra,Frontend Developer,7.1,2024-08-16,1,3. 75-89%,3. 65-79,3-5 mocks,0,207
+UG0677,Komal Malhotra,Female,26,Mumbai,BCA,Cloud & DevOps,2024-07-27,Jul-2024,,70.4,17,3,65.4,5,Not Placed,,,,,0,Unknown,3. 65-79,3-5 mocks,0,
+UG0678,Mohit Joshi,Male,20,Hyderabad,B.Sc,Digital Marketing,2024-10-23,Oct-2024,93.4,73.0,18,3,98.4,5,Not Placed,,,,,0,4. 90%+,3. 65-79,3-5 mocks,0,
+UG0679,Nikhil Sharma,Male,24,Jaipur,B.Tech,Full Stack Development,2024-07-21,Jul-2024,92.7,80.4,18,5,82.3,5,Placed,Flipkart,Frontend Developer,11.9,2025-02-07,1,4. 90%+,4. 80+,3-5 mocks,0,201
+UG0680,Varun Mehta,Male,24,Delhi,BCA,Data Science,2024-01-27,Jan-2024,81.6,60.8,13,,92.2,8,Placed,Mu Sigma,Junior Data Scientist,6.4,2025-02-05,1,3. 75-89%,2. 50-64,Unknown,0,375
+UG0681,Aarav Mishra,Male,27,Noida,B.Tech,Digital Marketing,2024-07-10,Jul-2024,,62.0,13,3,42.6,4,Not Placed,,,,,0,Unknown,2. 50-64,3-5 mocks,0,
+UG0682,Vivaan Thakur,Male,24,Lucknow,BCA,Cloud & DevOps,2024-10-23,Oct-2024,81.6,72.7,17,4,64.9,3,Placed,Accenture,DevOps Engineer,8.4,2025-06-28,1,3. 75-89%,3. 65-79,3-5 mocks,0,248
+UG0683,Ankit Desai,Male,22,Noida,B.Com,Full Stack Development,2024-07-16,Jul-2024,76.3,61.3,16,1,65.4,6,Placed,Cognizant,Software Developer,5.5,2025-05-14,1,3. 75-89%,2. 50-64,1-2 mocks,0,302
+UG0684,Kunal Chopra,Male,23,Bengaluru,B.Sc,Digital Marketing,2024-04-17,Apr-2024,94.0,95.9,20,4,101.1,7,Placed,Cognizant,SEO Analyst,6.6,2025-03-28,1,4. 90%+,4. 80+,3-5 mocks,0,345
+UG0685,Shreya Rao,Female,27,Gurugram,B.Tech,Full Stack Development,2024-01-24,Jan-2024,79.0,,17,3,66.4,6,Placed,Tech Mahindra,Frontend Developer,8.5,2024-08-30,1,3. 75-89%,Unknown,3-5 mocks,0,219
+UG0686,Amit Pandey,Male,25,Bengaluru,B.Tech,Full Stack Development,2024-10-12,Oct-2024,72.8,65.6,19,4,58.6,6,Placed,Amazon,Frontend Developer,11.5,2025-07-24,1,2. 60-74%,3. 65-79,3-5 mocks,0,285
+UG0687,Manish Iyer,Male,23,Delhi,B.Tech,Full Stack Development,2024-10-25,Oct-2024,74.8,62.5,13,1,30.0,5,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0688,Riya Pandey,Female,23,Noida,B.Sc,Cloud & DevOps,2024-01-18,Jan-2024,57.4,60.2,8,2,51.6,8,Placed,Tech Mahindra,Site Reliability Engineer,,2024-12-10,1,1. Below 60%,2. 50-64,1-2 mocks,0,327
+UG0689,Divya Jain,Female,20,Chennai,MBA,Cybersecurity,2024-10-14,Oct-2024,81.0,60.5,14,3,69.1,3,Placed,HCLTech,GRC Analyst,6.6,2025-09-29,1,3. 75-89%,2. 50-64,3-5 mocks,0,350
+UG0690,Rohan Agarwal,Male,25,Hyderabad,B.Tech,Full Stack Development,2024-01-14,Jan-2024,62.3,62.2,11,,56.1,2,Placed,Razorpay,Backend Developer,8.3,2024-08-23,1,2. 60-74%,2. 50-64,Unknown,0,222
+UG0691,Arjun Saxena,Male,20,Delhi,BCA,Full Stack Development,2024-01-16,Jan-2024,88.1,69.1,16,3,61.6,6,Placed,Capgemini,Backend Developer,7.9,2024-09-02,1,3. 75-89%,3. 65-79,3-5 mocks,0,230
+UG0692,Priya Joshi,Female,26,Gurugram,B.Com,Full Stack Development,2024-07-27,Jul-2024,69.6,45.4,14,1,,7,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,0,
+UG0693,Pranav Verma,Male,24,Chennai,B.Tech,Data Science,2024-07-10,Jul-2024,75.4,67.8,18,1,56.9,9,Placed,Mu Sigma,BI Developer,7.4,2025-04-19,1,3. 75-89%,3. 65-79,1-2 mocks,0,283
+UG0694,Mohit Malhotra,Male,30,Hyderabad,B.Tech,Data Science,2024-04-18,Apr-2024,88.0,83.1,20,4,88.7,10,Placed,EY,Data Analyst,8.3,2025-01-26,1,3. 75-89%,4. 80+,3-5 mocks,0,283
+UG0695,Pooja Gupta,Female,21,Ahmedabad,B.Tech,Data Science,2024-10-24,Oct-2024,57.5,32.0,13,1,20.1,0,Not Placed,,,,,0,1. Below 60%,1. Below 50,1-2 mocks,1,
+UG0696,Nikhil Kapoor,Male,24,Mumbai,BCA,Full Stack Development,2024-10-16,Oct-2024,87.9,82.1,20,4,104.0,7,Placed,Flipkart,Backend Developer,9.7,2025-04-27,1,3. 75-89%,4. 80+,3-5 mocks,0,193
+UG0697,Tanvi Reddy,Female,29,Mumbai,B.Sc,Data Science,2024-01-19,Jan-2024,69.7,58.9,13,1,40.9,3,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0698,Riya Patel,Female,27,Chennai,B.Com,Full Stack Development,2024-07-15,Jul-2024,78.9,63.4,13,2,62.3,4,Not Placed,,,,,0,3. 75-89%,2. 50-64,1-2 mocks,0,
+UG0699,Swati Saxena,Female,22,Lucknow,BBA,Cloud & DevOps,2024-07-10,Jul-2024,70.1,74.4,16,3,69.6,9,Not Placed,,,,,0,2. 60-74%,3. 65-79,3-5 mocks,0,
+UG0700,Manish Ansari,Male,25,Mumbai,B.Com,Data Science,2024-07-21,Jul-2024,79.4,91.6,12,3,79.5,6,Placed,Deloitte,Junior Data Scientist,10.6,2025-08-07,1,3. 75-89%,4. 80+,3-5 mocks,0,382
+UG0701,Deepak Thakur,Male,24,Mumbai,M.Tech,Digital Marketing,2024-10-26,Oct-2024,83.1,68.5,15,3,75.4,5,Placed,Publicis,Content Strategist,3.9,2025-05-09,1,3. 75-89%,3. 65-79,3-5 mocks,0,195
+UG0702,Siddharth Chopra,Male,25,Bengaluru,B.Com,Cybersecurity,2024-07-18,Jul-2024,90.0,69.6,19,3,81.5,8,Not Placed,,,,,0,4. 90%+,3. 65-79,3-5 mocks,0,
+UG0703,Karan Mehta,Male,22,Noida,BBA,Full Stack Development,2024-01-17,Jan-2024,82.7,60.9,16,1,57.6,3,Placed,TCS,Frontend Developer,5.4,2024-10-16,1,3. 75-89%,2. 50-64,1-2 mocks,0,273
+UG0704,Simran Menon,Female,24,Mumbai,BBA,Data Science,2024-01-10,Jan-2024,97.1,80.4,19,3,96.3,8,Placed,Accenture,Data Analyst,9.4,2024-12-09,1,4. 90%+,4. 80+,3-5 mocks,0,334
+UG0705,Nikhil Desai,Male,20,Hyderabad,B.Com,Full Stack Development,2024-10-26,Oct-2024,82.1,63.1,14,3,96.6,4,Placed,Capgemini,Full Stack Developer,5.9,2025-11-08,1,3. 75-89%,2. 50-64,3-5 mocks,0,378
+UG0706,Harsh Menon,Male,24,Lucknow,BBA,Digital Marketing,2024-10-25,Oct-2024,97.9,87.4,20,5,115.8,8,Placed,WPP,SEO Analyst,6.4,2025-08-30,1,4. 90%+,4. 80+,3-5 mocks,0,309
+UG0707,Neha Chatterjee,Female,25,Bengaluru,MBA,Full Stack Development,2024-01-26,Jan-2024,83.7,,19,4,48.3,5,Placed,Cognizant,Backend Developer,7.0,2024-09-02,1,3. 75-89%,Unknown,3-5 mocks,0,220
+UG0708,Sneha Patel,Female,23,Pune,B.Sc,Data Science,2024-01-15,Jan-2024,58.4,40.4,12,2,24.5,0,Not Placed,,,,,0,1. Below 60%,1. Below 50,1-2 mocks,1,
+UG0709,Amit Bansal,Male,20,Hyderabad,BCA,Full Stack Development,2024-07-21,Jul-2024,99.6,99.0,18,5,121.5,10,Placed,Cognizant,Full Stack Developer,11.4,2025-06-29,1,4. 90%+,4. 80+,3-5 mocks,0,343
+UG0710,Varun Bansal,Male,27,Gurugram,B.Sc,Full Stack Development,2024-01-17,Jan-2024,75.3,52.3,13,2,46.7,4,Not Placed,,,,,0,3. 75-89%,2. 50-64,1-2 mocks,0,
+UG0711,Swati Malhotra,Female,25,Delhi,BBA,Data Science,2024-01-12,Jan-2024,97.0,78.7,18,2,85.3,7,Placed,Cognizant,Business Analyst,6.6,2025-01-08,1,4. 90%+,3. 65-79,1-2 mocks,0,362
+UG0712,Sneha Menon,Female,22,Delhi,B.Sc,Digital Marketing,2024-10-11,Oct-2024,81.8,67.1,17,3,57.9,6,Not Placed,,,,,0,3. 75-89%,3. 65-79,3-5 mocks,0,
+UG0713,Nisha Sharma,Female,,Bengaluru,BBA,Data Science,2024-10-15,Oct-2024,85.0,80.0,18,2,86.7,5,Placed,EY,Junior Data Scientist,9.2,2025-09-26,1,3. 75-89%,4. 80+,1-2 mocks,0,346
+UG0714,Divya Yadav,Female,,Kolkata,B.Com,Full Stack Development,2024-10-18,Oct-2024,65.3,63.1,11,2,34.7,5,Placed,Capgemini,Full Stack Developer,,2025-06-21,1,2. 60-74%,2. 50-64,1-2 mocks,0,246
+UG0715,Neha Chatterjee,Female,21,Gurugram,M.Tech,Cloud & DevOps,2024-07-10,Jul-2024,87.4,72.5,13,5,84.4,6,Placed,Infosys,Systems Engineer,10.2,2025-06-22,1,3. 75-89%,3. 65-79,3-5 mocks,0,347
+UG0716,Manish Jain,Male,23,Bengaluru,B.Tech,Data Science,2024-04-22,Apr-2024,75.6,66.5,16,2,54.4,4,Placed,Accenture,Junior Data Scientist,8.6,2025-01-29,1,3. 75-89%,3. 65-79,1-2 mocks,0,282
+UG0717,Siddharth Mishra,Male,27,Delhi,B.Com,Digital Marketing,2024-10-16,Oct-2024,93.1,76.4,17,3,82.2,6,Placed,Zomato,SEO Analyst,4.7,2025-10-21,1,4. 90%+,3. 65-79,3-5 mocks,0,370
+UG0718,Varun Chopra,Male,22,Ahmedabad,B.Com,Full Stack Development,2024-04-26,Apr-2024,77.9,73.3,17,3,,5,Placed,Razorpay,Full Stack Developer,10.2,2025-01-30,1,3. 75-89%,3. 65-79,3-5 mocks,0,279
+UG0719,Aditi Singh,Female,26,Bengaluru,MBA,Full Stack Development,2024-04-13,Apr-2024,87.1,78.7,16,3,63.3,10,Placed,Wipro,Software Developer,6.5,2025-01-06,1,3. 75-89%,3. 65-79,3-5 mocks,0,268
+UG0720,Isha Khan,Female,23,Mumbai,MBA,Cybersecurity,2024-10-08,Oct-2024,50.0,,8,0,11.2,1,Not Placed,,,,,0,1. Below 60%,Unknown,0 mocks,0,
+UG0721,Aarav Pandey,Male,25,Pune,BCA,Full Stack Development,2024-07-14,Jul-2024,77.7,52.0,16,4,52.6,3,Placed,Razorpay,Software Developer,11.3,2025-05-02,1,3. 75-89%,2. 50-64,3-5 mocks,0,292
+UG0722,Sanjay Kapoor,Male,24,Delhi,BCA,Data Science,2024-10-27,Oct-2024,85.6,62.1,20,4,89.7,8,Placed,Infosys,Data Analyst,,2025-09-21,1,3. 75-89%,2. 50-64,3-5 mocks,0,329
+UG0723,Ankit Iyer,Male,26,Mumbai,B.Tech,Cybersecurity,2024-01-14,Jan-2024,84.8,70.4,18,3,57.6,4,Not Placed,,,,,0,3. 75-89%,3. 65-79,3-5 mocks,0,
+UG0724,Sneha Agarwal,Female,23,Hyderabad,M.Tech,Digital Marketing,2024-10-21,Oct-2024,88.4,57.7,18,3,57.7,7,Placed,Ogilvy,Content Strategist,4.9,2025-09-07,1,3. 75-89%,2. 50-64,3-5 mocks,0,321
+UG0725,Pranav Thakur,Male,20,Mumbai,B.Tech,Digital Marketing,2024-07-25,Jul-2024,66.8,62.0,14,2,46.9,3,Placed,Zomato,SEO Analyst,6.6,2025-03-08,1,2. 60-74%,2. 50-64,1-2 mocks,0,226
+UG0726,Nikhil Agarwal,Male,20,Hyderabad,B.Com,Data Science,2024-07-13,Jul-2024,77.3,69.9,12,4,65.5,8,Placed,Infosys,Business Analyst,9.9,2025-05-16,1,3. 75-89%,3. 65-79,3-5 mocks,0,307
+UG0727,Yash Singh,Male,23,Chennai,B.Com,Data Science,2024-10-20,Oct-2024,96.4,72.5,17,4,91.5,6,Placed,TCS,Business Analyst,7.9,2025-05-13,1,4. 90%+,3. 65-79,3-5 mocks,0,205
+UG0728,Rohan Verma,Male,21,Pune,B.Sc,Digital Marketing,2024-04-12,Apr-2024,49.7,35.4,5,0,37.2,4,Not Placed,,,,,0,1. Below 60%,1. Below 50,0 mocks,1,
+UG0729,Vivaan Joshi,Male,25,Bengaluru,B.Tech,Data Science,2024-07-15,Jul-2024,81.7,63.0,20,5,85.9,4,Placed,KPMG,BI Developer,8.6,2025-05-14,1,3. 75-89%,2. 50-64,3-5 mocks,0,303
+UG0730,Kunal Singh,Male,23,Noida,B.Tech,Data Science,2024-07-14,Jul-2024,78.3,56.0,19,2,55.2,4,Placed,Mu Sigma,Data Analyst,8.9,2025-06-25,1,3. 75-89%,2. 50-64,1-2 mocks,0,346
+UG0731,Arjun Iyer,Male,30,Mumbai,BBA,Cloud & DevOps,2024-10-21,Oct-2024,69.3,50.0,15,2,32.8,6,Placed,Infosys,Systems Engineer,9.0,2025-08-28,1,2. 60-74%,2. 50-64,1-2 mocks,0,311
+UG0732,Sanjay Patel,Male,20,Kolkata,B.Sc,Data Science,2024-10-25,Oct-2024,89.3,62.6,18,3,83.0,6,Not Placed,,,,,0,3. 75-89%,2. 50-64,3-5 mocks,0,
+UG0733,Varun Chatterjee,Male,25,Delhi,B.Tech,Data Science,2024-07-13,Jul-2024,85.3,72.1,14,4,80.9,12,Placed,TCS,Data Analyst,8.1,2025-05-28,1,3. 75-89%,3. 65-79,3-5 mocks,0,319
+UG0734,Manish Jain,Male,21,Gurugram,B.Com,Data Science,2024-01-14,Jan-2024,,72.8,16,4,74.2,6,Not Placed,,,,,0,Unknown,3. 65-79,3-5 mocks,0,
+UG0735,Sanjay Bose,Male,23,Mumbai,B.Tech,Full Stack Development,2024-01-25,Jan-2024,79.5,59.8,19,2,53.1,5,Not Placed,,,,,0,3. 75-89%,2. 50-64,1-2 mocks,0,
+UG0736,Komal Desai,Female,24,Mumbai,BBA,Digital Marketing,2024-10-16,Oct-2024,80.0,,16,2,65.0,10,Placed,Genpact,Digital Marketing Executive,4.7,2025-08-29,1,3. 75-89%,Unknown,1-2 mocks,0,317
+UG0737,Rohan Saxena,Male,20,Hyderabad,B.Tech,Cloud & DevOps,2024-10-17,Oct-2024,83.9,70.2,16,3,72.7,4,Placed,Accenture,Site Reliability Engineer,8.3,2025-08-26,1,3. 75-89%,3. 65-79,3-5 mocks,0,313
+UG0738,Yash Agarwal,Male,25,Bengaluru,B.Tech,Data Science,2024-10-21,Oct-2024,74.9,64.1,11,3,55.9,2,Placed,KPMG,Junior Data Scientist,8.7,2025-09-27,1,2. 60-74%,2. 50-64,3-5 mocks,0,341
+UG0739,Arjun Chopra,Male,29,Mumbai,B.Tech,Data Science,2024-01-10,Jan-2024,73.2,51.9,17,1,53.4,2,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0740,Kunal Pandey,Male,23,Kolkata,B.Sc,Full Stack Development,2024-04-26,Apr-2024,72.1,52.5,14,1,43.4,5,Placed,TCS,Full Stack Developer,3.2,2025-04-18,1,2. 60-74%,2. 50-64,1-2 mocks,0,357
+UG0741,Yash Mehta,Male,25,Noida,B.Sc,Full Stack Development,2024-07-15,Jul-2024,86.2,62.0,14,4,64.1,3,Placed,Wipro,Software Developer,5.6,2025-03-23,1,3. 75-89%,2. 50-64,3-5 mocks,0,251
+UG0742,Vivaan Kulkarni,Male,27,Bengaluru,B.Com,Full Stack Development,2024-07-21,Jul-2024,74.0,53.1,13,2,43.1,6,Placed,Infosys,Frontend Developer,5.7,2025-04-17,1,2. 60-74%,2. 50-64,1-2 mocks,0,270
+UG0743,Aditi Nair,Female,24,Ahmedabad,B.Sc,Cybersecurity,2024-01-17,Jan-2024,70.4,44.3,12,1,41.2,4,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,0,
+UG0744,Pranav Chatterjee,Male,22,Gurugram,B.Tech,Full Stack Development,2024-07-23,Jul-2024,75.3,45.6,,0,27.0,6,Placed,Cognizant,Frontend Developer,5.7,2025-06-30,1,3. 75-89%,1. Below 50,0 mocks,0,342
+UG0745,Amit Bansal,Male,20,Noida,B.Tech,Full Stack Development,2024-01-20,Jan-2024,87.1,,18,3,71.1,9,Placed,Tech Mahindra,Backend Developer,6.6,2024-10-23,1,3. 75-89%,Unknown,3-5 mocks,0,277
+UG0746,Manish Singh,Male,26,Chennai,B.Tech,Cybersecurity,2024-04-11,Apr-2024,70.9,46.3,13,0,44.4,5,Not Placed,,,,,0,2. 60-74%,1. Below 50,0 mocks,0,
+UG0747,Manish Yadav,Male,24,Chennai,MBA,Data Science,2024-01-11,Jan-2024,74.1,63.3,16,2,70.5,8,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0748,Manish Verma,Male,21,Hyderabad,B.Tech,Cybersecurity,2024-01-26,Jan-2024,85.8,68.4,17,4,98.7,8,Placed,Accenture,Network Security Engineer,6.8,2024-09-24,1,3. 75-89%,3. 65-79,3-5 mocks,0,242
+UG0749,Nisha Mehta,Female,24,Chennai,M.Tech,Full Stack Development,2024-01-18,Jan-2024,62.1,47.0,15,1,26.0,2,Placed,Amazon,Software Developer,8.2,2024-11-20,1,2. 60-74%,1. Below 50,1-2 mocks,1,307
+UG0750,Riya Singh,Female,22,Ahmedabad,B.Tech,Full Stack Development,2024-10-12,Oct-2024,73.4,69.0,14,3,60.0,3,Not Placed,,,,,0,2. 60-74%,3. 65-79,3-5 mocks,0,
+UG0751,Pranav Gupta,Male,23,Bengaluru,B.Tech,Cybersecurity,2024-07-11,Jul-2024,74.2,58.4,20,4,66.2,4,Placed,Accenture,GRC Analyst,6.7,2025-07-24,1,2. 60-74%,2. 50-64,3-5 mocks,0,378
+UG0752,Rahul Agarwal,Male,26,Delhi,B.Tech,Full Stack Development,2024-10-09,Oct-2024,86.9,66.9,16,4,59.8,6,Placed,Flipkart,Frontend Developer,9.5,2025-10-12,1,3. 75-89%,3. 65-79,3-5 mocks,0,368
+UG0753,Ankit Sharma,Male,21,Bengaluru,B.Tech,Full Stack Development,2024-04-27,Apr-2024,93.4,85.4,17,4,84.6,8,Placed,Cognizant,Backend Developer,8.1,2025-04-11,1,4. 90%+,4. 80+,3-5 mocks,0,349
+UG0754,Vivaan Menon,Male,27,Jaipur,B.Com,Data Science,2024-04-28,Apr-2024,62.1,51.1,10,1,33.0,0,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,1,
+UG0755,Meera Iyer,Female,20,Hyderabad,B.Sc,Digital Marketing,2024-04-16,Apr-2024,76.9,64.7,,,58.3,6,Placed,Dentsu,Digital Marketing Executive,5.5,2024-11-11,1,3. 75-89%,2. 50-64,Unknown,0,209
+UG0756,Rohan Menon,Male,22,Chennai,B.Tech,Full Stack Development,2024-07-12,Jul-2024,91.7,75.3,15,3,82.3,7,Placed,Infosys,Full Stack Developer,7.6,2025-04-11,1,4. 90%+,3. 65-79,3-5 mocks,0,273
+UG0757,Mohit Nair,Male,29,Noida,BCA,Data Science,2024-04-16,Apr-2024,73.9,56.0,15,3,56.6,6,Placed,Genpact,BI Developer,5.9,2025-04-03,1,2. 60-74%,2. 50-64,3-5 mocks,0,352
+UG0758,Sneha Chopra,Female,27,Lucknow,BCA,Digital Marketing,2024-07-10,Jul-2024,67.7,64.0,10,3,62.8,8,Not Placed,,,,,0,2. 60-74%,2. 50-64,3-5 mocks,0,
+UG0759,Sanjay Nair,Male,24,Bengaluru,MBA,Digital Marketing,2024-10-18,Oct-2024,,70.7,17,3,56.5,6,Placed,Cognizant,Digital Marketing Executive,5.1,2025-06-19,1,Unknown,3. 65-79,3-5 mocks,0,244
+UG0760,Mohit Nair,Male,22,Gurugram,M.Tech,Full Stack Development,2024-10-20,Oct-2024,83.6,58.6,14,2,67.0,4,Placed,TCS,Frontend Developer,5.3,2025-08-15,1,3. 75-89%,2. 50-64,1-2 mocks,0,299
+UG0761,Isha Kapoor,Female,23,Ahmedabad,B.Com,Data Science,2024-01-28,Jan-2024,72.1,70.5,14,3,85.5,2,Placed,Infosys,BI Developer,7.9,2024-09-21,1,2. 60-74%,3. 65-79,3-5 mocks,0,237
+UG0762,Rohan Menon,Male,24,Bengaluru,BBA,Full Stack Development,2024-07-14,Jul-2024,78.3,68.5,17,4,92.0,7,Placed,Amazon,Backend Developer,9.7,2025-05-19,1,3. 75-89%,3. 65-79,3-5 mocks,0,309
+UG0763,Ankit Sharma,Male,24,Kolkata,B.Com,Data Science,2024-01-12,Jan-2024,65.7,55.5,18,2,53.2,1,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0764,Siddharth Bansal,Male,24,Delhi,B.Sc,Data Science,2024-01-10,Jan-2024,88.8,78.9,16,3,68.0,9,Placed,Cognizant,Data Analyst,8.2,2024-11-01,1,3. 75-89%,3. 65-79,3-5 mocks,0,296
+UG0765,Pooja Patel,Female,,Chennai,B.Com,Full Stack Development,2024-07-15,Jul-2024,85.6,78.7,17,2,87.8,10,Placed,Razorpay,Software Developer,9.1,2025-05-11,1,3. 75-89%,3. 65-79,1-2 mocks,0,300
+UG0766,Sanjay Mehta,Male,,Hyderabad,B.Tech,Data Science,2024-07-20,Jul-2024,74.5,63.2,13,2,58.9,2,Placed,Deloitte,Business Analyst,6.4,2025-06-23,1,2. 60-74%,2. 50-64,1-2 mocks,0,338
+UG0767,Karan Singh,Male,20,Mumbai,B.Com,Data Science,2024-07-09,Jul-2024,64.0,52.2,11,0,33.0,3,Not Placed,,,,,0,2. 60-74%,2. 50-64,0 mocks,1,
+UG0768,Aarav Patel,Male,23,Bengaluru,M.Tech,Digital Marketing,2024-01-23,Jan-2024,73.0,56.5,13,2,50.0,7,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0769,Aarav Malhotra,Male,26,Bengaluru,B.Tech,Full Stack Development,2024-10-16,Oct-2024,80.1,,18,3,46.8,7,Placed,Tech Mahindra,Full Stack Developer,6.4,2025-08-07,1,3. 75-89%,Unknown,3-5 mocks,0,295
+UG0770,Isha Mishra,Female,20,Bengaluru,BBA,Cybersecurity,2024-10-23,Oct-2024,60.1,,11,0,,0,Not Placed,,,,,0,2. 60-74%,Unknown,0 mocks,0,
+UG0771,Harsh Sharma,Male,24,Pune,MBA,Cybersecurity,2024-04-17,Apr-2024,67.0,58.6,18,1,60.0,3,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0772,Karan Mehta,Male,,Delhi,B.Tech,Digital Marketing,2024-10-10,Oct-2024,64.9,42.6,14,1,34.7,0,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,1,
+UG0773,Priya Patel,Female,24,Mumbai,B.Sc,Cybersecurity,2024-01-08,Jan-2024,83.1,72.1,15,2,76.2,7,Placed,TCS,Security Analyst,7.3,2024-10-23,1,3. 75-89%,3. 65-79,1-2 mocks,0,289
+UG0774,Tanvi Ansari,Female,,Chennai,MBA,Cloud & DevOps,2024-07-19,Jul-2024,81.3,53.0,16,3,65.5,6,Placed,Capgemini,Site Reliability Engineer,7.0,2025-07-29,1,3. 75-89%,2. 50-64,3-5 mocks,0,375
+UG0775,Arjun Desai,Male,28,Chennai,M.Tech,Full Stack Development,2024-10-18,Oct-2024,57.4,41.0,10,0,31.1,0,Not Placed,,,,,0,1. Below 60%,1. Below 50,0 mocks,1,
+UG0776,Sneha Khan,Female,25,Hyderabad,B.Tech,Digital Marketing,2024-10-24,Oct-2024,76.3,69.7,17,2,72.3,5,Not Placed,,,,,0,3. 75-89%,3. 65-79,1-2 mocks,0,
+UG0777,Sakshi Rao,Female,21,Jaipur,B.Tech,Data Science,2024-10-25,Oct-2024,,56.2,13,2,56.1,6,Not Placed,,,,,0,Unknown,2. 50-64,1-2 mocks,0,
+UG0778,Manish Ansari,Male,26,Delhi,B.Com,Digital Marketing,2024-04-11,Apr-2024,,71.1,12,3,71.2,6,Not Placed,,,,,0,Unknown,3. 65-79,3-5 mocks,0,
+UG0779,Komal Singh,Female,22,Noida,B.Tech,Full Stack Development,2024-10-13,Oct-2024,77.1,55.4,14,1,69.6,5,Not Placed,,,,,0,3. 75-89%,2. 50-64,1-2 mocks,0,
+UG0780,Sakshi Ansari,Female,22,Bengaluru,B.Tech,Data Science,2024-07-12,Jul-2024,73.3,54.0,16,1,45.4,3,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0781,Amit Pandey,Male,25,Kolkata,B.Tech,Data Science,2024-01-10,Jan-2024,71.7,58.1,17,2,45.0,1,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0782,Priya Desai,Female,23,Lucknow,B.Tech,Cybersecurity,2024-01-08,Jan-2024,67.9,62.8,16,1,50.3,4,Placed,Deloitte,SOC Analyst,7.4,2024-09-05,1,2. 60-74%,2. 50-64,1-2 mocks,0,241
+UG0783,Deepak Joshi,Male,26,Noida,BCA,Full Stack Development,2024-07-09,Jul-2024,72.9,63.8,16,1,58.2,5,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0784,Sakshi Agarwal,Female,22,Pune,BCA,Data Science,2024-07-19,Jul-2024,76.6,60.0,,1,58.6,6,Not Placed,,,,,0,3. 75-89%,2. 50-64,1-2 mocks,0,
+UG0785,Ananya Verma,Female,22,Pune,BCA,Data Science,2024-04-11,Apr-2024,68.9,58.2,15,2,58.3,6,Placed,Mu Sigma,Data Analyst,6.7,2025-01-14,1,2. 60-74%,2. 50-64,1-2 mocks,0,278
+UG0786,Kunal Bansal,Male,22,Delhi,B.Com,Full Stack Development,2024-10-11,Oct-2024,67.9,62.2,11,1,46.5,4,Placed,Cognizant,Frontend Developer,6.9,2025-09-04,1,2. 60-74%,2. 50-64,1-2 mocks,0,328
+UG0787,Nisha Bose,Female,23,Chennai,B.Sc,Cloud & DevOps,2024-07-10,Jul-2024,75.1,53.0,11,2,51.5,7,Placed,TCS,Cloud Engineer,7.8,2025-05-07,1,3. 75-89%,2. 50-64,1-2 mocks,0,301
+UG0788,Arjun Khan,Male,27,Kolkata,B.Tech,Cloud & DevOps,2024-04-23,Apr-2024,100.0,89.5,20,5,102.2,9,Placed,Amazon,DevOps Engineer,11.3,2024-11-16,1,4. 90%+,4. 80+,3-5 mocks,0,207
+UG0789,Sakshi Gupta,Female,26,Lucknow,B.Tech,Full Stack Development,2024-04-21,Apr-2024,64.1,52.2,11,0,45.7,1,Not Placed,,,,,0,2. 60-74%,2. 50-64,0 mocks,1,
+UG0790,Sneha Kapoor,Female,28,Hyderabad,B.Tech,Data Science,2024-07-28,Jul-2024,73.1,56.2,14,1,54.7,5,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0791,Ankit Patel,Male,30,Bengaluru,B.Tech,Data Science,2024-07-10,Jul-2024,100.0,93.2,20,5,123.8,11,Placed,Cognizant,Business Analyst,10.0,2025-02-03,1,4. 90%+,4. 80+,3-5 mocks,0,208
+UG0792,Aditya Patel,Male,21,Pune,B.Tech,Full Stack Development,2024-07-12,Jul-2024,,56.5,18,3,48.3,7,Placed,Tech Mahindra,Full Stack Developer,6.9,2025-04-25,1,Unknown,2. 50-64,3-5 mocks,0,287
+UG0793,Siddharth Pandey,Male,24,Bengaluru,B.Tech,Cloud & DevOps,2024-04-17,Apr-2024,64.5,50.9,,1,38.3,0,Placed,Tech Mahindra,Systems Engineer,6.7,2024-12-22,1,2. 60-74%,2. 50-64,1-2 mocks,1,249
+UG0794,Mohit Yadav,Male,21,Mumbai,B.Tech,Digital Marketing,2024-07-21,Jul-2024,88.7,78.1,,3,78.1,10,Placed,Zomato,Digital Marketing Executive,4.8,2025-07-18,1,3. 75-89%,3. 65-79,3-5 mocks,0,362
+UG0795,Harsh Das,Male,,Delhi,BCA,Full Stack Development,2024-07-10,Jul-2024,68.8,,14,2,31.9,5,Not Placed,,,,,0,2. 60-74%,Unknown,1-2 mocks,0,
+UG0796,Ankit Ansari,Male,22,Kolkata,BCA,Digital Marketing,2024-10-11,Oct-2024,89.0,75.2,17,5,85.9,6,Placed,Publicis,Digital Marketing Executive,7.9,2025-09-28,1,3. 75-89%,3. 65-79,3-5 mocks,0,352
+UG0797,Nikhil Chatterjee,Male,21,Mumbai,MBA,Full Stack Development,2024-01-16,Jan-2024,68.7,67.2,14,2,41.8,3,Placed,Infosys,Full Stack Developer,6.3,2024-08-05,1,2. 60-74%,3. 65-79,1-2 mocks,0,202
+UG0798,Deepak Pandey,Male,21,Bengaluru,B.Com,Full Stack Development,2024-07-08,Jul-2024,71.1,61.7,13,1,61.7,6,Placed,Cognizant,Software Developer,7.7,2025-07-03,1,2. 60-74%,2. 50-64,1-2 mocks,0,360
+UG0799,Tanvi Singh,Female,24,Bengaluru,BCA,Full Stack Development,2024-04-16,Apr-2024,91.9,78.2,18,2,91.6,6,Not Placed,,,,,0,4. 90%+,3. 65-79,1-2 mocks,0,
+UG0800,Neha Bansal,Female,21,Noida,B.Tech,Digital Marketing,2024-01-23,Jan-2024,80.7,63.6,20,3,48.6,11,Placed,Publicis,Content Strategist,4.7,2024-12-18,1,3. 75-89%,2. 50-64,3-5 mocks,0,330
+UG0801,Swati Desai,Female,26,Chennai,BCA,Full Stack Development,2024-07-19,Jul-2024,87.5,74.2,18,2,81.2,6,Placed,HCLTech,Software Developer,8.3,2025-06-29,1,3. 75-89%,3. 65-79,1-2 mocks,0,345
+UG0802,Rahul Bose,Male,22,Bengaluru,B.Tech,Cybersecurity,2024-07-17,Jul-2024,82.9,69.3,17,2,64.6,9,Placed,TCS,GRC Analyst,6.8,2025-05-04,1,3. 75-89%,3. 65-79,1-2 mocks,0,291
+UG0803,Sakshi Saxena,Female,31,Bengaluru,B.Sc,Full Stack Development,2024-07-18,Jul-2024,73.1,58.7,13,1,45.5,4,Placed,Flipkart,Frontend Developer,9.4,2025-03-22,1,2. 60-74%,2. 50-64,1-2 mocks,0,247
+UG0804,Isha Bose,Female,23,Pune,B.Sc,Data Science,2024-10-26,Oct-2024,81.4,68.6,18,4,64.8,9,Placed,Mu Sigma,BI Developer,6.7,2025-10-10,1,3. 75-89%,3. 65-79,3-5 mocks,0,349
+UG0805,Harsh Chopra,Male,24,Mumbai,B.Sc,Data Science,2024-04-18,Apr-2024,85.1,70.0,19,3,82.9,6,Placed,Genpact,Business Analyst,7.2,2025-04-24,1,3. 75-89%,3. 65-79,3-5 mocks,0,371
+UG0806,Pranav Das,Male,21,Pune,B.Tech,Full Stack Development,2024-01-19,Jan-2024,81.7,67.0,18,3,57.8,5,Placed,Tech Mahindra,Full Stack Developer,8.4,2024-09-19,1,3. 75-89%,3. 65-79,3-5 mocks,0,244
+UG0807,Tanvi Desai,Female,28,Hyderabad,B.Com,Full Stack Development,2024-04-27,Apr-2024,95.4,86.0,20,2,77.5,10,Placed,Infosys,Backend Developer,8.9,2025-01-05,1,4. 90%+,4. 80+,1-2 mocks,0,253
+UG0808,Arjun Kapoor,Male,27,Jaipur,BBA,Full Stack Development,2024-04-11,Apr-2024,80.4,73.6,18,3,89.7,8,Placed,Cognizant,Software Developer,8.2,2024-12-01,1,3. 75-89%,3. 65-79,3-5 mocks,0,234
+UG0809,Yash Kapoor,Male,25,Mumbai,B.Com,Digital Marketing,2024-07-10,Jul-2024,77.3,66.0,,1,61.8,8,Placed,Dentsu,Performance Marketer,6.4,2025-03-25,1,3. 75-89%,3. 65-79,1-2 mocks,0,258
+UG0810,Divya Malhotra,Female,20,Chennai,BCA,Data Science,2024-10-16,Oct-2024,71.5,75.8,15,2,57.7,4,Not Placed,,,,,0,2. 60-74%,3. 65-79,1-2 mocks,0,
+UG0811,Rohan Jain,Male,25,Bengaluru,B.Sc,Digital Marketing,2024-07-14,Jul-2024,77.5,60.8,15,4,51.5,5,Not Placed,,,,,0,3. 75-89%,2. 50-64,3-5 mocks,0,
+UG0812,Kunal Gupta,Male,21,Jaipur,B.Tech,Digital Marketing,2024-01-12,Jan-2024,62.7,56.9,14,2,42.7,5,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,1,
+UG0813,Sneha Chopra,Female,28,Lucknow,B.Com,Full Stack Development,2024-04-10,Apr-2024,72.8,,13,2,45.2,3,Placed,Wipro,Full Stack Developer,7.1,2024-11-06,1,2. 60-74%,Unknown,1-2 mocks,0,210
+UG0814,Sneha Gupta,Female,26,Kolkata,BCA,Full Stack Development,2024-01-26,Jan-2024,84.6,72.1,15,5,65.8,7,Placed,Wipro,Full Stack Developer,8.6,2024-09-25,1,3. 75-89%,3. 65-79,3-5 mocks,0,243
+UG0815,Yash Singh,Male,24,Hyderabad,B.Tech,Data Science,2024-07-20,Jul-2024,67.2,65.8,13,,45.8,4,Not Placed,,,,,0,2. 60-74%,3. 65-79,Unknown,0,
+UG0816,Aditi Menon,Female,20,Mumbai,B.Tech,Full Stack Development,2024-01-22,Jan-2024,82.2,65.0,13,4,61.5,6,Placed,HCLTech,Backend Developer,8.0,2024-12-03,1,3. 75-89%,3. 65-79,3-5 mocks,0,316
+UG0817,Pooja Yadav,Female,,Gurugram,MBA,Cloud & DevOps,2024-07-10,Jul-2024,85.0,73.2,19,1,49.4,5,Placed,Capgemini,Cloud Engineer,7.3,2025-02-05,1,3. 75-89%,3. 65-79,1-2 mocks,0,210
+UG0818,Vivaan Mishra,Male,26,Kolkata,BCA,Cybersecurity,2024-10-14,Oct-2024,88.0,74.3,16,3,69.3,5,Placed,Deloitte,Network Security Engineer,6.8,2025-06-28,1,3. 75-89%,3. 65-79,3-5 mocks,0,257
+UG0819,Swati Yadav,Female,27,Mumbai,B.Sc,Digital Marketing,2024-07-21,Jul-2024,82.5,65.0,16,2,73.4,6,Placed,Cognizant,Performance Marketer,6.4,2025-03-09,1,3. 75-89%,3. 65-79,1-2 mocks,0,231
+UG0820,Harsh Jain,Male,27,Hyderabad,BCA,Data Science,2024-04-19,Apr-2024,73.1,63.0,14,3,,6,Not Placed,,,,,0,2. 60-74%,2. 50-64,3-5 mocks,0,
+UG0821,Arjun Bose,Male,20,Hyderabad,B.Sc,Digital Marketing,2024-04-22,Apr-2024,56.9,54.8,11,1,24.8,2,Not Placed,,,,,0,1. Below 60%,2. 50-64,1-2 mocks,1,
+UG0822,Aditi Bansal,Female,25,Gurugram,B.Sc,Digital Marketing,2024-07-22,Jul-2024,92.3,88.2,18,4,94.9,11,Placed,WPP,Digital Marketing Executive,3.9,2025-06-03,1,4. 90%+,4. 80+,3-5 mocks,0,316
+UG0823,Yash Bansal,Male,27,Chennai,B.Tech,Full Stack Development,2024-07-16,Jul-2024,71.8,55.0,14,3,66.0,7,Not Placed,,,,,0,2. 60-74%,2. 50-64,3-5 mocks,0,
+UG0824,Priya Joshi,Female,20,Chennai,B.Sc,Cloud & DevOps,2024-01-24,Jan-2024,72.3,61.3,14,2,41.8,5,Placed,Wipro,Cloud Engineer,7.9,2024-10-30,1,2. 60-74%,2. 50-64,1-2 mocks,0,280
+UG0825,Ritika Joshi,Female,24,Chennai,B.Com,Data Science,2024-10-12,Oct-2024,71.3,60.5,,2,53.1,3,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0826,Manish Singh,Male,25,Mumbai,B.Tech,Data Science,2024-04-09,Apr-2024,70.7,54.6,13,2,40.7,2,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0827,Komal Ansari,Female,23,Delhi,B.Com,Data Science,2024-04-27,Apr-2024,93.4,94.1,20,2,80.4,12,Placed,Accenture,BI Developer,10.0,2025-04-14,1,4. 90%+,4. 80+,1-2 mocks,0,352
+UG0828,Rahul Patel,Male,20,Bengaluru,B.Tech,Data Science,2024-01-08,Jan-2024,84.9,79.6,13,3,90.3,5,Placed,EY,BI Developer,10.0,2024-10-31,1,3. 75-89%,3. 65-79,3-5 mocks,0,297
+UG0829,Simran Iyer,Female,23,Gurugram,B.Com,Cloud & DevOps,2024-04-13,Apr-2024,77.7,68.0,15,3,63.4,6,Not Placed,,,,,0,3. 75-89%,3. 65-79,3-5 mocks,0,
+UG0830,Arjun Malhotra,Male,23,Hyderabad,BCA,Full Stack Development,2024-04-10,Apr-2024,74.3,69.0,14,3,45.7,6,Placed,Infosys,Software Developer,7.7,2024-11-03,1,2. 60-74%,3. 65-79,3-5 mocks,0,207
+UG0831,Swati Malhotra,Female,24,Hyderabad,BCA,Data Science,2024-04-12,Apr-2024,81.4,67.6,17,4,85.6,5,Not Placed,,,,,0,3. 75-89%,3. 65-79,3-5 mocks,0,
+UG0832,Arjun Rao,Male,23,Mumbai,BCA,Full Stack Development,2024-07-16,Jul-2024,84.1,69.9,14,2,70.7,3,Placed,Infosys,Backend Developer,7.1,2025-06-29,1,3. 75-89%,3. 65-79,1-2 mocks,0,348
+UG0833,Siddharth Mishra,Male,23,Mumbai,M.Tech,Full Stack Development,2024-04-10,Apr-2024,,50.9,14,2,36.9,3,Not Placed,,,,,0,Unknown,2. 50-64,1-2 mocks,0,
+UG0834,Isha Menon,Female,24,Pune,B.Sc,Full Stack Development,2024-10-16,Oct-2024,72.9,64.0,14,2,52.0,5,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0835,Tanvi Bansal,Female,25,Mumbai,B.Com,Data Science,2024-10-26,Oct-2024,73.3,64.4,17,2,57.1,3,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0836,Sanjay Rao,Male,23,Bengaluru,B.Com,Digital Marketing,2024-01-10,Jan-2024,80.7,75.2,17,2,62.2,8,Not Placed,,,,,0,3. 75-89%,3. 65-79,1-2 mocks,0,
+UG0837,Ritika Pandey,Female,23,Kolkata,B.Tech,Data Science,2024-01-27,Jan-2024,77.5,61.0,13,2,79.1,5,Placed,KPMG,Data Analyst,7.7,2025-02-11,1,3. 75-89%,2. 50-64,1-2 mocks,0,381
+UG0838,Swati Sharma,Female,24,Delhi,B.Tech,Cloud & DevOps,2024-10-15,Oct-2024,77.2,64.3,14,3,78.2,5,Placed,Tech Mahindra,Systems Engineer,8.9,2025-06-13,1,3. 75-89%,2. 50-64,3-5 mocks,0,241
+UG0839,Ankit Thakur,Male,20,Delhi,B.Sc,Data Science,2024-10-19,Oct-2024,76.8,59.6,17,2,50.6,4,Not Placed,,,,,0,3. 75-89%,2. 50-64,1-2 mocks,0,
+UG0840,Siddharth Sharma,Male,25,Hyderabad,B.Tech,Digital Marketing,2024-10-16,Oct-2024,78.8,67.1,13,2,64.0,8,Not Placed,,,,,0,3. 75-89%,3. 65-79,1-2 mocks,0,
+UG0841,Karan Mehta,Male,24,Gurugram,B.Tech,Cloud & DevOps,2024-01-14,Jan-2024,69.6,,14,1,46.8,3,Not Placed,,,,,0,2. 60-74%,Unknown,1-2 mocks,0,
+UG0842,Shreya Thakur,Female,24,Delhi,B.Sc,Data Science,2024-01-10,Jan-2024,71.1,62.0,14,2,35.8,6,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0843,Harsh Malhotra,Male,26,Kolkata,BCA,Data Science,2024-01-20,Jan-2024,73.1,53.9,14,0,62.5,2,Not Placed,,,,,0,2. 60-74%,2. 50-64,0 mocks,0,
+UG0844,Aarav Reddy,Male,20,Jaipur,B.Tech,Cybersecurity,2024-10-26,Oct-2024,72.1,39.0,20,1,42.8,5,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,0,
+UG0845,Rohan Mishra,Male,20,Chennai,BBA,Full Stack Development,2024-07-18,Jul-2024,88.4,66.4,17,2,72.1,7,Placed,TCS,Backend Developer,7.0,2025-02-05,1,3. 75-89%,3. 65-79,1-2 mocks,0,202
+UG0846,Nisha Gupta,Female,25,Hyderabad,B.Sc,Digital Marketing,2024-04-20,Apr-2024,64.1,52.4,14,2,48.7,3,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,1,
+UG0847,Rohan Desai,Male,24,Kolkata,B.Com,Data Science,2024-07-21,Jul-2024,73.4,44.1,13,1,68.4,2,Placed,Genpact,BI Developer,4.9,2025-02-27,1,2. 60-74%,1. Below 50,1-2 mocks,0,221
+UG0848,Ananya Gupta,Female,24,Hyderabad,B.Tech,Data Science,2024-01-16,Jan-2024,86.0,75.0,18,3,82.9,5,Placed,Infosys,Business Analyst,7.7,2024-12-18,1,3. 75-89%,3. 65-79,3-5 mocks,0,337
+UG0849,Deepak Nair,Male,23,Delhi,B.Sc,Full Stack Development,2024-07-10,Jul-2024,70.9,48.4,16,2,54.1,1,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,0,
+UG0850,Nisha Bose,Female,26,Hyderabad,B.Tech,Cloud & DevOps,2024-01-18,Jan-2024,68.9,70.8,13,1,,3,Placed,Wipro,Systems Engineer,5.9,2025-01-14,1,2. 60-74%,3. 65-79,1-2 mocks,0,362
+UG0851,Pranav Kapoor,Male,26,Delhi,BCA,Data Science,2024-07-26,Jul-2024,61.7,64.9,12,1,40.6,4,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0852,Karan Malhotra,Male,25,Bengaluru,B.Tech,Cloud & DevOps,2024-07-14,Jul-2024,84.5,65.8,15,3,61.6,5,Placed,Wipro,DevOps Engineer,7.4,2025-02-15,1,3. 75-89%,3. 65-79,3-5 mocks,0,216
+UG0853,Shreya Desai,Female,23,Delhi,MBA,Digital Marketing,2024-07-26,Jul-2024,85.9,73.9,15,3,76.9,3,Placed,WPP,Performance Marketer,4.6,2025-04-11,1,3. 75-89%,3. 65-79,3-5 mocks,0,259
+UG0854,Meera Rao,Female,20,Bengaluru,B.Tech,Data Science,2024-04-25,Apr-2024,76.6,65.4,17,2,75.2,5,Not Placed,,,,,0,3. 75-89%,3. 65-79,1-2 mocks,0,
+UG0855,Mohit Pandey,Male,26,Delhi,BCA,Data Science,2024-10-12,Oct-2024,83.4,67.0,16,2,88.7,5,Placed,Fractal Analytics,BI Developer,11.8,2025-08-28,1,3. 75-89%,3. 65-79,1-2 mocks,0,320
+UG0856,Aditya Saxena,Male,27,Pune,B.Tech,Data Science,2024-07-20,Jul-2024,73.5,75.0,10,1,43.5,4,Not Placed,,,,,0,2. 60-74%,3. 65-79,1-2 mocks,0,
+UG0857,Priya Patel,Female,26,Jaipur,BCA,Full Stack Development,2024-01-23,Jan-2024,75.9,54.4,19,2,46.7,4,Not Placed,,,,,0,3. 75-89%,2. 50-64,1-2 mocks,0,
+UG0858,Kavya Rao,Female,22,Bengaluru,B.Sc,Digital Marketing,2024-01-18,Jan-2024,66.4,,12,2,56.6,6,Not Placed,,,,,0,2. 60-74%,Unknown,1-2 mocks,0,
+UG0859,Ankit Verma,Male,26,Pune,B.Tech,Full Stack Development,2024-07-22,Jul-2024,84.4,71.5,16,2,83.4,10,Placed,Wipro,Software Developer,8.1,2025-06-15,1,3. 75-89%,3. 65-79,1-2 mocks,0,328
+UG0860,Aditya Mehta,Male,26,Hyderabad,B.Tech,Data Science,2024-04-27,Apr-2024,84.0,78.3,20,4,73.6,10,Placed,Accenture,BI Developer,11.7,2025-02-05,1,3. 75-89%,3. 65-79,3-5 mocks,0,284
+UG0861,Sakshi Jain,Female,28,Bengaluru,B.Tech,Digital Marketing,2024-01-21,Jan-2024,65.4,35.8,13,2,37.8,1,Placed,WPP,Content Strategist,3.3,2024-09-13,1,2. 60-74%,1. Below 50,1-2 mocks,0,236
+UG0862,Tanvi Khan,Female,22,Mumbai,B.Tech,Digital Marketing,2024-01-25,Jan-2024,81.5,61.0,,,51.5,3,Placed,WPP,Content Strategist,5.6,2024-12-30,1,3. 75-89%,2. 50-64,Unknown,0,340
+UG0863,Ritika Chatterjee,Female,23,Bengaluru,M.Tech,Full Stack Development,2024-01-24,Jan-2024,73.0,59.4,12,2,35.7,6,Placed,Infosys,Backend Developer,5.0,2025-01-08,1,2. 60-74%,2. 50-64,1-2 mocks,0,350
+UG0864,Yash Mehta,Male,26,Mumbai,B.Sc,Full Stack Development,2024-04-25,Apr-2024,64.1,46.6,10,2,31.1,2,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,1,
+UG0865,Rahul Rao,Male,24,Mumbai,B.Tech,Data Science,2024-07-25,Jul-2024,80.1,70.1,16,4,53.7,7,Placed,Fractal Analytics,Business Analyst,11.2,2025-08-09,1,3. 75-89%,3. 65-79,3-5 mocks,0,380
+UG0866,Anjali Singh,Female,21,Delhi,M.Tech,Digital Marketing,2024-01-12,Jan-2024,67.8,65.6,14,2,52.9,5,Placed,Cognizant,SEO Analyst,5.8,2024-11-24,1,2. 60-74%,3. 65-79,1-2 mocks,0,317
+UG0867,Aditi Bose,Female,25,Hyderabad,B.Tech,Full Stack Development,2024-07-08,Jul-2024,61.3,44.0,13,0,33.1,6,Not Placed,,,,,0,2. 60-74%,1. Below 50,0 mocks,1,
+UG0868,Neha Joshi,Female,26,Bengaluru,B.Sc,Full Stack Development,2024-04-11,Apr-2024,62.8,59.3,12,0,25.6,4,Not Placed,,,,,0,2. 60-74%,2. 50-64,0 mocks,1,
+UG0869,Mohit Khan,Male,24,Bengaluru,B.Com,Data Science,2024-04-13,Apr-2024,56.0,37.0,11,2,24.2,4,Not Placed,,,,,0,1. Below 60%,1. Below 50,1-2 mocks,1,
+UG0870,Deepak Jain,Male,25,Bengaluru,MBA,Digital Marketing,2024-01-22,Jan-2024,67.9,66.6,10,3,52.1,4,Not Placed,,,,,0,2. 60-74%,3. 65-79,3-5 mocks,0,
+UG0871,Shreya Verma,Female,23,Pune,B.Com,Digital Marketing,2024-10-17,Oct-2024,78.5,63.0,17,1,53.0,5,Not Placed,,,,,0,3. 75-89%,2. 50-64,1-2 mocks,0,
+UG0872,Amit Das,Male,28,Delhi,B.Sc,Full Stack Development,2024-10-16,Oct-2024,69.3,50.3,14,1,31.9,3,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0873,Ritika Verma,Female,22,Pune,M.Tech,Cloud & DevOps,2024-04-08,Apr-2024,77.5,67.7,19,2,73.9,3,Not Placed,,,,,0,3. 75-89%,3. 65-79,1-2 mocks,0,
+UG0874,Aarav Nair,Male,22,Mumbai,B.Tech,Cloud & DevOps,2024-01-22,Jan-2024,72.9,62.1,15,3,69.4,8,Placed,Infosys,Cloud Engineer,7.5,2024-09-11,1,2. 60-74%,2. 50-64,3-5 mocks,0,233
+UG0875,Shreya Nair,Female,24,Bengaluru,M.Tech,Data Science,2024-01-15,Jan-2024,78.2,70.6,14,2,72.8,8,Placed,Accenture,Junior Data Scientist,7.9,2024-07-25,1,3. 75-89%,3. 65-79,1-2 mocks,0,192
+UG0876,Pooja Rao,Female,26,Jaipur,BBA,Digital Marketing,2024-01-23,Jan-2024,81.3,55.5,16,0,50.2,4,Not Placed,,,,,0,3. 75-89%,2. 50-64,0 mocks,0,
+UG0877,Siddharth Joshi,Male,20,Bengaluru,MBA,Full Stack Development,2024-10-09,Oct-2024,71.8,52.9,14,3,43.0,6,Placed,TCS,Full Stack Developer,6.5,2025-05-05,1,2. 60-74%,2. 50-64,3-5 mocks,0,208
+UG0878,Harsh Singh,Male,21,Bengaluru,B.Tech,Cybersecurity,2024-01-14,Jan-2024,75.5,59.6,16,3,41.8,4,Placed,Accenture,GRC Analyst,6.2,2025-01-07,1,3. 75-89%,2. 50-64,3-5 mocks,0,359
+UG0879,Ananya Khan,Female,,Bengaluru,B.Tech,Data Science,2024-10-08,Oct-2024,65.7,41.8,13,,33.4,0,Placed,Mu Sigma,BI Developer,6.3,2025-04-20,1,2. 60-74%,1. Below 50,Unknown,0,194
+UG0880,Tanvi Reddy,,24,Lucknow,BCA,Data Science,2024-07-13,Jul-2024,76.0,,13,3,66.8,8,Placed,Mu Sigma,BI Developer,7.1,2025-06-20,1,3. 75-89%,Unknown,3-5 mocks,0,342
+UG0881,Rohan Das,Male,21,Pune,B.Sc,Full Stack Development,2024-04-27,Apr-2024,63.9,45.8,10,2,31.9,1,Placed,Tech Mahindra,Frontend Developer,6.8,2025-05-12,1,2. 60-74%,1. Below 50,1-2 mocks,1,380
+UG0882,Swati Kulkarni,Female,23,Pune,B.Sc,Data Science,2024-10-17,Oct-2024,85.6,70.6,18,2,70.8,6,Placed,Fractal Analytics,Junior Data Scientist,11.4,2025-10-21,1,3. 75-89%,3. 65-79,1-2 mocks,0,369
+UG0883,Isha Ansari,Female,26,Lucknow,MBA,Digital Marketing,2024-01-17,Jan-2024,74.4,61.9,18,1,49.1,5,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0884,Sanjay Chopra,Male,22,Bengaluru,BCA,Full Stack Development,2024-07-13,Jul-2024,86.2,75.4,17,3,91.2,8,Placed,Tech Mahindra,Frontend Developer,6.6,2025-02-07,1,3. 75-89%,3. 65-79,3-5 mocks,0,209
+UG0885,Manish Gupta,Male,25,Lucknow,B.Tech,Data Science,2024-01-13,Jan-2024,65.8,62.5,15,0,48.5,5,Not Placed,,,,,0,2. 60-74%,2. 50-64,0 mocks,0,
+UG0886,Varun Bansal,Male,23,Mumbai,B.Sc,Full Stack Development,2024-10-21,Oct-2024,69.5,42.3,16,1,37.2,5,Placed,Flipkart,Backend Developer,7.6,2025-07-11,1,2. 60-74%,1. Below 50,1-2 mocks,0,263
+UG0887,Vivaan Bose,Male,26,Pune,B.Tech,Cloud & DevOps,2024-07-28,Jul-2024,79.2,70.0,16,2,62.4,7,Not Placed,,,,,0,3. 75-89%,3. 65-79,1-2 mocks,0,
+UG0888,Aarav Chatterjee,Male,25,Delhi,B.Tech,Cloud & DevOps,2024-01-23,Jan-2024,86.5,75.9,16,3,78.5,6,Placed,Wipro,Systems Engineer,8.9,2024-11-04,1,3. 75-89%,3. 65-79,3-5 mocks,0,286
+UG0889,Aditya Bansal,Male,22,Delhi,B.Tech,Full Stack Development,2024-10-22,Oct-2024,91.0,86.2,19,3,101.4,9,Placed,HCLTech,Backend Developer,9.7,2025-10-31,1,4. 90%+,4. 80+,3-5 mocks,0,374
+UG0890,Meera Mishra,Female,24,Jaipur,BBA,Data Science,2024-01-17,Jan-2024,77.3,67.8,18,1,62.3,2,Placed,EY,Business Analyst,8.2,2025-01-28,1,3. 75-89%,3. 65-79,1-2 mocks,0,377
+UG0891,Yash Mishra,Male,27,Bengaluru,B.Com,Data Science,2024-01-10,Jan-2024,96.0,82.0,20,2,97.7,11,Placed,Mu Sigma,BI Developer,9.4,2025-01-15,1,4. 90%+,4. 80+,1-2 mocks,0,371
+UG0892,Nisha Kulkarni,Female,,Lucknow,B.Sc,Cloud & DevOps,2024-10-22,Oct-2024,73.9,60.8,16,2,59.6,2,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0893,Yash Joshi,Male,20,Delhi,B.Tech,Digital Marketing,2024-04-24,Apr-2024,82.3,70.6,16,3,76.0,6,Not Placed,,,,,0,3. 75-89%,3. 65-79,3-5 mocks,0,
+UG0894,Arjun Das,Male,26,Chennai,BCA,Full Stack Development,2024-10-17,Oct-2024,62.6,56.3,12,0,54.8,1,Not Placed,,,,,0,2. 60-74%,2. 50-64,0 mocks,1,
+UG0895,Ananya Kapoor,Female,21,Lucknow,BBA,Cloud & DevOps,2024-07-09,Jul-2024,81.8,56.3,16,3,68.4,4,Placed,Amazon,Systems Engineer,10.5,2025-04-04,1,3. 75-89%,2. 50-64,3-5 mocks,0,269
+UG0896,Kavya Menon,Female,28,Bengaluru,MBA,Data Science,2024-07-22,Jul-2024,58.5,41.9,12,0,8.0,1,Not Placed,,,,,0,1. Below 60%,1. Below 50,0 mocks,1,
+UG0897,Ankit Chatterjee,Male,27,Jaipur,BCA,Digital Marketing,2024-04-27,Apr-2024,65.4,50.5,15,1,35.3,2,Placed,Publicis,Digital Marketing Executive,5.5,2025-04-26,1,2. 60-74%,2. 50-64,1-2 mocks,0,364
+UG0898,Manish Gupta,Male,25,Pune,BBA,Data Science,2024-01-12,Jan-2024,79.0,65.2,11,1,81.7,8,Placed,Cognizant,Business Analyst,7.0,2024-12-08,1,3. 75-89%,3. 65-79,1-2 mocks,0,331
+UG0899,Yash Bansal,Male,24,Chennai,B.Sc,Data Science,2024-10-10,Oct-2024,63.8,47.0,13,2,29.5,3,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,1,
+UG0900,Arjun Iyer,Male,23,Bengaluru,B.Sc,Full Stack Development,2024-01-23,Jan-2024,75.7,,15,1,78.0,5,Not Placed,,,,,0,3. 75-89%,Unknown,1-2 mocks,0,
+UG0901,Yash Mishra,Male,26,Hyderabad,BBA,Full Stack Development,2024-07-14,Jul-2024,90.3,80.8,15,,71.9,6,Placed,Tech Mahindra,Frontend Developer,9.1,2025-04-22,1,4. 90%+,4. 80+,Unknown,0,282
+UG0902,Varun Ansari,Male,23,Chennai,B.Sc,Cybersecurity,2024-04-23,Apr-2024,71.7,76.9,16,1,42.3,7,Placed,Deloitte,GRC Analyst,7.7,2025-01-01,1,2. 60-74%,3. 65-79,1-2 mocks,0,253
+UG0903,Aditya Das,Male,25,Hyderabad,B.Sc,Full Stack Development,2024-01-22,Jan-2024,,59.7,11,1,,5,Placed,Cognizant,Full Stack Developer,6.8,2024-10-02,1,Unknown,2. 50-64,1-2 mocks,0,254
+UG0904,Nikhil Desai,Male,26,Bengaluru,B.Tech,Cloud & DevOps,2024-07-13,Jul-2024,70.6,54.4,13,3,41.8,2,Placed,Amazon,Cloud Engineer,10.7,2025-05-27,1,2. 60-74%,2. 50-64,3-5 mocks,0,318
+UG0905,Meera Iyer,Female,23,Mumbai,B.Sc,Digital Marketing,2024-10-07,Oct-2024,64.2,56.2,17,2,,2,Placed,Genpact,Content Strategist,3.0,2025-05-25,1,2. 60-74%,2. 50-64,1-2 mocks,1,230
+UG0906,Meera Rao,Female,22,Noida,BCA,Digital Marketing,2024-07-19,Jul-2024,80.2,65.9,18,3,,6,Placed,Zomato,Performance Marketer,4.3,2025-04-30,1,3. 75-89%,3. 65-79,3-5 mocks,0,285
+UG0907,Karan Gupta,Male,21,Bengaluru,BCA,Cybersecurity,2024-10-15,Oct-2024,76.2,58.6,16,3,53.3,6,Placed,Wipro,Network Security Engineer,4.7,2025-06-28,1,3. 75-89%,2. 50-64,3-5 mocks,0,256
+UG0908,Deepak Agarwal,Male,21,Chennai,B.Sc,Full Stack Development,2024-04-25,Apr-2024,73.6,52.1,15,2,53.2,2,Placed,Wipro,Full Stack Developer,7.3,2025-02-05,1,2. 60-74%,2. 50-64,1-2 mocks,0,286
+UG0909,Arjun Ansari,Male,20,Lucknow,B.Tech,Full Stack Development,2024-04-15,Apr-2024,95.0,81.0,19,2,88.0,10,Placed,Amazon,Software Developer,11.8,2025-03-01,1,4. 90%+,4. 80+,1-2 mocks,0,320
+UG0910,Deepak Nair,Male,26,Bengaluru,BBA,Data Science,2024-01-13,Jan-2024,65.8,59.9,17,1,49.1,2,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0911,Aditi Malhotra,Female,29,Bengaluru,B.Tech,Data Science,2024-07-26,Jul-2024,90.7,68.6,20,3,106.7,10,Placed,EY,BI Developer,8.3,2025-03-16,1,4. 90%+,3. 65-79,3-5 mocks,0,233
+UG0912,Pooja Iyer,Female,,Chennai,MBA,Cloud & DevOps,2024-04-23,Apr-2024,66.7,47.2,12,2,35.5,4,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,0,
+UG0913,Neha Patel,Female,20,Bengaluru,B.Tech,Full Stack Development,2024-07-20,Jul-2024,70.5,,11,2,66.8,3,Not Placed,,,,,0,2. 60-74%,Unknown,1-2 mocks,0,
+UG0914,Divya Nair,Female,26,Pune,BCA,Full Stack Development,2024-01-28,Jan-2024,88.8,76.3,19,4,83.9,6,Placed,Tech Mahindra,Full Stack Developer,7.6,2024-08-15,1,3. 75-89%,3. 65-79,3-5 mocks,0,200
+UG0915,Kavya Pandey,Female,28,Chennai,B.Sc,Data Science,2024-10-23,Oct-2024,87.1,84.0,17,3,82.9,6,Placed,KPMG,BI Developer,7.8,2025-08-24,1,3. 75-89%,4. 80+,3-5 mocks,0,305
+UG0916,Pooja Rao,Female,23,Pune,BBA,Full Stack Development,2024-10-25,Oct-2024,72.3,49.9,12,3,49.9,5,Not Placed,,,,,0,2. 60-74%,1. Below 50,3-5 mocks,0,
+UG0917,Aditya Reddy,Male,,Delhi,B.Tech,Digital Marketing,2024-10-23,Oct-2024,81.7,83.2,17,3,62.5,6,Placed,Ogilvy,Performance Marketer,6.8,2025-10-18,1,3. 75-89%,4. 80+,3-5 mocks,0,360
+UG0918,Kunal Chatterjee,Male,20,Chennai,MBA,Data Science,2024-01-16,Jan-2024,81.2,58.4,16,3,71.8,3,Placed,KPMG,Data Analyst,7.3,2024-09-01,1,3. 75-89%,2. 50-64,3-5 mocks,0,229
+UG0919,Mohit Rao,Male,25,Pune,B.Sc,Cloud & DevOps,2024-10-08,Oct-2024,75.9,45.0,16,0,46.3,1,Not Placed,,,,,0,3. 75-89%,1. Below 50,0 mocks,0,
+UG0920,Mohit Chatterjee,Male,21,Mumbai,BCA,Digital Marketing,2024-01-20,Jan-2024,77.4,69.0,16,1,63.3,7,Not Placed,,,,,0,3. 75-89%,3. 65-79,1-2 mocks,0,
+UG0921,Mohit Agarwal,Male,25,Pune,B.Sc,Cloud & DevOps,2024-04-24,Apr-2024,,77.0,17,2,107.4,9,Not Placed,,,,,0,Unknown,3. 65-79,1-2 mocks,0,
+UG0922,Ritika Kapoor,Female,20,Ahmedabad,B.Tech,Data Science,2024-01-28,Jan-2024,83.4,68.0,18,3,70.4,6,Placed,Infosys,Business Analyst,6.5,2024-09-08,1,3. 75-89%,3. 65-79,3-5 mocks,0,224
+UG0923,Meera Patel,Female,25,Chennai,B.Sc,Digital Marketing,2024-01-22,Jan-2024,83.6,,16,3,69.0,7,Not Placed,,,,,0,3. 75-89%,Unknown,3-5 mocks,0,
+UG0924,Pranav Gupta,Male,27,Hyderabad,B.Tech,Data Science,2024-07-19,Jul-2024,84.6,69.2,16,4,86.8,5,Placed,Mu Sigma,Business Analyst,8.3,2025-05-31,1,3. 75-89%,3. 65-79,3-5 mocks,0,316
+UG0925,Kunal Chatterjee,Male,22,Delhi,B.Tech,Full Stack Development,2024-01-20,Jan-2024,72.4,41.9,,0,12.4,3,Not Placed,,,,,0,2. 60-74%,1. Below 50,0 mocks,0,
+UG0926,Nikhil Menon,Male,21,Bengaluru,BCA,Digital Marketing,2024-04-10,Apr-2024,83.1,70.7,19,2,81.9,11,Placed,Ogilvy,Content Strategist,4.8,2025-02-20,1,3. 75-89%,3. 65-79,1-2 mocks,0,316
+UG0927,Siddharth Mishra,Male,20,Mumbai,B.Sc,Digital Marketing,2024-07-08,Jul-2024,70.4,50.0,14,1,,6,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0928,Priya Malhotra,Female,23,Bengaluru,B.Tech,Data Science,2024-10-07,Oct-2024,68.9,63.1,17,3,50.3,3,Placed,Mu Sigma,BI Developer,7.3,2025-06-30,1,2. 60-74%,2. 50-64,3-5 mocks,0,266
+UG0929,Anjali Gupta,Female,22,Lucknow,B.Tech,Cloud & DevOps,2024-07-27,Jul-2024,93.6,85.7,20,5,97.4,8,Placed,Capgemini,Cloud Engineer,10.1,2025-05-15,1,4. 90%+,4. 80+,3-5 mocks,0,292
+UG0930,Shreya Chatterjee,Female,20,Mumbai,B.Tech,Data Science,2024-07-24,Jul-2024,72.2,54.4,13,3,45.7,0,Not Placed,,,,,0,2. 60-74%,2. 50-64,3-5 mocks,0,
+UG0931,Pranav Verma,Male,,Gurugram,B.Tech,Digital Marketing,2024-01-13,Jan-2024,71.4,44.7,8,2,58.3,6,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,0,
+UG0932,Vivaan Malhotra,Male,23,Bengaluru,BCA,Cybersecurity,2024-10-15,Oct-2024,89.2,74.6,20,4,101.6,9,Placed,EY,Network Security Engineer,8.8,2025-07-14,1,3. 75-89%,3. 65-79,3-5 mocks,0,272
+UG0933,Nikhil Gupta,Male,21,Mumbai,B.Tech,Full Stack Development,2024-01-18,Jan-2024,68.1,45.0,13,1,,2,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,0,
+UG0934,Sneha Pandey,Female,,Delhi,MBA,Cloud & DevOps,2024-01-13,Jan-2024,70.7,50.0,12,1,54.4,1,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0935,Ritika Ansari,Female,27,Delhi,B.Tech,Digital Marketing,2024-01-16,Jan-2024,87.0,,16,3,85.6,5,Placed,Swiggy,SEO Analyst,6.4,2024-08-14,1,3. 75-89%,Unknown,3-5 mocks,0,211
+UG0936,Varun Chatterjee,Male,26,Gurugram,B.Tech,Cloud & DevOps,2024-07-15,Jul-2024,,52.8,14,1,78.2,6,Placed,Infosys,Site Reliability Engineer,8.9,2025-03-17,1,Unknown,2. 50-64,1-2 mocks,0,245
+UG0937,Komal Yadav,Female,24,Jaipur,BBA,Digital Marketing,2024-04-22,Apr-2024,,54.3,15,1,8.0,2,Not Placed,,,,,0,Unknown,2. 50-64,1-2 mocks,0,
+UG0938,Vivaan Chatterjee,Male,26,Noida,B.Tech,Digital Marketing,2024-07-23,Jul-2024,84.8,69.9,17,2,74.7,7,Not Placed,,,,,0,3. 75-89%,3. 65-79,1-2 mocks,0,
+UG0939,Komal Agarwal,Female,21,Bengaluru,B.Sc,Data Science,2024-04-10,Apr-2024,68.0,58.4,16,3,44.8,4,Not Placed,,,,,0,2. 60-74%,2. 50-64,3-5 mocks,0,
+UG0940,Rahul Kapoor,Male,24,Kolkata,M.Tech,Digital Marketing,2024-04-17,Apr-2024,94.4,74.0,20,4,67.2,10,Placed,Genpact,Content Strategist,3.8,2024-12-04,1,4. 90%+,3. 65-79,3-5 mocks,0,231
+UG0941,Ankit Khan,Male,24,Bengaluru,MBA,Data Science,2024-04-28,Apr-2024,,60.9,13,3,44.3,5,Placed,Cognizant,Business Analyst,7.4,2024-11-14,1,Unknown,2. 50-64,3-5 mocks,0,200
+UG0942,Anjali Patel,Female,23,Ahmedabad,B.Com,Cybersecurity,2024-01-26,Jan-2024,88.4,74.5,17,2,99.5,9,Placed,Accenture,Security Analyst,8.4,2024-08-22,1,3. 75-89%,3. 65-79,1-2 mocks,0,209
+UG0943,Vivaan Chatterjee,Male,25,Hyderabad,B.Tech,Data Science,2024-04-24,Apr-2024,93.0,78.4,20,,89.0,4,Placed,EY,Data Analyst,10.2,2024-11-18,1,4. 90%+,3. 65-79,Unknown,0,208
+UG0944,Arjun Menon,Male,22,Delhi,BCA,Data Science,2024-07-23,Jul-2024,73.8,54.8,16,0,50.9,1,Not Placed,,,,,0,2. 60-74%,2. 50-64,0 mocks,0,
+UG0945,Harsh Kulkarni,Male,25,Bengaluru,M.Tech,Cloud & DevOps,2024-07-08,Jul-2024,72.4,50.8,16,1,68.1,4,Placed,Amazon,Systems Engineer,11.4,2025-05-11,1,2. 60-74%,2. 50-64,1-2 mocks,0,307
+UG0946,Aditya Ansari,Male,25,Bengaluru,MBA,Data Science,2024-01-28,Jan-2024,80.6,57.5,16,2,67.6,8,Placed,Infosys,Data Analyst,7.4,2024-10-16,1,3. 75-89%,2. 50-64,1-2 mocks,0,262
+UG0947,Kavya Verma,Female,20,Mumbai,B.Tech,Full Stack Development,2024-07-23,Jul-2024,,46.8,14,3,44.1,7,Not Placed,,,,,0,Unknown,1. Below 50,3-5 mocks,0,
+UG0948,Isha Kulkarni,Female,27,Ahmedabad,B.Sc,Digital Marketing,2024-04-26,Apr-2024,75.2,68.1,16,3,48.2,5,Placed,Zomato,Performance Marketer,5.8,2025-03-18,1,3. 75-89%,3. 65-79,3-5 mocks,0,326
+UG0949,Sakshi Chatterjee,Female,20,Gurugram,B.Tech,Data Science,2024-01-27,Jan-2024,73.5,60.5,14,2,48.3,3,Placed,Fractal Analytics,Junior Data Scientist,10.4,2025-01-21,1,2. 60-74%,2. 50-64,1-2 mocks,0,360
+UG0950,Deepak Ansari,Male,22,Lucknow,B.Tech,Data Science,2024-01-13,Jan-2024,72.5,66.6,,1,64.2,1,Not Placed,,,,,0,2. 60-74%,3. 65-79,1-2 mocks,0,
+UG0951,Ankit Reddy,Male,27,Bengaluru,B.Com,Full Stack Development,2024-04-08,Apr-2024,74.4,58.0,13,1,61.6,7,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0952,Manish Malhotra,Male,23,Pune,B.Tech,Data Science,2024-04-21,Apr-2024,75.0,67.2,15,3,65.1,4,Not Placed,,,,,0,3. 75-89%,3. 65-79,3-5 mocks,0,
+UG0953,Nikhil Das,Male,20,Mumbai,B.Tech,Data Science,2024-07-17,Jul-2024,82.1,64.1,18,3,64.6,11,Placed,EY,Business Analyst,8.7,2025-04-12,1,3. 75-89%,2. 50-64,3-5 mocks,0,269
+UG0954,Yash Rao,Male,21,Pune,B.Tech,Data Science,2024-01-08,Jan-2024,67.6,50.8,16,3,69.9,2,Not Placed,,,,,0,2. 60-74%,2. 50-64,3-5 mocks,0,
+UG0955,Meera Jain,Female,27,Delhi,B.Sc,Full Stack Development,2024-07-13,Jul-2024,72.7,59.2,12,2,44.6,8,Placed,Razorpay,Full Stack Developer,10.2,2025-02-02,1,2. 60-74%,2. 50-64,1-2 mocks,0,204
+UG0956,Ritika Verma,Female,20,Mumbai,B.Tech,Full Stack Development,2024-04-28,Apr-2024,76.1,61.3,14,0,73.7,6,Not Placed,,,,,0,3. 75-89%,2. 50-64,0 mocks,0,
+UG0957,Meera Gupta,Female,27,Pune,B.Sc,Data Science,2024-07-15,Jul-2024,70.0,58.7,13,1,60.4,3,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0958,Harsh Singh,Male,24,Mumbai,B.Tech,Digital Marketing,2024-10-12,Oct-2024,73.7,58.4,16,2,68.2,5,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0959,Sanjay Jain,Male,,Hyderabad,M.Tech,Digital Marketing,2024-04-21,Apr-2024,73.6,66.0,14,2,54.2,7,Placed,Publicis,Content Strategist,4.5,2025-03-15,1,2. 60-74%,3. 65-79,1-2 mocks,0,328
+UG0960,Varun Joshi,Male,22,Chennai,B.Tech,Data Science,2024-01-21,Jan-2024,60.4,42.1,11,0,25.6,1,Not Placed,,,,,0,2. 60-74%,1. Below 50,0 mocks,1,
+UG0961,Siddharth Desai,Male,21,Bengaluru,B.Sc,Full Stack Development,2024-07-14,Jul-2024,66.7,52.5,11,1,41.5,5,Placed,Infosys,Full Stack Developer,4.3,2025-06-03,1,2. 60-74%,2. 50-64,1-2 mocks,0,324
+UG0962,Ankit Bansal,Male,26,Jaipur,B.Tech,Cloud & DevOps,2024-10-24,Oct-2024,73.2,52.1,16,3,55.8,6,Not Placed,,,,,0,2. 60-74%,2. 50-64,3-5 mocks,0,
+UG0963,Rohan Kapoor,Male,26,Hyderabad,B.Tech,Digital Marketing,2024-10-19,Oct-2024,62.3,54.0,12,2,55.1,5,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,1,
+UG0964,Aditya Mishra,Male,20,Gurugram,B.Tech,Full Stack Development,2024-01-11,Jan-2024,92.8,76.0,17,4,96.4,8,Placed,Flipkart,Backend Developer,12.6,2024-08-18,1,4. 90%+,3. 65-79,3-5 mocks,0,220
+UG0965,Pooja Thakur,Female,23,Chennai,B.Tech,Full Stack Development,2024-07-14,Jul-2024,79.9,57.0,15,2,72.6,3,Not Placed,,,,,0,3. 75-89%,2. 50-64,1-2 mocks,0,
+UG0966,Manish Joshi,Male,22,Chennai,B.Tech,Data Science,2024-04-25,Apr-2024,74.5,63.5,17,3,56.8,5,Placed,Infosys,Junior Data Scientist,6.2,2025-02-01,1,2. 60-74%,2. 50-64,3-5 mocks,0,282
+UG0967,Nisha Patel,Female,27,Chennai,B.Sc,Cloud & DevOps,2024-01-09,Jan-2024,68.7,62.1,12,1,42.1,4,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0968,Ankit Kulkarni,Male,20,Noida,BCA,Cybersecurity,2024-07-08,Jul-2024,77.7,,14,2,59.8,1,Placed,Deloitte,Security Analyst,6.2,2025-04-04,1,3. 75-89%,Unknown,1-2 mocks,0,270
+UG0969,Aditya Joshi,Male,28,Pune,B.Tech,Cybersecurity,2024-04-21,Apr-2024,65.8,46.0,,0,35.3,3,Not Placed,,,,,0,2. 60-74%,1. Below 50,0 mocks,0,
+UG0970,Sanjay Das,Male,24,Mumbai,B.Sc,Data Science,2024-07-17,Jul-2024,64.6,57.7,13,1,54.7,5,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,1,
+UG0971,Harsh Chopra,Male,,Bengaluru,BCA,Full Stack Development,2024-10-12,Oct-2024,74.7,56.5,16,1,31.7,1,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0972,Rohan Jain,Male,22,Pune,B.Tech,Data Science,2024-04-17,Apr-2024,75.3,46.0,16,4,66.4,4,Not Placed,,,,,0,3. 75-89%,1. Below 50,3-5 mocks,0,
+UG0973,Deepak Gupta,Male,22,Bengaluru,B.Tech,Full Stack Development,2024-07-11,Jul-2024,53.2,39.6,11,0,8.0,0,Not Placed,,,,,0,1. Below 60%,1. Below 50,0 mocks,1,
+UG0974,Tanvi Ansari,Female,21,Mumbai,B.Tech,Full Stack Development,2024-04-15,Apr-2024,64.1,39.3,12,0,51.7,7,Not Placed,,,,,0,2. 60-74%,1. Below 50,0 mocks,1,
+UG0975,Manish Sharma,Male,24,Bengaluru,B.Tech,Digital Marketing,2024-01-12,Jan-2024,83.2,70.6,18,4,,8,Not Placed,,,,,0,3. 75-89%,3. 65-79,3-5 mocks,0,
+UG0976,Aditi Joshi,Female,21,Pune,B.Sc,Data Science,2024-04-20,Apr-2024,87.0,69.0,20,5,,9,Placed,TCS,Junior Data Scientist,7.9,2025-04-27,1,3. 75-89%,3. 65-79,3-5 mocks,0,372
+UG0977,Karan Nair,Male,,Bengaluru,M.Tech,Cybersecurity,2024-10-21,Oct-2024,86.9,90.5,20,4,92.0,7,Placed,EY,SOC Analyst,8.5,2025-09-29,1,3. 75-89%,4. 80+,3-5 mocks,0,343
+UG0978,Harsh Rao,Male,23,Pune,M.Tech,Data Science,2024-04-27,Apr-2024,92.1,88.3,16,4,79.5,4,Placed,Deloitte,Business Analyst,9.8,2024-12-08,1,4. 90%+,4. 80+,3-5 mocks,0,225
+UG0979,Kunal Nair,Male,20,Gurugram,M.Tech,Data Science,2024-01-09,Jan-2024,,74.6,19,3,,8,Placed,KPMG,Business Analyst,9.3,2024-08-07,1,Unknown,3. 65-79,3-5 mocks,0,211
+UG0980,Amit Patel,Male,22,Gurugram,B.Sc,Cloud & DevOps,2024-07-14,Jul-2024,72.4,60.2,14,1,70.2,3,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0981,Pooja Gupta,Female,22,Mumbai,B.Tech,Digital Marketing,2024-10-12,Oct-2024,62.5,40.4,11,1,41.8,2,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,1,
+UG0982,Shreya Bansal,Female,22,Pune,B.Tech,Full Stack Development,2024-10-19,Oct-2024,90.9,76.6,18,3,91.9,5,Placed,HCLTech,Full Stack Developer,6.6,2025-09-21,1,4. 90%+,3. 65-79,3-5 mocks,0,337
+UG0983,Neha Ansari,Female,29,Pune,B.Tech,Digital Marketing,2024-07-19,Jul-2024,71.9,,16,3,68.2,5,Not Placed,,,,,0,2. 60-74%,Unknown,3-5 mocks,0,
+UG0984,Sanjay Chopra,Male,24,Hyderabad,B.Tech,Data Science,2024-04-26,Apr-2024,100.0,85.5,20,3,113.0,12,Placed,EY,Business Analyst,10.3,2025-02-26,1,4. 90%+,4. 80+,3-5 mocks,0,306
+UG0985,Deepak Verma,Male,25,Chennai,B.Tech,Data Science,2024-07-27,Jul-2024,81.3,59.9,16,3,54.6,6,Placed,Genpact,Business Analyst,9.1,2025-05-06,1,3. 75-89%,2. 50-64,3-5 mocks,0,283
+UG0986,Meera Saxena,Female,20,Mumbai,B.Sc,Full Stack Development,2024-10-23,Oct-2024,100.0,81.9,20,4,104.9,12,Not Placed,,,,,0,4. 90%+,4. 80+,3-5 mocks,0,
+UG0987,Ankit Patel,Male,,Lucknow,B.Tech,Full Stack Development,2024-10-11,Oct-2024,79.5,66.5,16,2,64.5,8,Placed,Wipro,Full Stack Developer,6.2,2025-06-09,1,3. 75-89%,3. 65-79,1-2 mocks,0,241
+UG0988,Ankit Das,Male,25,Bengaluru,B.Tech,Digital Marketing,2024-10-07,Oct-2024,89.0,66.1,17,2,73.2,3,Placed,Genpact,Digital Marketing Executive,3.6,2025-07-01,1,3. 75-89%,3. 65-79,1-2 mocks,0,267
+UG0989,Rohan Reddy,Male,21,Gurugram,B.Com,Data Science,2024-04-26,Apr-2024,97.6,82.1,18,3,96.4,6,Placed,Cognizant,Business Analyst,8.5,2024-12-16,1,4. 90%+,4. 80+,3-5 mocks,0,234
+UG0990,Kavya Chopra,Female,26,Pune,B.Tech,Digital Marketing,2024-01-27,Jan-2024,65.4,46.5,14,2,37.7,0,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,0,
+UG0991,Ritika Menon,Female,21,Mumbai,BBA,Cloud & DevOps,2024-07-13,Jul-2024,64.9,55.2,13,2,46.4,5,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,1,
+UG0992,Kavya Desai,Female,23,Kolkata,B.Tech,Data Science,2024-01-08,Jan-2024,71.7,53.5,12,2,52.3,2,Not Placed,,,,,0,2. 60-74%,2. 50-64,1-2 mocks,0,
+UG0993,Sakshi Verma,Female,22,Bengaluru,B.Sc,Data Science,2024-01-22,Jan-2024,68.2,42.8,15,0,28.1,2,Not Placed,,,,,0,2. 60-74%,1. Below 50,0 mocks,0,
+UG0994,Yash Malhotra,Male,24,Kolkata,B.Tech,Full Stack Development,2024-04-20,Apr-2024,82.5,71.3,16,3,59.4,6,Placed,Flipkart,Full Stack Developer,11.5,2025-02-12,1,3. 75-89%,3. 65-79,3-5 mocks,0,298
+UG0995,Isha Chatterjee,Female,22,Pune,B.Sc,Cloud & DevOps,2024-07-26,Jul-2024,69.1,59.6,17,1,64.0,5,Placed,TCS,Cloud Engineer,6.9,2025-06-01,1,2. 60-74%,2. 50-64,1-2 mocks,0,310
+UG0996,Ankit Joshi,Male,23,Bengaluru,B.Tech,Digital Marketing,2024-10-19,Oct-2024,74.2,59.6,12,2,46.8,2,Placed,Swiggy,SEO Analyst,4.3,2025-06-30,1,2. 60-74%,2. 50-64,1-2 mocks,0,254
+UG0997,Sakshi Iyer,Female,23,Bengaluru,B.Tech,Digital Marketing,2024-10-22,Oct-2024,74.3,66.3,14,3,51.8,3,Not Placed,,,,,0,2. 60-74%,3. 65-79,3-5 mocks,0,
+UG0998,Sanjay Iyer,Male,22,Kolkata,BCA,Full Stack Development,2024-10-23,Oct-2024,61.2,41.6,11,1,31.9,2,Not Placed,,,,,0,2. 60-74%,1. Below 50,1-2 mocks,1,
+UG0999,Shreya Menon,Female,25,Mumbai,B.Tech,Data Science,2024-07-08,Jul-2024,82.5,72.0,,3,87.3,10,Placed,Fractal Analytics,Data Analyst,10.3,2025-05-16,1,3. 75-89%,3. 65-79,3-5 mocks,0,312
+UG1000,Kunal Saxena,Male,25,Ahmedabad,B.Tech,Full Stack Development,2024-07-11,Jul-2024,73.7,59.2,14,2,57.7,4,Placed,Tech Mahindra,Software Developer,7.5,2025-01-26,1,2. 60-74%,2. 50-64,1-2 mocks,0,199
