@@ -1,0 +1,1001 @@
+student_id,placement_status,company,job_role,package_lpa,placement_date
+UG0001,Not Placed,,,,
+UG0002,Placed,Deloitte,Junior Data Scientist,7.7,2025-03-31
+UG0003,Placed,Tech Mahindra,Full Stack Developer,6.6,2024-10-31
+UG0004,Not Placed,,,,
+UG0005,Not Placed,,,,
+UG0006,Not Placed,,,,
+UG0007,Placed,EY,Junior Data Scientist,9.1,2025-03-29
+UG0008,Not Placed,,,,
+UG0009,Placed,Genpact,BI Developer,6.1,2025-05-22
+UG0010,Placed,Accenture,Business Analyst,7.7,2025-10-24
+UG0011,Placed,Tech Mahindra,Frontend Developer,,2025-05-18
+UG0012,Placed,TCS,Security Analyst,8.4,2025-05-01
+UG0013,Placed,Infosys,Site Reliability Engineer,,2025-06-12
+UG0014,Placed,EY,Security Analyst,8.9,2025-07-09
+UG0015,Placed,WPP,Digital Marketing Executive,3.7,2024-12-11
+UG0016,Placed,Zomato,Performance Marketer,4.7,2024-12-04
+UG0017,Not Placed,,,,
+UG0018,Placed,Cognizant,SOC Analyst,7.4,2025-01-20
+UG0019,Placed,Amazon,Software Developer,12.8,2024-12-20
+UG0020,Placed,Cognizant,Full Stack Developer,5.4,2025-09-20
+UG0021,Not Placed,,,,
+UG0022,Placed,HCLTech,Software Developer,7.8,2025-03-14
+UG0023,Placed,Genpact,Data Analyst,7.5,2025-06-11
+UG0024,Placed,Amazon,Backend Developer,12.9,2025-01-27
+UG0025,Not Placed,,,,
+UG0026,Placed,HCLTech,Systems Engineer,8.7,2024-10-30
+UG0027,Placed,Infosys,Backend Developer,7.8,2025-05-08
+UG0028,Placed,HCLTech,Cloud Engineer,7.9,2025-06-07
+UG0029,Not Placed,,,,
+UG0030,Not Placed,,,,
+UG0031,Placed,Mu Sigma,Data Analyst,7.7,2025-02-24
+UG0032,Placed,Accenture,SOC Analyst,6.8,2024-11-24
+UG0033,Not Placed,,,,
+UG0034,Placed,Accenture,Data Analyst,5.4,2025-07-30
+UG0035,Placed,Fractal Analytics,BI Developer,12.3,2024-09-24
+UG0036,Placed,Accenture,BI Developer,7.8,2025-10-26
+UG0037,Placed,Flipkart,Software Developer,12.5,2024-08-27
+UG0038,Placed,Dentsu,Digital Marketing Executive,7.2,2025-09-05
+UG0039,Placed,TCS,SOC Analyst,8.5,2024-08-21
+UG0040,Not Placed,,,,
+UG0041,Not Placed,,,,
+UG0042,Not Placed,,,,
+UG0043,Placed,Wipro,Systems Engineer,7.4,2025-08-19
+UG0044,Not Placed,,,,
+UG0045,Placed,Infosys,Junior Data Scientist,6.1,2025-05-15
+UG0046,Not Placed,,,,
+UG0047,Placed,Cognizant,Backend Developer,8.3,2025-06-17
+UG0048,Not Placed,,,,
+UG0049,Placed,EY,Security Analyst,8.0,2024-09-27
+UG0050,Not Placed,,,,
+UG0051,Not Placed,,,,
+UG0052,Placed,Swiggy,Content Strategist,4.4,2024-09-05
+UG0053,Placed,Cognizant,BI Developer,10.1,2025-09-16
+UG0054,Not Placed,,,,
+UG0055,Not Placed,,,,
+UG0056,Not Placed,,,,
+UG0057,Not Placed,,,,
+UG0058,Placed,Infosys,Data Analyst,8.6,2025-03-17
+UG0059,Not Placed,,,,
+UG0060,Not Placed,,,,
+UG0061,Not Placed,,,,
+UG0062,Not Placed,,,,
+UG0063,Placed,EY,Data Analyst,9.3,2025-09-22
+UG0064,Not Placed,,,,
+UG0065,Not Placed,,,,
+UG0066,Placed,Razorpay,Frontend Developer,12.1,2024-12-24
+UG0067,Not Placed,,,,
+UG0068,Not Placed,,,,
+UG0069,Placed,Wipro,Backend Developer,4.9,2025-02-01
+UG0070,Not Placed,,,,
+UG0071,Placed,Genpact,Digital Marketing Executive,8.8,2025-03-23
+UG0072,Placed,Tech Mahindra,Backend Developer,7.2,2024-08-29
+UG0073,Not Placed,,,,
+UG0074,Placed,Wipro,GRC Analyst,6.1,2024-11-20
+UG0075,Not Placed,,,,
+UG0076,Not Placed,,,,
+UG0077,Not Placed,,,,
+UG0078,Placed,Accenture,Data Analyst,8.8,2025-03-03
+UG0079,Placed,KPMG,Junior Data Scientist,,2025-03-22
+UG0080,Not Placed,,,,
+UG0081,Placed,Capgemini,Cloud Engineer,10.9,2025-01-21
+UG0082,Not Placed,,,,
+UG0083,Placed,Genpact,BI Developer,5.9,2025-07-23
+UG0084,Placed,TCS,Full Stack Developer,6.9,2025-05-17
+UG0085,Not Placed,,,,
+UG0086,Not Placed,,,,
+UG0087,Not Placed,,,,
+UG0088,Placed,Accenture,Network Security Engineer,7.1,2025-06-11
+UG0089,Placed,TCS,Junior Data Scientist,6.7,2025-05-18
+UG0090,Placed,Dentsu,Performance Marketer,5.6,2025-03-11
+UG0091,Placed,Cognizant,Software Developer,6.5,2024-10-06
+UG0092,Placed,Tech Mahindra,Backend Developer,6.9,2025-07-12
+UG0093,Placed,KPMG,Security Analyst,6.3,2025-10-08
+UG0094,Placed,Mu Sigma,Junior Data Scientist,8.5,2025-03-05
+UG0095,Placed,Zomato,Content Strategist,5.6,2024-09-26
+UG0096,Not Placed,,,,
+UG0097,Placed,Cognizant,SOC Analyst,6.0,2025-02-05
+UG0098,Placed,Wipro,Software Developer,8.4,2025-09-29
+UG0099,Placed,Flipkart,Software Developer,11.3,2024-11-21
+UG0100,Not Placed,,,,
+UG0101,Placed,Amazon,DevOps Engineer,11.0,2025-01-25
+UG0102,Placed,TCS,Frontend Developer,8.8,2025-10-05
+UG0103,Placed,Accenture,Site Reliability Engineer,9.3,2024-11-15
+UG0104,Not Placed,,,,
+UG0105,Placed,WPP,Content Strategist,6.3,2025-06-10
+UG0106,Placed,Infosys,Site Reliability Engineer,9.2,2025-02-28
+UG0107,Not Placed,,,,
+UG0108,Placed,TCS,Frontend Developer,6.5,2025-03-23
+UG0109,Placed,TCS,Network Security Engineer,8.9,2025-02-25
+UG0110,Placed,Accenture,Site Reliability Engineer,8.3,2025-04-22
+UG0111,Not Placed,,,,
+UG0112,Placed,Capgemini,Software Developer,7.7,2025-06-03
+UG0113,Placed,Accenture,GRC Analyst,7.1,2025-06-15
+UG0114,Placed,Genpact,BI Developer,8.9,2024-12-29
+UG0115,Not Placed,,,,
+UG0116,Placed,Amazon,Backend Developer,10.7,2024-09-25
+UG0117,Placed,Wipro,Systems Engineer,7.8,2025-06-08
+UG0118,Placed,Cognizant,Network Security Engineer,6.3,2025-10-13
+UG0119,Placed,WPP,Digital Marketing Executive,3.0,2025-01-31
+UG0120,Placed,Genpact,Digital Marketing Executive,3.0,2024-12-05
+UG0121,Placed,Amazon,Frontend Developer,10.8,2024-12-28
+UG0122,Placed,Razorpay,Backend Developer,,2025-01-14
+UG0123,Placed,HCLTech,Software Developer,7.5,2025-09-28
+UG0124,Placed,Infosys,Junior Data Scientist,9.1,2025-01-07
+UG0125,Placed,Capgemini,Backend Developer,7.2,2024-11-02
+UG0126,Placed,Infosys,Systems Engineer,7.7,2025-02-06
+UG0127,Not Placed,,,,
+UG0128,Placed,Wipro,Systems Engineer,6.8,2025-10-04
+UG0129,Not Placed,,,,
+UG0130,Not Placed,,,,
+UG0131,Not Placed,,,,
+UG0132,Placed,HCLTech,Full Stack Developer,7.2,2025-09-21
+UG0133,Placed,TCS,Backend Developer,,2025-02-03
+UG0134,Not Placed,,,,
+UG0135,Placed,Cognizant,BI Developer,8.4,2025-10-24
+UG0136,Placed,WPP,Digital Marketing Executive,7.5,2025-02-25
+UG0137,Placed,Infosys,Full Stack Developer,7.8,2025-08-17
+UG0138,Placed,HCLTech,Frontend Developer,6.3,2024-12-12
+UG0139,Not Placed,,,,
+UG0140,Placed,TCS,Frontend Developer,9.1,2024-09-18
+UG0141,Not Placed,,,,
+UG0142,Not Placed,,,,
+UG0143,Placed,Cognizant,Digital Marketing Executive,5.3,2024-12-17
+UG0144,Placed,Accenture,Data Analyst,7.8,2024-12-17
+UG0145,Not Placed,,,,
+UG0146,Placed,Deloitte,Junior Data Scientist,7.6,2025-05-07
+UG0147,Not Placed,,,,
+UG0148,Not Placed,,,,
+UG0149,Not Placed,,,,
+UG0150,Not Placed,,,,
+UG0151,Placed,Tech Mahindra,Systems Engineer,8.6,2024-10-18
+UG0152,Placed,Tech Mahindra,Software Developer,10.6,2024-12-10
+UG0153,Placed,Zomato,Content Strategist,5.6,2025-03-09
+UG0154,Placed,Mu Sigma,Junior Data Scientist,6.9,2025-02-08
+UG0155,Placed,EY,Data Analyst,,2024-11-05
+UG0156,Placed,Tech Mahindra,Frontend Developer,7.4,2025-07-29
+UG0157,Placed,Razorpay,Backend Developer,8.1,2025-01-06
+UG0158,Placed,Amazon,Backend Developer,9.8,2024-10-24
+UG0159,Placed,TCS,SOC Analyst,6.8,2025-03-28
+UG0160,Placed,Dentsu,Digital Marketing Executive,6.3,2025-07-10
+UG0161,Placed,KPMG,GRC Analyst,7.2,2025-09-18
+UG0162,Placed,KPMG,BI Developer,8.3,2025-01-07
+UG0163,Not Placed,,,,
+UG0164,Not Placed,,,,
+UG0165,Placed,Dentsu,Performance Marketer,6.4,2024-07-31
+UG0166,Not Placed,,,,
+UG0167,Not Placed,,,,
+UG0168,Not Placed,,,,
+UG0169,Not Placed,,,,
+UG0170,Placed,Fractal Analytics,BI Developer,10.2,2025-04-06
+UG0171,Placed,Swiggy,Performance Marketer,6.1,2024-11-20
+UG0172,Placed,Flipkart,Frontend Developer,11.0,2025-07-12
+UG0173,Placed,EY,SOC Analyst,7.4,2024-11-07
+UG0174,Placed,Capgemini,Systems Engineer,9.8,2025-07-13
+UG0175,Placed,Accenture,BI Developer,9.6,2025-02-01
+UG0176,Placed,Infosys,Junior Data Scientist,6.7,2025-04-27
+UG0177,Placed,Mu Sigma,Data Analyst,7.1,2025-07-17
+UG0178,Placed,Razorpay,Backend Developer,9.9,2025-04-15
+UG0179,Placed,Fractal Analytics,Business Analyst,11.9,2025-06-01
+UG0180,Placed,Zomato,Performance Marketer,4.6,2025-01-25
+UG0181,Placed,Razorpay,Frontend Developer,12.5,2025-02-03
+UG0182,Not Placed,,,,
+UG0183,Placed,Infosys,Business Analyst,9.4,2025-07-14
+UG0184,Placed,Wipro,Frontend Developer,7.3,2025-10-12
+UG0185,Placed,EY,Data Analyst,10.5,2025-02-22
+UG0186,Placed,Tech Mahindra,Site Reliability Engineer,9.9,2025-03-29
+UG0187,Not Placed,,,,
+UG0188,Placed,EY,Business Analyst,7.6,2025-03-28
+UG0189,Not Placed,,,,
+UG0190,Not Placed,,,,
+UG0191,Not Placed,,,,
+UG0192,Not Placed,,,,
+UG0193,Not Placed,,,,
+UG0194,Placed,Capgemini,Cloud Engineer,6.3,2024-12-18
+UG0195,Placed,Fractal Analytics,BI Developer,9.8,2024-11-30
+UG0196,Placed,EY,BI Developer,7.3,2025-09-02
+UG0197,Not Placed,,,,
+UG0198,Placed,Genpact,Data Analyst,5.0,2024-10-16
+UG0199,Not Placed,,,,
+UG0200,Placed,Wipro,Backend Developer,7.9,2024-08-26
+UG0201,Not Placed,,,,
+UG0202,Not Placed,,,,
+UG0203,Not Placed,,,,
+UG0204,Not Placed,,,,
+UG0205,Placed,Dentsu,Content Strategist,4.8,2024-12-24
+UG0206,Placed,EY,Junior Data Scientist,,2024-12-07
+UG0207,Placed,KPMG,SOC Analyst,6.4,2024-11-09
+UG0208,Not Placed,,,,
+UG0209,Placed,Accenture,BI Developer,8.0,2024-11-01
+UG0210,Not Placed,,,,
+UG0211,Placed,Razorpay,Software Developer,9.0,2024-11-11
+UG0212,Not Placed,,,,
+UG0213,Placed,Infosys,Business Analyst,6.9,2025-02-14
+UG0214,Not Placed,,,,
+UG0215,Placed,WPP,SEO Analyst,5.8,2025-01-21
+UG0216,Not Placed,,,,
+UG0217,Not Placed,,,,
+UG0218,Not Placed,,,,
+UG0219,Placed,KPMG,Network Security Engineer,8.9,2025-06-04
+UG0220,Not Placed,,,,
+UG0221,Not Placed,,,,
+UG0222,Not Placed,,,,
+UG0223,Not Placed,,,,
+UG0224,Placed,Deloitte,Junior Data Scientist,7.1,2025-04-11
+UG0225,Placed,Razorpay,Backend Developer,10.2,2024-12-09
+UG0226,Not Placed,,,,
+UG0227,Not Placed,,,,
+UG0228,Placed,Dentsu,Performance Marketer,3.5,2025-04-24
+UG0229,Placed,HCLTech,Site Reliability Engineer,8.0,2024-09-15
+UG0230,Not Placed,,,,
+UG0231,Not Placed,,,,
+UG0232,Placed,Wipro,Backend Developer,7.8,2024-07-18
+UG0233,Not Placed,,,,
+UG0234,Placed,Cognizant,Data Analyst,6.6,2025-02-16
+UG0235,Not Placed,,,,
+UG0236,Placed,KPMG,Business Analyst,8.2,2024-08-07
+UG0237,Placed,Cognizant,Business Analyst,8.4,2024-07-22
+UG0238,Placed,Wipro,Site Reliability Engineer,9.0,2025-08-07
+UG0239,Placed,Tech Mahindra,Software Developer,9.3,2025-02-06
+UG0240,Not Placed,,,,
+UG0241,Placed,TCS,Data Analyst,9.5,2024-10-18
+UG0242,Not Placed,,,,
+UG0243,Placed,Accenture,Site Reliability Engineer,9.0,2025-05-24
+UG0244,Not Placed,,,,
+UG0245,Placed,Deloitte,BI Developer,9.2,2025-02-21
+UG0246,Placed,Tech Mahindra,Software Developer,8.8,2025-01-04
+UG0247,Not Placed,,,,
+UG0248,Not Placed,,,,
+UG0249,Not Placed,,,,
+UG0250,Not Placed,,,,
+UG0251,Not Placed,,,,
+UG0252,Placed,Infosys,Site Reliability Engineer,8.5,2025-10-04
+UG0253,Not Placed,,,,
+UG0254,Not Placed,,,,
+UG0255,Placed,Capgemini,Full Stack Developer,6.3,2025-04-05
+UG0256,Placed,HCLTech,Systems Engineer,7.3,2025-05-01
+UG0257,Placed,Amazon,Systems Engineer,12.5,2025-11-04
+UG0258,Not Placed,,,,
+UG0259,Placed,EY,Security Analyst,8.3,2025-07-16
+UG0260,Not Placed,,,,
+UG0261,Placed,Wipro,Systems Engineer,6.8,2025-10-21
+UG0262,Not Placed,,,,
+UG0263,Not Placed,,,,
+UG0264,Not Placed,,,,
+UG0265,Placed,Amazon,Full Stack Developer,10.2,2025-03-27
+UG0266,Not Placed,,,,
+UG0267,Placed,EY,Business Analyst,8.9,2024-09-27
+UG0268,Placed,Publicis,SEO Analyst,4.5,2025-02-15
+UG0269,Not Placed,,,,
+UG0270,Not Placed,,,,
+UG0271,Placed,Publicis,Performance Marketer,6.3,2025-09-07
+UG0272,Not Placed,,,,
+UG0273,Placed,Tech Mahindra,Systems Engineer,8.4,2024-09-18
+UG0274,Placed,Accenture,Junior Data Scientist,9.3,2024-10-13
+UG0275,Placed,EY,Network Security Engineer,7.7,2025-07-18
+UG0276,Placed,Deloitte,BI Developer,10.1,2025-06-09
+UG0277,Placed,EY,Network Security Engineer,4.1,2025-03-29
+UG0278,Not Placed,,,,
+UG0279,Placed,EY,Business Analyst,7.1,2025-02-20
+UG0280,Not Placed,,,,
+UG0281,Not Placed,,,,
+UG0282,Not Placed,,,,
+UG0283,Placed,Wipro,Cloud Engineer,6.4,2025-05-03
+UG0284,Not Placed,,,,
+UG0285,Not Placed,,,,
+UG0286,Placed,Ogilvy,Performance Marketer,4.2,2024-08-26
+UG0287,Placed,Amazon,Full Stack Developer,11.0,2024-10-01
+UG0288,Not Placed,,,,
+UG0289,Placed,Cognizant,Frontend Developer,7.2,2025-01-25
+UG0290,Not Placed,,,,
+UG0291,Placed,Accenture,Network Security Engineer,7.1,2025-06-02
+UG0292,Placed,Cognizant,Frontend Developer,8.5,2025-01-25
+UG0293,Placed,EY,BI Developer,8.6,2024-10-17
+UG0294,Not Placed,,,,
+UG0295,Not Placed,,,,
+UG0296,Not Placed,,,,
+UG0297,Not Placed,,,,
+UG0298,Placed,Cognizant,Performance Marketer,5.1,2024-12-04
+UG0299,Not Placed,,,,
+UG0300,Placed,Infosys,Cloud Engineer,9.3,2024-09-03
+UG0301,Not Placed,,,,
+UG0302,Placed,Capgemini,Systems Engineer,8.4,2025-05-18
+UG0303,Placed,KPMG,BI Developer,6.8,2025-04-11
+UG0304,Placed,Swiggy,SEO Analyst,4.8,2025-04-10
+UG0305,Not Placed,,,,
+UG0306,Not Placed,,,,
+UG0307,Not Placed,,,,
+UG0308,Not Placed,,,,
+UG0309,Not Placed,,,,
+UG0310,Placed,Tech Mahindra,Backend Developer,6.4,2025-02-06
+UG0311,Placed,Ogilvy,Digital Marketing Executive,6.5,2025-04-30
+UG0312,Not Placed,,,,
+UG0313,Placed,Fractal Analytics,BI Developer,12.9,2024-11-22
+UG0314,Placed,Tech Mahindra,Full Stack Developer,9.0,2024-12-21
+UG0315,Not Placed,,,,
+UG0316,Placed,WPP,Digital Marketing Executive,3.6,2025-06-02
+UG0317,Not Placed,,,,
+UG0318,Not Placed,,,,
+UG0319,Placed,Infosys,BI Developer,6.1,2025-03-11
+UG0320,Placed,KPMG,Network Security Engineer,9.9,2025-01-24
+UG0321,Placed,Mu Sigma,BI Developer,9.8,2024-08-14
+UG0322,Placed,HCLTech,Software Developer,6.5,2024-10-14
+UG0323,Placed,TCS,Cloud Engineer,6.3,2024-11-20
+UG0324,Placed,Cognizant,Business Analyst,,2025-04-20
+UG0325,Placed,Mu Sigma,Junior Data Scientist,8.4,2025-02-14
+UG0326,Not Placed,,,,
+UG0327,Placed,Infosys,Full Stack Developer,8.9,2025-06-29
+UG0328,Not Placed,,,,
+UG0329,Not Placed,,,,
+UG0330,Not Placed,,,,
+UG0331,Placed,Razorpay,Full Stack Developer,9.3,2025-07-28
+UG0332,Placed,KPMG,Junior Data Scientist,9.6,2025-07-09
+UG0333,Placed,Dentsu,SEO Analyst,6.0,2025-01-23
+UG0334,Placed,EY,GRC Analyst,7.6,2024-08-17
+UG0335,Not Placed,,,,
+UG0336,Not Placed,,,,
+UG0337,Not Placed,,,,
+UG0338,Not Placed,,,,
+UG0339,Placed,Mu Sigma,Junior Data Scientist,6.6,2025-07-08
+UG0340,Not Placed,,,,
+UG0341,Placed,Publicis,SEO Analyst,6.3,2025-05-05
+UG0342,Placed,Deloitte,BI Developer,9.1,2025-02-28
+UG0343,Not Placed,,,,
+UG0344,Not Placed,,,,
+UG0345,Not Placed,,,,
+UG0346,Placed,Razorpay,Software Developer,10.3,2024-12-25
+UG0347,Placed,TCS,Software Developer,8.0,2024-11-24
+UG0348,Not Placed,,,,
+UG0349,Not Placed,,,,
+UG0350,Not Placed,,,,
+UG0351,Placed,Zomato,Performance Marketer,3.9,2024-12-08
+UG0352,Placed,Cognizant,GRC Analyst,8.6,2025-09-24
+UG0353,Not Placed,,,,
+UG0354,Placed,Accenture,Business Analyst,6.5,2025-10-07
+UG0355,Not Placed,,,,
+UG0356,Placed,Publicis,Performance Marketer,8.0,2025-09-16
+UG0357,Not Placed,,,,
+UG0358,Not Placed,,,,
+UG0359,Not Placed,,,,
+UG0360,Not Placed,,,,
+UG0361,Placed,Wipro,Full Stack Developer,7.2,2024-11-20
+UG0362,Placed,Cognizant,Junior Data Scientist,7.5,2025-03-14
+UG0363,Placed,Publicis,Content Strategist,4.0,2025-01-29
+UG0364,Not Placed,,,,
+UG0365,Placed,WPP,Content Strategist,6.0,2024-12-23
+UG0366,Not Placed,,,,
+UG0367,Placed,Accenture,Site Reliability Engineer,8.2,2024-11-18
+UG0368,Not Placed,,,,
+UG0369,Placed,HCLTech,Software Developer,5.8,2024-12-09
+UG0370,Placed,Amazon,Backend Developer,8.6,2025-07-15
+UG0371,Not Placed,,,,
+UG0372,Not Placed,,,,
+UG0373,Placed,Accenture,Systems Engineer,7.0,2024-08-07
+UG0374,Placed,TCS,SOC Analyst,9.4,2025-07-05
+UG0375,Placed,TCS,Full Stack Developer,7.1,2024-11-11
+UG0376,Not Placed,,,,
+UG0377,Not Placed,,,,
+UG0378,Not Placed,,,,
+UG0379,Placed,Accenture,BI Developer,9.2,2025-02-26
+UG0380,Placed,Wipro,DevOps Engineer,7.9,2024-11-01
+UG0381,Placed,TCS,Software Developer,8.9,2025-10-06
+UG0382,Not Placed,,,,
+UG0383,Not Placed,,,,
+UG0384,Placed,Cognizant,Software Developer,5.3,2025-04-14
+UG0385,Placed,EY,Junior Data Scientist,7.9,2024-12-18
+UG0386,Not Placed,,,,
+UG0387,Placed,Genpact,Business Analyst,9.6,2025-07-16
+UG0388,Placed,TCS,DevOps Engineer,8.4,2024-08-18
+UG0389,Placed,TCS,Systems Engineer,8.3,2025-05-10
+UG0390,Placed,Ogilvy,SEO Analyst,4.4,2024-10-27
+UG0391,Not Placed,,,,
+UG0392,Not Placed,,,,
+UG0393,Not Placed,,,,
+UG0394,Placed,Swiggy,Performance Marketer,5.9,2025-03-08
+UG0395,Not Placed,,,,
+UG0396,Placed,Flipkart,Full Stack Developer,10.4,2025-02-02
+UG0397,Not Placed,,,,
+UG0398,Placed,Mu Sigma,Business Analyst,7.9,2025-09-14
+UG0399,Not Placed,,,,
+UG0400,Placed,EY,Junior Data Scientist,8.3,2025-02-27
+UG0401,Not Placed,,,,
+UG0402,Not Placed,,,,
+UG0403,Placed,KPMG,Junior Data Scientist,6.5,2025-03-08
+UG0404,Placed,Amazon,Systems Engineer,9.5,2025-03-27
+UG0405,Not Placed,,,,
+UG0406,Placed,Deloitte,Business Analyst,7.2,2025-09-20
+UG0407,Placed,Fractal Analytics,Junior Data Scientist,13.1,2024-10-02
+UG0408,Placed,Cognizant,Backend Developer,6.7,2025-03-05
+UG0409,Not Placed,,,,
+UG0410,Not Placed,,,,
+UG0411,Placed,WPP,SEO Analyst,7.1,2025-06-28
+UG0412,Placed,EY,Junior Data Scientist,8.9,2025-01-29
+UG0413,Placed,Cognizant,Performance Marketer,5.2,2025-09-14
+UG0414,Not Placed,,,,
+UG0415,Placed,KPMG,Junior Data Scientist,6.4,2025-07-18
+UG0416,Placed,Fractal Analytics,Data Analyst,10.9,2025-09-07
+UG0417,Placed,Cognizant,BI Developer,5.6,2025-06-05
+UG0418,Not Placed,,,,
+UG0419,Placed,Amazon,Backend Developer,12.9,2025-03-10
+UG0420,Not Placed,,,,
+UG0421,Placed,Wipro,Site Reliability Engineer,9.4,2025-07-02
+UG0422,Not Placed,,,,
+UG0423,Placed,TCS,Backend Developer,6.2,2025-04-15
+UG0424,Placed,Infosys,Backend Developer,8.1,2025-01-02
+UG0425,Placed,Infosys,Site Reliability Engineer,8.3,2025-10-06
+UG0426,Not Placed,,,,
+UG0427,Not Placed,,,,
+UG0428,Not Placed,,,,
+UG0429,Not Placed,,,,
+UG0430,Placed,Flipkart,Frontend Developer,7.4,2025-09-10
+UG0431,Not Placed,,,,
+UG0432,Placed,Wipro,Network Security Engineer,8.4,2025-01-30
+UG0433,Not Placed,,,,
+UG0434,Not Placed,,,,
+UG0435,Not Placed,,,,
+UG0436,Placed,Razorpay,Backend Developer,9.4,2025-03-27
+UG0437,Placed,Wipro,Software Developer,5.7,2025-04-11
+UG0438,Not Placed,,,,
+UG0439,Not Placed,,,,
+UG0440,Not Placed,,,,
+UG0441,Not Placed,,,,
+UG0442,Not Placed,,,,
+UG0443,Placed,Tech Mahindra,Frontend Developer,8.5,2025-05-13
+UG0444,Not Placed,,,,
+UG0445,Placed,Deloitte,Data Analyst,8.6,2024-10-31
+UG0446,Not Placed,,,,
+UG0447,Placed,KPMG,Business Analyst,8.2,2024-10-09
+UG0448,Placed,HCLTech,Cloud Engineer,9.1,2024-08-04
+UG0449,Placed,Infosys,Full Stack Developer,6.8,2025-07-30
+UG0450,Placed,HCLTech,Full Stack Developer,9.0,2025-01-29
+UG0451,Not Placed,,,,
+UG0452,Placed,EY,SOC Analyst,7.2,2025-07-28
+UG0453,Placed,TCS,Business Analyst,8.2,2024-10-24
+UG0454,Placed,Genpact,BI Developer,10.4,2025-09-21
+UG0455,Not Placed,,,,
+UG0456,Placed,Cognizant,SEO Analyst,3.9,2025-01-10
+UG0457,Placed,TCS,Network Security Engineer,9.2,2025-05-14
+UG0458,Not Placed,,,,
+UG0459,Placed,TCS,Security Analyst,8.9,2025-07-02
+UG0460,Not Placed,,,,
+UG0461,Not Placed,,,,
+UG0462,Not Placed,,,,
+UG0463,Placed,Infosys,Frontend Developer,8.1,2025-04-26
+UG0464,Not Placed,,,,
+UG0465,Placed,Razorpay,Software Developer,10.7,2025-01-22
+UG0466,Not Placed,,,,
+UG0467,Not Placed,,,,
+UG0468,Not Placed,,,,
+UG0469,Not Placed,,,,
+UG0470,Not Placed,,,,
+UG0471,Placed,Wipro,Systems Engineer,9.3,2025-03-04
+UG0472,Not Placed,,,,
+UG0473,Not Placed,,,,
+UG0474,Not Placed,,,,
+UG0475,Placed,Wipro,Cloud Engineer,9.3,2025-07-26
+UG0476,Placed,Genpact,BI Developer,6.6,2025-01-01
+UG0477,Not Placed,,,,
+UG0478,Placed,Wipro,Backend Developer,7.7,2025-07-06
+UG0479,Not Placed,,,,
+UG0480,Not Placed,,,,
+UG0481,Not Placed,,,,
+UG0482,Not Placed,,,,
+UG0483,Placed,TCS,Data Analyst,5.7,2025-08-21
+UG0484,Placed,Capgemini,Software Developer,6.9,2024-07-26
+UG0485,Not Placed,,,,
+UG0486,Not Placed,,,,
+UG0487,Not Placed,,,,
+UG0488,Not Placed,,,,
+UG0489,Not Placed,,,,
+UG0490,Placed,HCLTech,Backend Developer,5.9,2025-04-08
+UG0491,Placed,Cognizant,Content Strategist,6.2,2024-11-30
+UG0492,Not Placed,,,,
+UG0493,Placed,Accenture,BI Developer,7.9,2025-05-20
+UG0494,Placed,Capgemini,Frontend Developer,7.4,2025-02-10
+UG0495,Placed,Infosys,Backend Developer,7.7,2024-12-12
+UG0496,Not Placed,,,,
+UG0497,Not Placed,,,,
+UG0498,Placed,Wipro,Full Stack Developer,4.9,2025-02-18
+UG0499,Not Placed,,,,
+UG0500,Not Placed,,,,
+UG0501,Not Placed,,,,
+UG0502,Placed,Fractal Analytics,Business Analyst,13.1,2025-04-22
+UG0503,Placed,TCS,Junior Data Scientist,,2024-09-25
+UG0504,Placed,Capgemini,Frontend Developer,9.8,2025-07-04
+UG0505,Placed,Wipro,Full Stack Developer,6.7,2025-01-06
+UG0506,Not Placed,,,,
+UG0507,Not Placed,,,,
+UG0508,Placed,Genpact,Junior Data Scientist,6.9,2025-02-22
+UG0509,Placed,Infosys,BI Developer,6.6,2024-11-22
+UG0510,Placed,Infosys,Frontend Developer,10.1,2024-08-12
+UG0511,Placed,Wipro,Systems Engineer,10.9,2025-02-18
+UG0512,Placed,Tech Mahindra,DevOps Engineer,8.5,2025-05-17
+UG0513,Placed,Ogilvy,Performance Marketer,7.6,2025-02-11
+UG0514,Not Placed,,,,
+UG0515,Placed,Genpact,SEO Analyst,7.3,2025-04-10
+UG0516,Placed,Cognizant,Performance Marketer,3.6,2024-11-10
+UG0517,Placed,Mu Sigma,Junior Data Scientist,10.7,2025-06-10
+UG0518,Placed,Tech Mahindra,Software Developer,6.9,2025-08-24
+UG0519,Not Placed,,,,
+UG0520,Placed,Capgemini,Backend Developer,4.4,2025-07-27
+UG0521,Not Placed,,,,
+UG0522,Placed,Cognizant,Software Developer,5.9,2024-10-31
+UG0523,Not Placed,,,,
+UG0524,Placed,Infosys,BI Developer,8.8,2025-03-07
+UG0525,Not Placed,,,,
+UG0526,Placed,Amazon,DevOps Engineer,13.2,2025-04-12
+UG0527,Not Placed,,,,
+UG0528,Not Placed,,,,
+UG0529,Not Placed,,,,
+UG0530,Not Placed,,,,
+UG0531,Not Placed,,,,
+UG0532,Not Placed,,,,
+UG0533,Not Placed,,,,
+UG0534,Not Placed,,,,
+UG0535,Placed,HCLTech,Network Security Engineer,8.3,2025-10-19
+UG0536,Not Placed,,,,
+UG0537,Not Placed,,,,
+UG0538,Placed,Infosys,Junior Data Scientist,6.8,2025-04-13
+UG0539,Placed,Mu Sigma,Business Analyst,8.9,2025-04-22
+UG0540,Not Placed,,,,
+UG0541,Placed,Deloitte,Business Analyst,8.0,2025-05-09
+UG0542,Placed,Cognizant,SEO Analyst,4.7,2025-01-08
+UG0543,Not Placed,,,,
+UG0544,Placed,Cognizant,Performance Marketer,3.9,2025-07-27
+UG0545,Not Placed,,,,
+UG0546,Placed,Genpact,Content Strategist,5.0,2025-03-15
+UG0547,Placed,KPMG,Business Analyst,6.9,2025-04-13
+UG0548,Not Placed,,,,
+UG0549,Placed,Wipro,Security Analyst,7.5,2025-05-25
+UG0550,Not Placed,,,,
+UG0551,Placed,KPMG,BI Developer,6.8,2024-11-06
+UG0552,Not Placed,,,,
+UG0553,Not Placed,,,,
+UG0554,Placed,Publicis,Digital Marketing Executive,6.6,2024-11-10
+UG0555,Not Placed,,,,
+UG0556,Placed,Cognizant,Data Analyst,7.5,2024-11-05
+UG0557,Placed,TCS,Frontend Developer,7.7,2024-12-13
+UG0558,Placed,Tech Mahindra,Frontend Developer,6.4,2025-06-04
+UG0559,Placed,Wipro,Backend Developer,7.7,2024-10-17
+UG0560,Not Placed,,,,
+UG0561,Placed,KPMG,BI Developer,6.3,2025-04-01
+UG0562,Placed,Infosys,Frontend Developer,8.2,2025-09-22
+UG0563,Placed,Infosys,Cloud Engineer,7.9,2025-02-07
+UG0564,Placed,KPMG,BI Developer,5.9,2024-12-13
+UG0565,Placed,Accenture,Systems Engineer,8.0,2025-05-08
+UG0566,Placed,Accenture,BI Developer,,2025-05-15
+UG0567,Not Placed,,,,
+UG0568,Not Placed,,,,
+UG0569,Placed,Cognizant,Digital Marketing Executive,5.6,2025-07-21
+UG0570,Placed,Infosys,Site Reliability Engineer,8.6,2025-01-30
+UG0571,Placed,Accenture,Systems Engineer,5.6,2025-01-11
+UG0572,Not Placed,,,,
+UG0573,Placed,WPP,Digital Marketing Executive,4.9,2025-04-16
+UG0574,Not Placed,,,,
+UG0575,Not Placed,,,,
+UG0576,Placed,Wipro,Security Analyst,6.9,2025-05-08
+UG0577,Placed,Ogilvy,Content Strategist,5.7,2025-02-17
+UG0578,Placed,Tech Mahindra,Cloud Engineer,10.0,2025-01-24
+UG0579,Not Placed,,,,
+UG0580,Not Placed,,,,
+UG0581,Not Placed,,,,
+UG0582,Placed,KPMG,Data Analyst,6.6,2025-01-21
+UG0583,Placed,Infosys,BI Developer,8.3,2025-03-08
+UG0584,Not Placed,,,,
+UG0585,Not Placed,,,,
+UG0586,Placed,TCS,Junior Data Scientist,6.8,2024-11-10
+UG0587,Placed,Amazon,Frontend Developer,13.0,2025-04-02
+UG0588,Not Placed,,,,
+UG0589,Not Placed,,,,
+UG0590,Not Placed,,,,
+UG0591,Not Placed,,,,
+UG0592,Placed,Zomato,Content Strategist,4.5,2025-06-08
+UG0593,Placed,Publicis,Content Strategist,3.0,2025-02-12
+UG0594,Not Placed,,,,
+UG0595,Not Placed,,,,
+UG0596,Not Placed,,,,
+UG0597,Not Placed,,,,
+UG0598,Placed,Cognizant,GRC Analyst,6.2,2025-03-25
+UG0599,Placed,TCS,Cloud Engineer,8.0,2024-10-27
+UG0600,Not Placed,,,,
+UG0601,Placed,Zomato,Performance Marketer,4.0,2024-10-25
+UG0602,Placed,Infosys,Frontend Developer,6.3,2025-06-07
+UG0603,Not Placed,,,,
+UG0604,Placed,KPMG,BI Developer,,2024-09-12
+UG0605,Placed,KPMG,Business Analyst,7.5,2025-01-02
+UG0606,Placed,Cognizant,Software Developer,8.0,2025-07-31
+UG0607,Placed,TCS,Backend Developer,,2025-06-26
+UG0608,Placed,Flipkart,Full Stack Developer,10.1,2025-01-23
+UG0609,Not Placed,,,,
+UG0610,Placed,HCLTech,SOC Analyst,8.6,2024-12-16
+UG0611,Placed,Swiggy,Content Strategist,3.3,2025-03-01
+UG0612,Not Placed,,,,
+UG0613,Not Placed,,,,
+UG0614,Placed,Publicis,SEO Analyst,7.1,2025-03-08
+UG0615,Placed,Amazon,DevOps Engineer,11.3,2025-06-04
+UG0616,Placed,Infosys,Software Developer,7.6,2025-06-27
+UG0617,Placed,Genpact,Data Analyst,10.8,2024-11-22
+UG0618,Placed,Deloitte,Business Analyst,7.4,2025-01-16
+UG0619,Placed,Infosys,Data Analyst,6.6,2025-03-04
+UG0620,Not Placed,,,,
+UG0621,Placed,Tech Mahindra,Software Developer,8.5,2024-12-11
+UG0622,Placed,EY,Data Analyst,9.9,2024-09-27
+UG0623,Not Placed,,,,
+UG0624,Placed,Deloitte,Data Analyst,6.8,2025-03-20
+UG0625,Not Placed,,,,
+UG0626,Placed,Genpact,Content Strategist,3.6,2025-05-07
+UG0627,Placed,Deloitte,Business Analyst,,2024-11-14
+UG0628,Placed,TCS,Business Analyst,5.1,2025-02-08
+UG0629,Placed,KPMG,Junior Data Scientist,8.0,2024-11-19
+UG0630,Not Placed,,,,
+UG0631,Placed,Cognizant,Backend Developer,10.1,2025-06-22
+UG0632,Not Placed,,,,
+UG0633,Placed,Cognizant,Junior Data Scientist,10.6,2025-02-06
+UG0634,Not Placed,,,,
+UG0635,Not Placed,,,,
+UG0636,Not Placed,,,,
+UG0637,Not Placed,,,,
+UG0638,Placed,Cognizant,Backend Developer,9.5,2025-02-02
+UG0639,Placed,Wipro,DevOps Engineer,6.9,2025-08-22
+UG0640,Placed,TCS,Site Reliability Engineer,6.9,2025-02-10
+UG0641,Placed,Fractal Analytics,Data Analyst,9.6,2025-03-20
+UG0642,Not Placed,,,,
+UG0643,Placed,Razorpay,Frontend Developer,9.9,2024-12-08
+UG0644,Not Placed,,,,
+UG0645,Placed,TCS,Systems Engineer,9.9,2025-06-17
+UG0646,Placed,TCS,Junior Data Scientist,7.7,2025-06-28
+UG0647,Placed,Amazon,Backend Developer,9.8,2024-09-24
+UG0648,Placed,Genpact,BI Developer,8.4,2025-03-19
+UG0649,Placed,Zomato,Performance Marketer,4.1,2025-03-18
+UG0650,Not Placed,,,,
+UG0651,Placed,Amazon,Frontend Developer,10.4,2025-05-15
+UG0652,Not Placed,,,,
+UG0653,Not Placed,,,,
+UG0654,Not Placed,,,,
+UG0655,Not Placed,,,,
+UG0656,Placed,Razorpay,Full Stack Developer,9.9,2025-06-03
+UG0657,Placed,HCLTech,DevOps Engineer,8.6,2025-08-05
+UG0658,Not Placed,,,,
+UG0659,Not Placed,,,,
+UG0660,Not Placed,,,,
+UG0661,Not Placed,,,,
+UG0662,Placed,Fractal Analytics,Business Analyst,10.0,2025-05-08
+UG0663,Placed,Cognizant,Digital Marketing Executive,3.6,2025-03-04
+UG0664,Placed,KPMG,BI Developer,7.3,2025-06-23
+UG0665,Placed,Genpact,Business Analyst,6.5,2024-10-14
+UG0666,Not Placed,,,,
+UG0667,Not Placed,,,,
+UG0668,Placed,TCS,DevOps Engineer,7.1,2025-03-03
+UG0669,Placed,TCS,SOC Analyst,8.3,2025-08-03
+UG0670,Placed,Mu Sigma,Data Analyst,7.0,2025-02-09
+UG0671,Placed,Infosys,Site Reliability Engineer,8.1,2024-11-19
+UG0672,Placed,Dentsu,SEO Analyst,6.6,2025-06-08
+UG0673,Placed,Deloitte,Network Security Engineer,6.9,2024-11-11
+UG0674,Placed,Amazon,Software Developer,8.8,2024-09-18
+UG0675,Placed,Infosys,Business Analyst,8.3,2024-08-02
+UG0676,Placed,Tech Mahindra,Frontend Developer,7.1,2024-08-16
+UG0677,Not Placed,,,,
+UG0678,Not Placed,,,,
+UG0679,Placed,Flipkart,Frontend Developer,11.9,2025-02-07
+UG0680,Placed,Mu Sigma,Junior Data Scientist,6.4,2025-02-05
+UG0681,Not Placed,,,,
+UG0682,Placed,Accenture,DevOps Engineer,8.4,2025-06-28
+UG0683,Placed,Cognizant,Software Developer,5.5,2025-05-14
+UG0684,Placed,Cognizant,SEO Analyst,6.6,2025-03-28
+UG0685,Placed,Tech Mahindra,Frontend Developer,8.5,2024-08-30
+UG0686,Placed,Amazon,Frontend Developer,11.5,2025-07-24
+UG0687,Not Placed,,,,
+UG0688,Placed,Tech Mahindra,Site Reliability Engineer,,2024-12-10
+UG0689,Placed,HCLTech,GRC Analyst,6.6,2025-09-29
+UG0690,Placed,Razorpay,Backend Developer,8.3,2024-08-23
+UG0691,Placed,Capgemini,Backend Developer,7.9,2024-09-02
+UG0692,Not Placed,,,,
+UG0693,Placed,Mu Sigma,BI Developer,7.4,2025-04-19
+UG0694,Placed,EY,Data Analyst,8.3,2025-01-26
+UG0695,Not Placed,,,,
+UG0696,Placed,Flipkart,Backend Developer,9.7,2025-04-27
+UG0697,Not Placed,,,,
+UG0698,Not Placed,,,,
+UG0699,Not Placed,,,,
+UG0700,Placed,Deloitte,Junior Data Scientist,10.6,2025-08-07
+UG0701,Placed,Publicis,Content Strategist,3.9,2025-05-09
+UG0702,Not Placed,,,,
+UG0703,Placed,TCS,Frontend Developer,5.4,2024-10-16
+UG0704,Placed,Accenture,Data Analyst,9.4,2024-12-09
+UG0705,Placed,Capgemini,Full Stack Developer,5.9,2025-11-08
+UG0706,Placed,WPP,SEO Analyst,6.4,2025-08-30
+UG0707,Placed,Cognizant,Backend Developer,7.0,2024-09-02
+UG0708,Not Placed,,,,
+UG0709,Placed,Cognizant,Full Stack Developer,11.4,2025-06-29
+UG0710,Not Placed,,,,
+UG0711,Placed,Cognizant,Business Analyst,6.6,2025-01-08
+UG0712,Not Placed,,,,
+UG0713,Placed,EY,Junior Data Scientist,9.2,2025-09-26
+UG0714,Placed,Capgemini,Full Stack Developer,,2025-06-21
+UG0715,Placed,Infosys,Systems Engineer,10.2,2025-06-22
+UG0716,Placed,Accenture,Junior Data Scientist,8.6,2025-01-29
+UG0717,Placed,Zomato,SEO Analyst,4.7,2025-10-21
+UG0718,Placed,Razorpay,Full Stack Developer,10.2,2025-01-30
+UG0719,Placed,Wipro,Software Developer,6.5,2025-01-06
+UG0720,Not Placed,,,,
+UG0721,Placed,Razorpay,Software Developer,11.3,2025-05-02
+UG0722,Placed,Infosys,Data Analyst,,2025-09-21
+UG0723,Not Placed,,,,
+UG0724,Placed,Ogilvy,Content Strategist,4.9,2025-09-07
+UG0725,Placed,Zomato,SEO Analyst,6.6,2025-03-08
+UG0726,Placed,Infosys,Business Analyst,9.9,2025-05-16
+UG0727,Placed,TCS,Business Analyst,7.9,2025-05-13
+UG0728,Not Placed,,,,
+UG0729,Placed,KPMG,BI Developer,8.6,2025-05-14
+UG0730,Placed,Mu Sigma,Data Analyst,8.9,2025-06-25
+UG0731,Placed,Infosys,Systems Engineer,9.0,2025-08-28
+UG0732,Not Placed,,,,
+UG0733,Placed,TCS,Data Analyst,8.1,2025-05-28
+UG0734,Not Placed,,,,
+UG0735,Not Placed,,,,
+UG0736,Placed,Genpact,Digital Marketing Executive,4.7,2025-08-29
+UG0737,Placed,Accenture,Site Reliability Engineer,8.3,2025-08-26
+UG0738,Placed,KPMG,Junior Data Scientist,8.7,2025-09-27
+UG0739,Not Placed,,,,
+UG0740,Placed,TCS,Full Stack Developer,3.2,2025-04-18
+UG0741,Placed,Wipro,Software Developer,5.6,2025-03-23
+UG0742,Placed,Infosys,Frontend Developer,5.7,2025-04-17
+UG0743,Not Placed,,,,
+UG0744,Placed,Cognizant,Frontend Developer,5.7,2025-06-30
+UG0745,Placed,Tech Mahindra,Backend Developer,6.6,2024-10-23
+UG0746,Not Placed,,,,
+UG0747,Not Placed,,,,
+UG0748,Placed,Accenture,Network Security Engineer,6.8,2024-09-24
+UG0749,Placed,Amazon,Software Developer,8.2,2024-11-20
+UG0750,Not Placed,,,,
+UG0751,Placed,Accenture,GRC Analyst,6.7,2025-07-24
+UG0752,Placed,Flipkart,Frontend Developer,9.5,2025-10-12
+UG0753,Placed,Cognizant,Backend Developer,8.1,2025-04-11
+UG0754,Not Placed,,,,
+UG0755,Placed,Dentsu,Digital Marketing Executive,5.5,2024-11-11
+UG0756,Placed,Infosys,Full Stack Developer,7.6,2025-04-11
+UG0757,Placed,Genpact,BI Developer,5.9,2025-04-03
+UG0758,Not Placed,,,,
+UG0759,Placed,Cognizant,Digital Marketing Executive,5.1,2025-06-19
+UG0760,Placed,TCS,Frontend Developer,5.3,2025-08-15
+UG0761,Placed,Infosys,BI Developer,7.9,2024-09-21
+UG0762,Placed,Amazon,Backend Developer,9.7,2025-05-19
+UG0763,Not Placed,,,,
+UG0764,Placed,Cognizant,Data Analyst,8.2,2024-11-01
+UG0765,Placed,Razorpay,Software Developer,9.1,2025-05-11
+UG0766,Placed,Deloitte,Business Analyst,6.4,2025-06-23
+UG0767,Not Placed,,,,
+UG0768,Not Placed,,,,
+UG0769,Placed,Tech Mahindra,Full Stack Developer,6.4,2025-08-07
+UG0770,Not Placed,,,,
+UG0771,Not Placed,,,,
+UG0772,Not Placed,,,,
+UG0773,Placed,TCS,Security Analyst,7.3,2024-10-23
+UG0774,Placed,Capgemini,Site Reliability Engineer,7.0,2025-07-29
+UG0775,Not Placed,,,,
+UG0776,Not Placed,,,,
+UG0777,Not Placed,,,,
+UG0778,Not Placed,,,,
+UG0779,Not Placed,,,,
+UG0780,Not Placed,,,,
+UG0781,Not Placed,,,,
+UG0782,Placed,Deloitte,SOC Analyst,7.4,2024-09-05
+UG0783,Not Placed,,,,
+UG0784,Not Placed,,,,
+UG0785,Placed,Mu Sigma,Data Analyst,6.7,2025-01-14
+UG0786,Placed,Cognizant,Frontend Developer,6.9,2025-09-04
+UG0787,Placed,TCS,Cloud Engineer,7.8,2025-05-07
+UG0788,Placed,Amazon,DevOps Engineer,11.3,2024-11-16
+UG0789,Not Placed,,,,
+UG0790,Not Placed,,,,
+UG0791,Placed,Cognizant,Business Analyst,10.0,2025-02-03
+UG0792,Placed,Tech Mahindra,Full Stack Developer,6.9,2025-04-25
+UG0793,Placed,Tech Mahindra,Systems Engineer,6.7,2024-12-22
+UG0794,Placed,Zomato,Digital Marketing Executive,4.8,2025-07-18
+UG0795,Not Placed,,,,
+UG0796,Placed,Publicis,Digital Marketing Executive,7.9,2025-09-28
+UG0797,Placed,Infosys,Full Stack Developer,6.3,2024-08-05
+UG0798,Placed,Cognizant,Software Developer,7.7,2025-07-03
+UG0799,Not Placed,,,,
+UG0800,Placed,Publicis,Content Strategist,4.7,2024-12-18
+UG0801,Placed,HCLTech,Software Developer,8.3,2025-06-29
+UG0802,Placed,TCS,GRC Analyst,6.8,2025-05-04
+UG0803,Placed,Flipkart,Frontend Developer,9.4,2025-03-22
+UG0804,Placed,Mu Sigma,BI Developer,6.7,2025-10-10
+UG0805,Placed,Genpact,Business Analyst,7.2,2025-04-24
+UG0806,Placed,Tech Mahindra,Full Stack Developer,8.4,2024-09-19
+UG0807,Placed,Infosys,Backend Developer,8.9,2025-01-05
+UG0808,Placed,Cognizant,Software Developer,8.2,2024-12-01
+UG0809,Placed,Dentsu,Performance Marketer,6.4,2025-03-25
+UG0810,Not Placed,,,,
+UG0811,Not Placed,,,,
+UG0812,Not Placed,,,,
+UG0813,Placed,Wipro,Full Stack Developer,7.1,2024-11-06
+UG0814,Placed,Wipro,Full Stack Developer,8.6,2024-09-25
+UG0815,Not Placed,,,,
+UG0816,Placed,HCLTech,Backend Developer,8.0,2024-12-03
+UG0817,Placed,Capgemini,Cloud Engineer,7.3,2025-02-05
+UG0818,Placed,Deloitte,Network Security Engineer,6.8,2025-06-28
+UG0819,Placed,Cognizant,Performance Marketer,6.4,2025-03-09
+UG0820,Not Placed,,,,
+UG0821,Not Placed,,,,
+UG0822,Placed,WPP,Digital Marketing Executive,3.9,2025-06-03
+UG0823,Not Placed,,,,
+UG0824,Placed,Wipro,Cloud Engineer,7.9,2024-10-30
+UG0825,Not Placed,,,,
+UG0826,Not Placed,,,,
+UG0827,Placed,Accenture,BI Developer,10.0,2025-04-14
+UG0828,Placed,EY,BI Developer,10.0,2024-10-31
+UG0829,Not Placed,,,,
+UG0830,Placed,Infosys,Software Developer,7.7,2024-11-03
+UG0831,Not Placed,,,,
+UG0832,Placed,Infosys,Backend Developer,7.1,2025-06-29
+UG0833,Not Placed,,,,
+UG0834,Not Placed,,,,
+UG0835,Not Placed,,,,
+UG0836,Not Placed,,,,
+UG0837,Placed,KPMG,Data Analyst,7.7,2025-02-11
+UG0838,Placed,Tech Mahindra,Systems Engineer,8.9,2025-06-13
+UG0839,Not Placed,,,,
+UG0840,Not Placed,,,,
+UG0841,Not Placed,,,,
+UG0842,Not Placed,,,,
+UG0843,Not Placed,,,,
+UG0844,Not Placed,,,,
+UG0845,Placed,TCS,Backend Developer,7.0,2025-02-05
+UG0846,Not Placed,,,,
+UG0847,Placed,Genpact,BI Developer,4.9,2025-02-27
+UG0848,Placed,Infosys,Business Analyst,7.7,2024-12-18
+UG0849,Not Placed,,,,
+UG0850,Placed,Wipro,Systems Engineer,5.9,2025-01-14
+UG0851,Not Placed,,,,
+UG0852,Placed,Wipro,DevOps Engineer,7.4,2025-02-15
+UG0853,Placed,WPP,Performance Marketer,4.6,2025-04-11
+UG0854,Not Placed,,,,
+UG0855,Placed,Fractal Analytics,BI Developer,11.8,2025-08-28
+UG0856,Not Placed,,,,
+UG0857,Not Placed,,,,
+UG0858,Not Placed,,,,
+UG0859,Placed,Wipro,Software Developer,8.1,2025-06-15
+UG0860,Placed,Accenture,BI Developer,11.7,2025-02-05
+UG0861,Placed,WPP,Content Strategist,3.3,2024-09-13
+UG0862,Placed,WPP,Content Strategist,5.6,2024-12-30
+UG0863,Placed,Infosys,Backend Developer,5.0,2025-01-08
+UG0864,Not Placed,,,,
+UG0865,Placed,Fractal Analytics,Business Analyst,11.2,2025-08-09
+UG0866,Placed,Cognizant,SEO Analyst,5.8,2024-11-24
+UG0867,Not Placed,,,,
+UG0868,Not Placed,,,,
+UG0869,Not Placed,,,,
+UG0870,Not Placed,,,,
+UG0871,Not Placed,,,,
+UG0872,Not Placed,,,,
+UG0873,Not Placed,,,,
+UG0874,Placed,Infosys,Cloud Engineer,7.5,2024-09-11
+UG0875,Placed,Accenture,Junior Data Scientist,7.9,2024-07-25
+UG0876,Not Placed,,,,
+UG0877,Placed,TCS,Full Stack Developer,6.5,2025-05-05
+UG0878,Placed,Accenture,GRC Analyst,6.2,2025-01-07
+UG0879,Placed,Mu Sigma,BI Developer,6.3,2025-04-20
+UG0880,Placed,Mu Sigma,BI Developer,7.1,2025-06-20
+UG0881,Placed,Tech Mahindra,Frontend Developer,6.8,2025-05-12
+UG0882,Placed,Fractal Analytics,Junior Data Scientist,11.4,2025-10-21
+UG0883,Not Placed,,,,
+UG0884,Placed,Tech Mahindra,Frontend Developer,6.6,2025-02-07
+UG0885,Not Placed,,,,
+UG0886,Placed,Flipkart,Backend Developer,7.6,2025-07-11
+UG0887,Not Placed,,,,
+UG0888,Placed,Wipro,Systems Engineer,8.9,2024-11-04
+UG0889,Placed,HCLTech,Backend Developer,9.7,2025-10-31
+UG0890,Placed,EY,Business Analyst,8.2,2025-01-28
+UG0891,Placed,Mu Sigma,BI Developer,9.4,2025-01-15
+UG0892,Not Placed,,,,
+UG0893,Not Placed,,,,
+UG0894,Not Placed,,,,
+UG0895,Placed,Amazon,Systems Engineer,10.5,2025-04-04
+UG0896,Not Placed,,,,
+UG0897,Placed,Publicis,Digital Marketing Executive,5.5,2025-04-26
+UG0898,Placed,Cognizant,Business Analyst,7.0,2024-12-08
+UG0899,Not Placed,,,,
+UG0900,Not Placed,,,,
+UG0901,Placed,Tech Mahindra,Frontend Developer,9.1,2025-04-22
+UG0902,Placed,Deloitte,GRC Analyst,7.7,2025-01-01
+UG0903,Placed,Cognizant,Full Stack Developer,6.8,2024-10-02
+UG0904,Placed,Amazon,Cloud Engineer,10.7,2025-05-27
+UG0905,Placed,Genpact,Content Strategist,3.0,2025-05-25
+UG0906,Placed,Zomato,Performance Marketer,4.3,2025-04-30
+UG0907,Placed,Wipro,Network Security Engineer,4.7,2025-06-28
+UG0908,Placed,Wipro,Full Stack Developer,7.3,2025-02-05
+UG0909,Placed,Amazon,Software Developer,11.8,2025-03-01
+UG0910,Not Placed,,,,
+UG0911,Placed,EY,BI Developer,8.3,2025-03-16
+UG0912,Not Placed,,,,
+UG0913,Not Placed,,,,
+UG0914,Placed,Tech Mahindra,Full Stack Developer,7.6,2024-08-15
+UG0915,Placed,KPMG,BI Developer,7.8,2025-08-24
+UG0916,Not Placed,,,,
+UG0917,Placed,Ogilvy,Performance Marketer,6.8,2025-10-18
+UG0918,Placed,KPMG,Data Analyst,7.3,2024-09-01
+UG0919,Not Placed,,,,
+UG0920,Not Placed,,,,
+UG0921,Not Placed,,,,
+UG0922,Placed,Infosys,Business Analyst,6.5,2024-09-08
+UG0923,Not Placed,,,,
+UG0924,Placed,Mu Sigma,Business Analyst,8.3,2025-05-31
+UG0925,Not Placed,,,,
+UG0926,Placed,Ogilvy,Content Strategist,4.8,2025-02-20
+UG0927,Not Placed,,,,
+UG0928,Placed,Mu Sigma,BI Developer,7.3,2025-06-30
+UG0929,Placed,Capgemini,Cloud Engineer,10.1,2025-05-15
+UG0930,Not Placed,,,,
+UG0931,Not Placed,,,,
+UG0932,Placed,EY,Network Security Engineer,8.8,2025-07-14
+UG0933,Not Placed,,,,
+UG0934,Not Placed,,,,
+UG0935,Placed,Swiggy,SEO Analyst,6.4,2024-08-14
+UG0936,Placed,Infosys,Site Reliability Engineer,8.9,2025-03-17
+UG0937,Not Placed,,,,
+UG0938,Not Placed,,,,
+UG0939,Not Placed,,,,
+UG0940,Placed,Genpact,Content Strategist,3.8,2024-12-04
+UG0941,Placed,Cognizant,Business Analyst,7.4,2024-11-14
+UG0942,Placed,Accenture,Security Analyst,8.4,2024-08-22
+UG0943,Placed,EY,Data Analyst,10.2,2024-11-18
+UG0944,Not Placed,,,,
+UG0945,Placed,Amazon,Systems Engineer,11.4,2025-05-11
+UG0946,Placed,Infosys,Data Analyst,7.4,2024-10-16
+UG0947,Not Placed,,,,
+UG0948,Placed,Zomato,Performance Marketer,5.8,2025-03-18
+UG0949,Placed,Fractal Analytics,Junior Data Scientist,10.4,2025-01-21
+UG0950,Not Placed,,,,
+UG0951,Not Placed,,,,
+UG0952,Not Placed,,,,
+UG0953,Placed,EY,Business Analyst,8.7,2025-04-12
+UG0954,Not Placed,,,,
+UG0955,Placed,Razorpay,Full Stack Developer,10.2,2025-02-02
+UG0956,Not Placed,,,,
+UG0957,Not Placed,,,,
+UG0958,Not Placed,,,,
+UG0959,Placed,Publicis,Content Strategist,4.5,2025-03-15
+UG0960,Not Placed,,,,
+UG0961,Placed,Infosys,Full Stack Developer,4.3,2025-06-03
+UG0962,Not Placed,,,,
+UG0963,Not Placed,,,,
+UG0964,Placed,Flipkart,Backend Developer,12.6,2024-08-18
+UG0965,Not Placed,,,,
+UG0966,Placed,Infosys,Junior Data Scientist,6.2,2025-02-01
+UG0967,Not Placed,,,,
+UG0968,Placed,Deloitte,Security Analyst,6.2,2025-04-04
+UG0969,Not Placed,,,,
+UG0970,Not Placed,,,,
+UG0971,Not Placed,,,,
+UG0972,Not Placed,,,,
+UG0973,Not Placed,,,,
+UG0974,Not Placed,,,,
+UG0975,Not Placed,,,,
+UG0976,Placed,TCS,Junior Data Scientist,7.9,2025-04-27
+UG0977,Placed,EY,SOC Analyst,8.5,2025-09-29
+UG0978,Placed,Deloitte,Business Analyst,9.8,2024-12-08
+UG0979,Placed,KPMG,Business Analyst,9.3,2024-08-07
+UG0980,Not Placed,,,,
+UG0981,Not Placed,,,,
+UG0982,Placed,HCLTech,Full Stack Developer,6.6,2025-09-21
+UG0983,Not Placed,,,,
+UG0984,Placed,EY,Business Analyst,10.3,2025-02-26
+UG0985,Placed,Genpact,Business Analyst,9.1,2025-05-06
+UG0986,Not Placed,,,,
+UG0987,Placed,Wipro,Full Stack Developer,6.2,2025-06-09
+UG0988,Placed,Genpact,Digital Marketing Executive,3.6,2025-07-01
+UG0989,Placed,Cognizant,Business Analyst,8.5,2024-12-16
+UG0990,Not Placed,,,,
+UG0991,Not Placed,,,,
+UG0992,Not Placed,,,,
+UG0993,Not Placed,,,,
+UG0994,Placed,Flipkart,Full Stack Developer,11.5,2025-02-12
+UG0995,Placed,TCS,Cloud Engineer,6.9,2025-06-01
+UG0996,Placed,Swiggy,SEO Analyst,4.3,2025-06-30
+UG0997,Not Placed,,,,
+UG0998,Not Placed,,,,
+UG0999,Placed,Fractal Analytics,Data Analyst,10.3,2025-05-16
+UG1000,Placed,Tech Mahindra,Software Developer,7.5,2025-01-26
